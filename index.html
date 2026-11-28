@@ -2507,11 +2507,27 @@ $("examDate").value=fmtDate(dayKey(new Date()));
   }
   let lastRemoteAt = null, dirty = false, pulling = false, loadFailed = false, loading = false;
   const OFFLINE = "Çevrimdışı: değişiklikler cihazda, bağlantı gelince gönderilecek";
+  // Son eşitlenen sürümün özeti: iki cihaz aynı gün süre eklediyse ikisi de toplanır (en büyüğü almak yetmez)
+  let base = null;
+  const takeBase = st => { try { return { log: { ...(st.log || {}) }, sub: JSON.parse(JSON.stringify(st.sub || {})) }; } catch (_) { return null; } };
+  const setBase = b => { base = b; try { localStorage.setItem("pz_base_" + uid, b ? JSON.stringify(b) : ""); } catch (_) {} };
+  function mergeSt(L, R) {
+    const M = mergeStates(L, R), B = base;
+    setBase(takeBase(R));
+    if (!B || (L.restoreRev || 0) !== (R.restoreRev || 0)) return M;
+    const de = M.dayEdit || {};
+    Object.keys(L.log || {}).forEach(k => { if (de[k]) return; const d = (Number(L.log[k]) || 0) - (Number((B.log || {})[k]) || 0); if (d > 0) M.log[k] = (Number((R.log || {})[k]) || 0) + d; });
+    Object.keys(L.sub || {}).forEach(day => { if (de[day]) return; Object.keys(L.sub[day] || {}).forEach(n => {
+      const d = (Number(L.sub[day][n]) || 0) - (Number((((B.sub || {})[day]) || {})[n]) || 0);
+      if (d > 0) { M.sub[day] = M.sub[day] || {}; M.sub[day][n] = (Number((((R.sub || {})[day]) || {})[n]) || 0) + d; } }); });
+    return M;
+  }
   function markDirty(v) { dirty = v; try { localStorage.setItem("pz_dirty_" + uid, v ? "1" : ""); } catch (_) {} }
   async function saveNow(retry) {
     if (!uid || !loaded) return;
     try {
       const stamp = new Date().toISOString();
+      const sentBase = takeBase(state);
       const res = lastRemoteAt
         ? await db.from("user_data").update({ data: state, updated_at: stamp }).eq("user_id", uid).eq("updated_at", lastRemoteAt).select("updated_at")
         : await db.from("user_data").upsert({ user_id: uid, data: state, updated_at: stamp }).select("updated_at");
@@ -2520,15 +2536,16 @@ $("examDate").value=fmtDate(dayKey(new Date()));
         // başka bir cihaz araya yazmış: onun verisiyle birleştirip bir kez daha dene
         if (retry) { markDirty(true); setSync("Kaydedilemedi: çakışma"); return; }
         const { data: r } = await db.from("user_data").select("data,updated_at").eq("user_id", uid).maybeSingle();
-        if (r && r.data) { state = mergeStates(state, { ...makeState(), ...r.data }); localSave(); lastRemoteAt = r.updated_at; refreshAll(); return saveNow(true); }
+        if (r && r.data) { state = mergeSt(state, { ...makeState(), ...r.data }); localSave(); lastRemoteAt = r.updated_at; refreshAll(); return saveNow(true); }
         markDirty(true); return;
       }
-      lastRemoteAt = res.data[0].updated_at; markDirty(false);
+      lastRemoteAt = res.data[0].updated_at; markDirty(false); setBase(sentBase);
       setSync("Kaydedildi ✓"); pushWeek(); pushStats();
     } catch (e) { markDirty(true); setSync(navigator.onLine === false ? OFFLINE : "Kaydedilemedi: bağlantı hatası"); }
   }
   // Uygulamaya dönünce ya da arada bir: başka cihazda yapılan değişiklikleri çek
   const typing = () => { const a = document.activeElement; return !!(a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)); };
+  let localRev = 0, deferred = false, rtCh = null, rtTimer = null;
   async function pullRemote() {
     if (!uid || !loaded || pulling) return;
     pulling = true;
@@ -2536,11 +2553,32 @@ $("examDate").value=fmtDate(dayKey(new Date()));
       if (saveTimer || dirty) { clearTimeout(saveTimer); saveTimer = null; await saveNow(); if (dirty) return; }
       const { data: h } = await db.from("user_data").select("updated_at").eq("user_id", uid).maybeSingle();
       if (h && lastRemoteAt && Date.parse(h.updated_at) > Date.parse(lastRemoteAt)) {
+        const rev0 = localRev;
         const { data: r } = await db.from("user_data").select("data,updated_at").eq("user_id", uid).maybeSingle();
-        if (r && r.data) { state = { ...makeState(), ...r.data }; localSave(); lastRemoteAt = r.updated_at; refreshAll(); setSync("Güncellendi ✓"); }
+        if (r && r.data) {
+          // yazı yazarken ekranı oynatma: kutudan çıkınca tekrar dene
+          if (typing()) { deferred = true; return; }
+          const remote = { ...makeState(), ...r.data };
+          if (localRev !== rev0 || saveTimer || dirty) {
+            // çekerken burada da bir değişiklik olduysa ezme, birleştir ve gönder
+            state = mergeSt(state, remote); localSave(); lastRemoteAt = r.updated_at; refreshAll(); markDirty(true);
+            clearTimeout(saveTimer); saveTimer = setTimeout(saveNow, 300);
+          } else { state = remote; setBase(takeBase(remote)); localSave(); lastRemoteAt = r.updated_at; refreshAll(); setSync("Güncellendi ✓"); }
+        }
       }
     } catch (_) {} finally { pulling = false; }
   }
+  document.addEventListener("focusout", () => { if (deferred) { deferred = false; setTimeout(pullRemote, 400); } });
+  // Canlı kanal: başka cihaz yazınca haber gelir, sayfa yenilenmeden veri tazelenir
+  function startRealtime() {
+    try {
+      if (rtCh || !uid || !db.channel) return;
+      rtCh = db.channel("pz-ud-" + uid)
+        .on("postgres_changes", { event: "UPDATE", schema: "public", table: "user_data", filter: "user_id=eq." + uid }, () => { clearTimeout(rtTimer); rtTimer = setTimeout(pullRemote, 400); })
+        .subscribe();
+    } catch (_) { rtCh = null; }
+  }
+  function stopRealtime() { try { if (rtCh && db.removeChannel) db.removeChannel(rtCh); } catch (_) {} rtCh = null; clearTimeout(rtTimer); }
   // İlk yükleme: internet yoksa cihazdaki kopyayla açılır, bağlantı gelince tekrar denenir
   async function loadRemote() {
     if (!uid || loaded || loading) return false;
@@ -2554,11 +2592,13 @@ $("examDate").value=fmtDate(dayKey(new Date()));
       let pending = false; try { pending = localStorage.getItem("pz_dirty_" + uid) === "1"; } catch (_) {}
       if (data && data.data && Array.isArray(data.data.tasks)) {
         const remote = { ...makeState(), ...data.data };
-        state = pending ? mergeStates(state, remote) : remote; localSave(); refreshAll();
+        if (pending) { try { const sb = localStorage.getItem("pz_base_" + uid); base = sb ? JSON.parse(sb) : null; } catch (_) { base = null; } }
+        state = pending ? mergeSt(state, remote) : remote; if (!pending) setBase(takeBase(remote)); localSave(); refreshAll();
       }
       lastRemoteAt = data ? data.updated_at : null;
       loaded = true;
       if (!data || pending) await saveNow(); else setSync("Kaydedildi ✓");
+      startRealtime();
       if (await loadProfile()) loadFriends();
       return true;
     } finally { loading = false; }
@@ -2572,6 +2612,7 @@ $("examDate").value=fmtDate(dayKey(new Date()));
 
   window.planZenSync = () => {
     if (!uid) return;
+    localRev++;
     if (!loaded) { if (loadFailed) { markDirty(true); setSync(OFFLINE); } return; }
     setSync("Kaydediliyor…");
     clearTimeout(saveTimer);
@@ -2737,6 +2778,7 @@ $("examDate").value=fmtDate(dayKey(new Date()));
   db.auth.getSession().then(({ data }) => { if (data && data.session && data.session.user) onLogin(data.session.user); });
 
   window.addEventListener("pz-logout", () => {
+    stopRealtime(); base = null;
     uid = null; loaded = false; profile = null; lastRemoteAt = null; dirty = false; loadFailed = false;
     clearTimeout(saveTimer);
     storeKey = "planzen_guest";
