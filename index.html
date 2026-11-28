@@ -483,6 +483,26 @@ body{padding-top:env(safe-area-inset-top,0px)}
 .pz-st{animation:pzIn .32s cubic-bezier(.2,.8,.3,1) both}
 .pz-settle{animation:pzSettle .38s cubic-bezier(.3,.9,.3,1.1)}
 @media(prefers-reduced-motion:reduce){.pz-st,.pz-settle{animation:none!important}}
+
+/* sepet: rakam geçişi, nabız, dolma, kenar lastiği */
+@property --progress{syntax:"<angle>";inherits:false;initial-value:0deg}
+.ring{transition:--progress .8s cubic-bezier(.2,.8,.3,1)}
+#goalPercent,#studyStat,#questionStat,#swTime,#miniTime{font-variant-numeric:tabular-nums}
+.nm{display:inline-block;position:relative}
+.nm .nn{display:inline-block;animation:nmIn .26s ease both}
+.nm .no{position:absolute;left:0;top:0;width:100%;text-align:center;animation:nmOut .26s ease both;pointer-events:none}
+.nm .no::before{content:attr(data-c)}
+@keyframes nmIn{from{opacity:0;filter:blur(5px);transform:translateY(3px)}to{opacity:1;filter:none;transform:none}}
+@keyframes nmOut{from{opacity:1;filter:none}to{opacity:0;filter:blur(5px);transform:translateY(-3px)}}
+.pz-lbl{display:inline-block;animation:nmIn .26s ease both}
+@keyframes pzPulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 55%,transparent);transform:scale(1)}40%{transform:scale(.965)}100%{box-shadow:0 0 0 11px transparent;transform:scale(1)}}
+.pz-pulse{animation:pzPulse .42s ease-out}
+@keyframes pzRv{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes pzRvUp{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+.pz-rv{animation:pzRv .7s cubic-bezier(.2,.8,.3,1) both}
+.bar.pz-rv{animation-name:pzRvUp}
+body.pz-rb{transition:transform .38s cubic-bezier(.2,1.4,.4,1)}
+@media(prefers-reduced-motion:reduce){.nm .nn,.nm .no,.pz-lbl,.pz-pulse,.pz-rv{animation:none!important}.ring{transition:none}body.pz-rb{transition:none}}
 </style>
 </head>
 <body>
@@ -1102,15 +1122,18 @@ function renderStreak(){
   const lit=todayMin()>0;$("flame").classList.toggle("lit",lit);
   $("flame").title=lit?"Bugün çalıştın, seri devam ediyor":"Bugün henüz çalışmadın";
 }
+function goalLive(){
+  const percent=Math.round(todayMin()/(state.goal*60)*100);
+  $("goalRing").style.setProperty("--progress",Math.min(100,percent)*3.6+"deg");
+  pzNum($("goalPercent"),percent+"%");
+  $("goalProgress").style.width=Math.min(100,percent)+"%";
+  pzNum($("studyStat"),fmtMin(todayMin()));
+}
 function renderGoal(){
-  const percent = Math.min(100,Math.round(todayMin()/(state.goal*60)*100));
-  $("goalRing").style.setProperty("--progress",percent*3.6+"deg");
-  $("goalPercent").textContent=percent+"%";
-  $("goalProgress").style.width=percent+"%";
+  goalLive();
   $("goalTime").textContent=state.goal+" saat";
   $("goalDisplay").textContent=state.goal+" saat";
-  $("studyStat").textContent=fmtMin(todayMin());
-  $("questionStat").textContent=solvedOn(dayKey(new Date()));renderStreak();checkBadges();
+  pzNum($("questionStat"),String(solvedOn(dayKey(new Date()))));renderStreak();checkBadges();
 }
 function addTask(inputId){
   const input=$(inputId), title=input.value.trim();
@@ -1118,6 +1141,52 @@ function addTask(inputId){
   state.week.push({day:todayIdx(),start:"",end:"",subject:"",topic:title,questions:0,week:weekStartKey(),done:false});
   persist();renderTasks();renderWeek();renderLoyalty();input.value="";
 }
+
+function pzNum(el,txt){
+  if(!el)return;txt=String(txt);const old=el.__pzv;if(old===txt)return;el.__pzv=txt;
+  if(old==null||reducedMotion()||document.hidden||!el.offsetParent){el.textContent=txt;return}
+  el.textContent="";const n=txt.length,o=old.length;
+  for(let i=0;i<n;i++){
+    const c=txt[i],oc=old[o-(n-i)];
+    if(oc===c||oc===undefined&&false){el.appendChild(document.createTextNode(c));continue}
+    const w=document.createElement("span");w.className="nm";
+    const nn=document.createElement("span");nn.className="nn";nn.textContent=c;w.appendChild(nn);
+    if(oc!==undefined&&oc!==" "){const g=document.createElement("span");g.className="no";g.dataset.c=oc;w.appendChild(g)}
+    el.appendChild(w);
+  }
+  clearTimeout(el.__pzt);el.__pzt=setTimeout(()=>{if(el.__pzv===txt)el.textContent=txt},320);
+}
+function pzLabel(el,txt){
+  if(!el||el.__pzl===txt)return;const first=el.__pzl==null;el.__pzl=txt;
+  if(first||reducedMotion()||!el.offsetParent){el.textContent=txt;return}
+  el.textContent="";const sp=document.createElement("span");sp.className="pz-lbl";sp.textContent=txt;el.appendChild(sp);
+}
+function pzPulse(b){
+  if(!b||reducedMotion())return;
+  b.classList.remove("pz-pulse");void b.offsetWidth;b.classList.add("pz-pulse");
+  b.addEventListener("animationend",()=>b.classList.remove("pz-pulse"),{once:true});
+}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("button.btn,#fcActions button");if(b&&!b.disabled)pzPulse(b)});
+function pzReveal(root){
+  if(!root||reducedMotion())return;
+  root.querySelectorAll(".progress>span,.bar").forEach(el=>{
+    el.classList.add("pz-rv");el.addEventListener("animationend",()=>el.classList.remove("pz-rv"),{once:true});
+  });
+}
+// masaüstünde sayfa ucunda tekerlek ile hafif lastik hareketi (iPhone'da sistemin kendi sekmesi zaten var)
+(function(){
+  if(!(window.matchMedia&&matchMedia("(pointer:fine)").matches))return;
+  let off=0,t=null;
+  window.addEventListener("wheel",e=>{
+    if(reducedMotion()||e.ctrlKey||e.target.closest&&e.target.closest(".modal,.cal-wrap,textarea,select"))return;
+    const el=document.scrollingElement||document.documentElement;
+    const top=el.scrollTop<=0&&e.deltaY<0,bot=el.scrollTop+el.clientHeight>=el.scrollHeight-1&&e.deltaY>0;
+    if(!top&&!bot)return;
+    off=Math.max(-14,Math.min(14,off+(top?1:-1)*Math.min(4,Math.abs(e.deltaY)/10)));
+    document.body.classList.remove("pz-rb");document.body.style.transform="translateY("+off+"px)";
+    clearTimeout(t);t=setTimeout(()=>{document.body.classList.add("pz-rb");document.body.style.transform="";off=0},90);
+  },{passive:true});
+})();
 function setSection(id){
   if(id==="admin"&&!window.__isAdmin)id="dashboard";
   const prevSec=document.querySelector(".section.active");
@@ -1134,7 +1203,7 @@ function setSection(id){
   if(id==="cards")cardsOpen();
   if(id==="work")cardsTeaser();
   updateTimerChip();
-  pzStagger($(id));
+  pzStagger($(id));pzReveal($(id));
   window.scrollTo({top:0,behavior:"smooth"});
 }
 
@@ -1360,9 +1429,9 @@ function swCommit(){
 function swDraw(){
   const sec=Math.floor(todayMin()*60),p=n=>String(n).padStart(2,"0");
   const ts=p(Math.floor(sec/3600))+":"+p(Math.floor(sec%3600/60))+":"+p(sec%60);
-  $("swTime").textContent=ts;$("miniTime").textContent=ts;
+  pzNum($("swTime"),ts);pzNum($("miniTime"),ts);
   const run=!!(state.timer&&state.timer.startedAt);
-  $("swBtn").textContent=run?"Duraklat":"Başlat";
+  pzLabel($("swBtn"),run?"Duraklat":"Başlat");
   $("swSubject").disabled=false;if(run&&document.activeElement!==$("swSubject"))$("swSubject").value=state.timer.subject||"";
   if(run){const ns=!state.timer.subject;$("swWarn").hidden=!ns;if(ns){$("swWarnText").textContent="Ders seçilmedi, süre Genel'e yazılıyor. Dersini yukarıdan seç.";$("swAnyway").hidden=true}}
   $("miniSub").textContent=run?"Odak sayacı çalışıyor"+(state.timer.subject?" · "+state.timer.subject:""):"Odak sayacı duruyor · bugünkü toplam süren";
@@ -1372,7 +1441,7 @@ function updateTimerChip(){
   const chip=$("timerChip"),run=!!(state.timer&&state.timer.startedAt),sec=document.querySelector(".section.active");
   chip.classList.toggle("show",!!window.__in&&!window.__chipHold&&!(sec&&sec.id==="work"));
   chip.classList.toggle("run",run);
-  const t=run?"Odak sayacı çalışıyor · "+$("swTime").textContent:"Odak sayacı duruyor";
+  const t=run?"Odak sayacı çalışıyor · "+($("swTime").__pzv||$("swTime").textContent):"Odak sayacı duruyor";
   chip.title=t;chip.setAttribute("aria-label",t);
 }
 const reducedMotion=()=>!!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches);
@@ -1446,7 +1515,7 @@ $("swSubject").addEventListener("change",()=>{
   swGuard();
   if(state.timer&&state.timer.startedAt){state.timer.subject=$("swSubject").value;persist();swDraw();renderSubjectStats();renderDay()}
 });
-setInterval(()=>{if(state.timer&&state.timer.startedAt)swDraw()},1000);
+setInterval(()=>{if(state.timer&&state.timer.startedAt){swDraw();goalLive()}},1000);
 setInterval(()=>{if(state.timer&&state.timer.startedAt)renderGoal()},15000);
 function renderYks(){
   const n=new Date(),today=new Date(n.getFullYear(),n.getMonth(),n.getDate());
