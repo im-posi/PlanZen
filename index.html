@@ -3457,10 +3457,10 @@ $("examDate").value=fmtDate(dayKey(new Date()));
 </script>
 
 <script>
-/* Yılbaşı karı: sadece Aralık ayında, köşedeki PlanZen logosuna basınca yağar; tekrar basınca durur. */
+/* Kış karı: sadece Aralık, Ocak ve Şubat aylarında, köşedeki PlanZen logosuna basınca yağar; tekrar basınca durur. */
 (function(){
   try{
-    if(new Date().getMonth()!==11)return;
+    var mo=new Date().getMonth();if(mo!==11&&mo!==0&&mo!==1)return;
     if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
     var logo=document.querySelector(".logo");if(!logo)return;
     document.body.classList.add("pz-xmas");
