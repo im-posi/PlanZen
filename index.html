@@ -47,6 +47,13 @@ button {cursor:pointer}
   display:grid;place-items:center;width:37px;height:37px;border-radius:13px;
   background:var(--accent);color:#171321;font-size:21px;
 }
+
+.logo-icon{cursor:default}
+body.pz-xmas .logo{cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+@media(min-width:651px){.pz-snowbtn{display:none!important}}
+#pzSnow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30;opacity:0;transition:opacity .6s}
+#pzSnow.on{opacity:1}
+@media(prefers-reduced-motion:reduce){#pzSnow{display:none!important}}
 .nav-label {font-size:10px;letter-spacing:1.6px;color:var(--muted);padding:12px 12px}
 .nav {
   border:0;background:transparent;color:var(--muted);text-align:left;
@@ -3446,6 +3453,47 @@ $("examDate").value=fmtDate(dayKey(new Date()));
   window.addEventListener("pz-logout", () => { uid = null; list = []; paint(); });
   db.auth.getSession().then(({ data }) => { if (data && data.session && data.session.user && !uid) { uid = data.session.user.id; syncToneUi(); load().then(openPending); } });
   window.__sum = { spec, html, canvas, tone };
+})();
+</script>
+
+<script>
+/* Yılbaşı karı: sadece Aralık ayında, köşedeki PlanZen logosuna basınca yağar; tekrar basınca durur. */
+(function(){
+  try{
+    if(new Date().getMonth()!==11)return;
+    if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+    var logo=document.querySelector(".logo");if(!logo)return;
+    document.body.classList.add("pz-xmas");
+    logo.setAttribute("role","button");logo.setAttribute("tabindex","0");logo.setAttribute("aria-label","Kar yağdır / durdur");
+    var cv=null,cx=null,fl=[],raf=0,on=false,W=0,H=0,dpr=1,last=0;
+    function size(){dpr=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}
+    function mk(top){return{x:Math.random()*W,y:top?-10-Math.random()*H*.2:Math.random()*H,r:1+Math.random()*2.6,v:28+Math.random()*52,a:Math.random()*6.28,w:.5+Math.random()*1.2,o:.45+Math.random()*.5}}
+    function start(){
+      if(!cv){cv=document.createElement("canvas");cv.id="pzSnow";cv.setAttribute("aria-hidden","true");document.body.appendChild(cv);cx=cv.getContext("2d");addEventListener("resize",size)}
+      size();var n=Math.round(Math.min(90,Math.max(40,W/14)));fl=[];for(var i=0;i<n;i++)fl.push(mk(false));
+      cancelAnimationFrame(raf);on=true;last=0;requestAnimationFrame(function(){cv.classList.add("on")});raf=requestAnimationFrame(tick);
+    }
+    function stop(){on=false;if(cv)cv.classList.remove("on");setTimeout(function(){if(!on){cancelAnimationFrame(raf);raf=0;if(cx)cx.clearRect(0,0,W,H)}},650)}
+    function tick(t){
+      raf=requestAnimationFrame(tick);
+      if(document.hidden){last=0;return}
+      var dt=last?Math.min((t-last)/1000,.05):.016;last=t;
+      cx.clearRect(0,0,W,H);cx.fillStyle="#fff";
+      for(var i=0;i<fl.length;i++){
+        var f=fl[i];f.y+=f.v*dt;f.a+=f.w*dt;f.x+=Math.sin(f.a)*18*dt;
+        if(f.y>H+6||f.x<-10||f.x>W+10){if(on)fl[i]=mk(true);else{f.y=H+99}}
+        cx.globalAlpha=f.o;cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.283);cx.fill();
+      }
+      cx.globalAlpha=1;
+    }
+    function toggle(){on?stop():start()}
+    var SVG='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg>';
+    document.querySelectorAll(".top-actions").forEach(function(box){
+      var b=document.createElement("button");b.className="bell-btn pz-snowbtn";b.type="button";b.setAttribute("aria-label","Kar yağdır / durdur");b.innerHTML=SVG;b.addEventListener("click",toggle);box.insertBefore(b,box.firstChild);
+    });
+    logo.addEventListener("click",toggle);
+    logo.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle()}});
+  }catch(e){}
 })();
 </script>
 
