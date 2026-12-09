@@ -1132,8 +1132,13 @@ function renderStreak(){
   const lit=todayMin()>0;$("flame").classList.toggle("lit",lit);
   $("flame").title=lit?"Bugün çalıştın, seri devam ediyor":"Bugün henüz çalışmadın";
 }
+function goalMinFor(k){
+  let m=0;state.week.forEach(w=>{if(w.week&&slotDateKey(w)===k)m+=slotMin(w)});
+  return m>0?m:Math.max(1,state.goal)*60;
+}
+const goalFromProgram=k=>state.week.some(w=>w.week&&slotMin(w)>0&&slotDateKey(w)===k);
 function goalLive(){
-  const percent=Math.round(todayMin()/(state.goal*60)*100);
+  const percent=Math.round(todayMin()/goalMinFor(dayKey(new Date()))*100);
   $("goalRing").style.setProperty("--progress",Math.min(100,percent)*3.6+"deg");
   pzNum($("goalPercent"),percent+"%");
   $("goalProgress").style.width=Math.min(100,percent)+"%";
@@ -1141,7 +1146,8 @@ function goalLive(){
 }
 function renderGoal(){
   goalLive();
-  $("goalTime").textContent=state.goal+" saat";
+  const gk=dayKey(new Date()),gm=goalMinFor(gk),fromProg=goalFromProgram(gk);
+  $("goalTime").textContent=fromProg?fmtMin(gm).replace(/ 0 dk$/,"")+" (programdan)":state.goal+" saat";
   $("goalDisplay").textContent=state.goal+" saat";
   pzNum($("questionStat"),String(solvedOn(dayKey(new Date()))));renderStreak();checkBadges();
 }
@@ -1624,7 +1630,7 @@ function renderArchive(){
     return `<details class="arch"><summary><span>${fmtShort(new Date(y,m-1,d))} – ${fmtShort(new Date(y,m-1,d+6))} ${y}</span><span class="tag">${done}/${list.length} · ${fmtPct(done/list.length*100)}</span></summary><div class="small" style="margin-top:10px;line-height:1.7">${archiveSummary(k)}</div>${days}</details>`;
   }).join("")||'<div class="empty">Henüz arşivlenmiş program yok. Haftası dolan programlar burada görünür.</div>';
 }
-function weekChanged(){persist();renderWeek();renderTasks();renderLoyalty();renderSubjectStats();renderWeak();renderWeeklyReport();checkBadges()}
+function weekChanged(){persist();renderGoal();renderWeek();renderTasks();renderLoyalty();renderSubjectStats();renderWeak();renderWeeklyReport();checkBadges()}
 function weekClick(e){
   const t=e.target,del=t.closest("[data-wdel]");
   const ed=t.closest("[data-wedit]");if(ed){openBlockEdit(Number(ed.dataset.wedit));return}
@@ -1869,13 +1875,13 @@ function showCalInfo(){
   $("calInfo").innerHTML="<b>"+safeText(dt.toLocaleDateString("tr-TR",{day:"numeric",month:"long",weekday:"long"}))+"</b> · Çalışma "+fmtMin(min)+" · Soru "+solvedOn(calSel)+(top?" · "+safeText(top):"")+' · <button class="wlink" id="calEdit" style="margin:0">Ders ders gör / düzenle</button>';
 }
 function renderCalendar(){
-  const W=20,mon=weekDates(0)[0],start=new Date(mon.getFullYear(),mon.getMonth(),mon.getDate()-(W-1)*7),goal=Math.max(1,state.goal)*60,today=dayKey(new Date());
+  const W=20,mon=weekDates(0)[0],start=new Date(mon.getFullYear(),mon.getMonth(),mon.getDate()-(W-1)*7),today=dayKey(new Date());
   let cells="",months="",active=0;
   for(let w=0;w<W;w++){
     const first=new Date(start.getFullYear(),start.getMonth(),start.getDate()+w*7);
     months+="<span>"+((w===0||first.getDate()<=7)?first.toLocaleDateString("tr-TR",{month:"short"}):"")+"</span>";
     for(let d=0;d<7;d++){
-      const dt=new Date(first.getFullYear(),first.getMonth(),first.getDate()+d),k=dayKey(dt),m=state.log[k]||0,fut=k>today;
+      const dt=new Date(first.getFullYear(),first.getMonth(),first.getDate()+d),k=dayKey(dt),m=state.log[k]||0,fut=k>today,goal=goalMinFor(k);
       const lv=fut||m<=0?0:m<goal*.25?1:m<goal*.6?2:m<goal?3:4;
       if(m>0)active++;
       cells+=`<button class="cal-cell l${lv}${fut?" fut":""}${k===today?" today":""}${k===calSel?" sel":""}" data-d="${k}" title="${fmtShort(dt)} · ${fmtMin(m)}" aria-label="${fmtShort(dt)}: ${fmtMin(m)}" ${fut?"disabled":""}></button>`;
@@ -1924,7 +1930,7 @@ function badgeCtx(){
   const hit=(tp,key)=>{const e=lastExam(tp);return !!(e&&p[key]&&e.total>=p[key])};
   const cur=weekStartKey();let loyal=false,perfect=false;
   [...new Set(state.week.map(w=>w.week))].filter(k=>k<cur).forEach(k=>{const ws=weekStats(k);if(ws.total>=5&&ws.blockPct>=90)loyal=true;if(ws.total>=5&&ws.blockPct>=100)perfect=true});
-  return {totalMin,maxDay,best:Math.max(longestStreak(),streakNow(),state.bestStreak||0),solved:totalSolved(),exams:state.exams.length,leap,targetHit:hit("TYT","targetTYT")||hit("AYT","targetAYT"),loyal,perfect,goalHit:todayMin()>=Math.max(1,state.goal)*60||keys.some(k=>state.log[k]>=Math.max(1,state.goal)*60),
+  return {totalMin,maxDay,best:Math.max(longestStreak(),streakNow(),state.bestStreak||0),solved:totalSolved(),exams:state.exams.length,leap,targetHit:hit("TYT","targetTYT")||hit("AYT","targetAYT"),loyal,perfect,goalHit:todayMin()>=goalMinFor(dayKey(new Date()))||keys.some(k=>state.log[k]>=goalMinFor(k)),
     night:(state.sessions||[]).some(x=>x.s&&x.min>=15&&(hm(x.s)>=1380||hm(x.s)<240)),early:(state.sessions||[]).some(x=>x.s&&x.min>=15&&hm(x.s)>=240&&hm(x.s)<420)};
 }
 let badgeQueue=[],badgeBusy=false;
@@ -2851,6 +2857,10 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
         if (!r.error) { ps = r.data; break; }
       }
       (ps || []).forEach(p => people[p.id] = p);
+      if (ids.some(i => !people[i])) {
+        const rn = await db.rpc("friend_names");
+        if (!rn.error) (rn.data || []).forEach(p => { if (!people[p.id]) people[p.id] = p; });
+      }
     }
     const ws = weekStartKey();
     const other = r => people[r.requester === uid ? r.addressee : r.requester];
