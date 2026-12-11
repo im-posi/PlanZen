@@ -371,6 +371,7 @@ body[data-accent="cosmic"]{--accent:#f39a5c;--pbtn:#dc6a1f}body.light[data-accen
 .badge-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
 .badge-item{display:flex;gap:10px;align-items:center;padding:10px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
 .badge-item .bi{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:23px;flex-shrink:0;background:linear-gradient(145deg,var(--accent),var(--pbtn));box-shadow:0 4px 12px var(--glass-sh)}
+.badge-item .bi{position:relative}.bi-x{position:absolute;right:-7px;bottom:-5px;min-width:24px;padding:1px 6px;border-radius:999px;font-size:11px;font-weight:800;line-height:1.5;text-align:center;color:#fff;background:linear-gradient(145deg,var(--pbtn),var(--accent));border:2px solid var(--panel);box-shadow:0 2px 6px var(--glass-sh)}
 .badge-item.locked .bi{background:var(--panel2);filter:grayscale(1);opacity:.5;box-shadow:none}.badge-item.locked{opacity:.8}
 .badge-item b{font-size:13px;display:block}.badge-item .small{font-size:11px;line-height:1.4}
 .badge-toast{--tw:min(92vw,400px);--th:72px;position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 14px);z-index:1100;display:flex;align-items:center;width:var(--th);height:var(--th);border-radius:calc(var(--th)/2);overflow:hidden;color:var(--text);
@@ -1978,6 +1979,7 @@ function mergeStates(L,R){
   M.profile={...(R.profile||{}),...(L.profile||{})};
   M.badges={...(R.badges||{}),...(L.badges||{})};
   M.bestStreak=Math.max(L.bestStreak||0,R.bestStreak||0);
+  M.badgeN={...(R.badgeN||{})};Object.keys(L.badgeN||{}).forEach(k=>{M.badgeN[k]=Math.max(M.badgeN[k]||0,L.badgeN[k]||0)});
   M.cards={...(R.cards||{})};Object.keys(L.cards||{}).forEach(k=>{const a=L.cards[k],b=M.cards[k];if(!b||(a.u||0)>=(b.u||0))M.cards[k]=a});
   // elle düzeltilen günler: en son düzelten cihazın o günkü kaydı aynen alınır
   const de={...(R.dayEdit||{})};Object.keys(L.dayEdit||{}).forEach(k=>{de[k]=Math.max(de[k]||0,L.dayEdit[k])});
@@ -2071,17 +2073,22 @@ function badgeCtx(){
   let leap=false,leapMax=0;
   ["TYT","AYT"].forEach(tp=>{const ex=state.exams.filter(e=>e.type===tp).sort((a,b)=>a.date.localeCompare(b.date));for(let i=1;i<ex.length;i++){const df=ex[i].total-ex[i-1].total;if(df>=5)leap=true;if(df>leapMax)leapMax=df}});
   const bestOf=tp=>state.exams.filter(e=>e.type===tp).reduce((a,e)=>Math.max(a,+e.total||0),0);
-  let weekend=false;
-  keys.forEach(k=>{if(!(state.log[k]>0))return;const [y,m,d]=k.split("-").map(Number),dt=new Date(y,m-1,d);if(dt.getDay()===6){const n=new Date(y,m-1,d+1);if(state.log[dayKey(n)]>0)weekend=true}});
+  let weekend=false,weekendN=0;
+  keys.forEach(k=>{if(!(state.log[k]>0))return;const [y,m,d]=k.split("-").map(Number),dt=new Date(y,m-1,d);if(dt.getDay()===6){const n=new Date(y,m-1,d+1);if(state.log[dayKey(n)]>0){weekend=true;weekendN++}}});
   const goalDays=keys.filter(k=>state.log[k]>0&&state.log[k]>=goalMinFor(k)).length;
   const longSession=(state.sessions||[]).reduce((a,x)=>Math.max(a,+x.min||0),0);
   const hit=(tp,key)=>{const e=lastExam(tp);return !!(e&&p[key]&&e.total>=p[key])};
-  const cur=weekStartKey();let loyal=false,perfect=false;
-  [...new Set(state.week.map(w=>w.week))].filter(k=>k<cur).forEach(k=>{const ws=weekStats(k);if(ws.total>=5&&ws.blockPct>=90)loyal=true;if(ws.total>=5&&ws.blockPct>=100)perfect=true});
-  return {totalMin,maxDay,best:Math.max(longestStreak(),streakNow(),state.bestStreak||0),solved:totalSolved(),exams:state.exams.length,leap,leapMax,bestTYT:bestOf("TYT"),bestAYT:bestOf("AYT"),weekend,goalDays,longSession,targetHit:hit("TYT","targetTYT")||hit("AYT","targetAYT"),loyal,perfect,goalHit:todayMin()>=goalMinFor(dayKey(new Date()))||keys.some(k=>state.log[k]>=goalMinFor(k)),
+  const cur=weekStartKey();let loyal=false,perfect=false,loyalN=0,perfectN=0;
+  [...new Set(state.week.map(w=>w.week))].filter(k=>k<cur).forEach(k=>{const ws=weekStats(k);if(ws.total>=5&&ws.blockPct>=90){loyal=true;loyalN++}if(ws.total>=5&&ws.blockPct>=100){perfect=true;perfectN++}});
+  const ss=(state.sessions||[]),dayN=f=>new Set(ss.filter(x=>x.s&&x.min>=15&&f(hm(x.s))).map(x=>x.date||"")).size;
+  const rep={early:dayN(h=>h>=240&&h<420),night:dayN(h=>h>=1380||h<240),marathon:keys.filter(k=>state.log[k]>=240).length,marathon6:keys.filter(k=>state.log[k]>=360).length,
+    session90:ss.filter(x=>+x.min>=90).length,goal:keys.filter(k=>state.log[k]>0&&state.log[k]>=goalMinFor(k)).length,weekend:weekendN,loyal:loyalN,perfect:perfectN};
+  return {totalMin,maxDay,best:Math.max(longestStreak(),streakNow(),state.bestStreak||0),solved:totalSolved(),exams:state.exams.length,rep,leap,leapMax,bestTYT:bestOf("TYT"),bestAYT:bestOf("AYT"),weekend,goalDays,longSession,targetHit:hit("TYT","targetTYT")||hit("AYT","targetAYT"),loyal,perfect,goalHit:todayMin()>=goalMinFor(dayKey(new Date()))||keys.some(k=>state.log[k]>=goalMinFor(k)),
     night:(state.sessions||[]).some(x=>x.s&&x.min>=15&&(hm(x.s)>=1380||hm(x.s)<240)),early:(state.sessions||[]).some(x=>x.s&&x.min>=15&&hm(x.s)>=240&&hm(x.s)<420)};
 }
 let badgeQueue=[],badgeBusy=false;
+// Tekrar tekrar kazanılabilen rozetler: sayıları verilerden hesaplanır, rozetler sekmesinde x2, x3 diye görünür
+const REP_BADGES=["early","night","marathon","marathon6","session90","goal","weekend","loyal","perfect"];
 const TIME_BADGES=["first","streak3","streak7","streak14","streak30","hours10","hours50","hours100","marathon","goal","night","early","hours25","hours250","hours500","streak60","streak100","marathon6","session90","weekend","goal10"];
 // Çalışma süresi düzeltilince artık hak edilmeyen süre rozetleri geri alınır
 function revokeBadges(){
@@ -2099,14 +2106,19 @@ function checkBadges(){
   const c=badgeCtx();let changed=first;
   BADGES.forEach(b=>{if(!state.badges[b.id]&&b.t(c)){state.badges[b.id]=dayKey(new Date());changed=true;if(!first)badgeQueue.push(b)}});
   if((state.bestStreak||0)!==c.best){state.bestStreak=c.best;changed=true}
+  state.badgeN=state.badgeN||{};
+  REP_BADGES.forEach(id=>{const n=c.rep[id]||0,prev=state.badgeN[id];
+    if(prev===undefined||n<prev){state.badgeN[id]=n;changed=true}
+    else if(n>prev){state.badgeN[id]=n;changed=true;const b=BADGES.find(x=>x.id===id);if(!first&&b&&!badgeQueue.some(q=>q.id===id))badgeQueue.push(b)}});
   if(changed)persist();
   renderBadges();showNextBadge();
 }
+function repChip(id){const n=(state.badgeN||{})[id]||0;return REP_BADGES.includes(id)&&n>=2?`<span class="bi-x" aria-label="${n} kez kazanıldı">x${n}</span>`:""}
 function renderBadges(){
   const got=state.badges||{};
   $("badgeCount").textContent=BADGES.filter(b=>got[b.id]).length+" / "+BADGES.length;
   $("badgeGrid").innerHTML=BADGES.map(b=>got[b.id]
-    ?`<div class="badge-item"><div class="bi">${b.i}</div><div><b>${b.n}</b><div class="small">${b.d}<br>${fmtDate(got[b.id])}</div></div></div>`
+    ?`<div class="badge-item"><div class="bi">${b.i}${repChip(b.id)}</div><div><b>${b.n}</b><div class="small">${b.d}<br>${fmtDate(got[b.id])}</div></div></div>`
     :`<div class="badge-item locked"><div class="bi">${b.i}</div><div><b>${b.n}</b><div class="small">Kilitli · ${b.d}</div></div></div>`).join("");
 }
 function showNextBadge(){
