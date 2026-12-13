@@ -2536,7 +2536,7 @@ html.pz-guest #pz-auth{display:flex}
 @keyframes pzShake{20%{transform:translateX(-6px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
 #pz-auth .pz-legalrow{margin:12px 0 0;font-size:12px;text-align:center;color:var(--muted)}
 #pz-auth .pz-legalrow button{display:inline;width:auto;margin:0;padding:2px 4px;background:none;color:var(--muted);font-size:12px;font-weight:600;text-decoration:underline;text-underline-offset:2px}
-#pz-legal{position:fixed;inset:0;z-index:100000;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(6,6,14,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#pz-legal{position:fixed;inset:0;z-index:100003;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(6,6,14,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 #pz-legal.open{display:flex}
 #pz-legal .pz-lg-box{width:100%;max-width:560px;max-height:min(86vh,720px);display:flex;flex-direction:column;border-radius:22px;background:var(--panel);color:var(--text);border:1px solid var(--glass-edge);box-shadow:0 24px 60px rgba(0,0,0,.45);overflow:hidden}
 #pz-legal .pz-lg-top{display:flex;align-items:center;gap:8px;padding:14px 14px 10px;border-bottom:1px solid var(--line)}
@@ -2551,6 +2551,31 @@ html.pz-guest #pz-auth{display:flex}
 #pz-legal .pz-lg-body p,#pz-legal .pz-lg-body li{color:var(--text);opacity:.9;margin:0 0 8px;font-size:14px}
 #pz-legal .pz-lg-body ul{margin:0 0 8px;padding-left:20px}
 #pz-legal .pz-lg-body small{color:var(--muted)}
+/* Eski üyeler için zorunlu onay + izin yok bildirimi */
+#pz-gate{position:fixed;inset:0;z-index:100001;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(6,6,14,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+#pz-gate.open{display:flex}
+#pz-gate .pz-gate-box{width:100%;max-width:400px;padding:24px;border-radius:24px;background:var(--panel);color:var(--text);border:1px solid var(--glass-edge);box-shadow:0 24px 60px rgba(0,0,0,.5);box-sizing:border-box}
+#pz-gate h2{margin:0 0 6px;font-size:23px;letter-spacing:-.4px}
+#pz-gate p{margin:0 0 8px;font-size:14px;line-height:1.5;color:var(--muted)}
+#pz-gate .pz-consent{display:flex;align-items:flex-start;gap:10px;margin:14px 2px 8px;font-size:13px;line-height:1.45;color:var(--muted);cursor:pointer}
+#pz-gate .pz-consent input{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;min-width:22px;margin:1px 0 0;padding:0;border-radius:7px;border:1.5px solid var(--line);background:color-mix(in srgb,var(--text) 6%,transparent);display:grid;place-content:center;cursor:pointer;transition:background .2s,border-color .2s,box-shadow .2s}
+#pz-gate .pz-consent input::after{content:"";width:11px;height:6px;border-left:2.5px solid #171321;border-bottom:2.5px solid #171321;transform:rotate(-45deg) scale(0);margin-top:-2px;transition:transform .18s cubic-bezier(.3,1.6,.5,1)}
+#pz-gate .pz-consent input:checked{background:linear-gradient(145deg,var(--accent),var(--pbtn));border-color:transparent}
+#pz-gate .pz-consent input:checked::after{transform:rotate(-45deg) scale(1)}
+#pz-gate .pz-consent a{color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+#pz-gate .pz-consent.bad input{border-color:#ff7a8a;box-shadow:0 0 0 3px rgba(255,122,138,.25)}
+#pz-gate .pz-consent.bad{animation:pzShake .4s}
+#pz-gate button{display:block;width:100%;border:0;padding:13px;margin-top:10px;border-radius:12px;cursor:pointer;font:700 15px inherit;font-family:inherit}
+#pz-gate .pz-primary{background:linear-gradient(145deg,var(--accent),var(--pbtn));color:#171321}
+#pz-gate .pz-secondary{background:color-mix(in srgb,var(--text) 8%,transparent);color:var(--text)}
+#pz-gate button:disabled{opacity:.6;cursor:default}
+#pz-gate #pz-gate-msg{margin:8px 0 0;font-size:13px;color:#ff9aa6}
+#pz-gate #pz-gate-msg:empty{display:none}
+.badge-toast.deny{z-index:100002}
+.badge-toast.deny .bt-circle{background:linear-gradient(145deg,#ff6b7d,#d93a52)}
+.badge-toast.deny .bt-circle svg{width:34px;height:34px;display:block;animation:btPop .6s cubic-bezier(.3,1.6,.5,1) .1s both}
+.badge-toast.deny.pop .bt-circle::after{border-color:#ff6b7d}
+
 
 html.pz-guest:not(.pz-skip) #pz-auth .pz-logo{animation:pzLogoK 4.6s backwards}
 html.pz-guest:not(.pz-skip) #pz-auth .pz-hi{animation:pzHiK 4.6s backwards}
@@ -2575,6 +2600,15 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
 @media (max-width: 650px) { #pz-userbar { bottom: 78px; } }
 </style>
 
+<div id="pz-gate" role="dialog" aria-modal="true" aria-label="Şartları kabul et"><div class="pz-gate-box">
+  <h2>Devam etmeden önce</h2>
+  <p>PlanZen'e KVKK Aydınlatma Metni, Gizlilik Politikası ve Kullanım Şartları eklendi. Uygulamayı kullanmaya devam etmek için bunları kabul etmelisin.</p>
+  <label class="pz-consent" id="pz-gate-row"><input type="checkbox" id="pz-gate-check"><span><a href="#" data-legal="kvkk">KVKK Aydınlatma Metni</a>'ni, <a href="#" data-legal="privacy">Gizlilik Politikası</a>'nı ve <a href="#" data-legal="terms">Kullanım Şartları</a>'nı okudum, kabul ediyorum.</span></label>
+  <button type="button" class="pz-primary" id="pz-gate-ok">Kabul et ve devam et</button>
+  <button type="button" class="pz-secondary" id="pz-gate-out">Çıkış yap</button>
+  <p id="pz-gate-msg" role="status"></p>
+</div></div>
+<div class="badge-toast deny" id="denyToast" hidden role="status" aria-live="polite"><div class="bt-circle"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="12.5" fill="none" stroke="#fff" stroke-width="3.2"/><rect x="9.5" y="15.2" width="15" height="3.6" rx="1.8" fill="#fff"/></svg></div><div class="bt-text"><div class="bt-small">İzin yok</div><div class="bt-name">Bunu yapamazsın</div><div class="bt-desc">Önce şartları kabul et. Uygulamadan çıkıp tekrar girince kabul penceresi açılır.</div></div></div>
 <div id="pz-legal" role="dialog" aria-modal="true" aria-label="Yasal metinler"><div class="pz-lg-box">
   <div class="pz-lg-top"><div class="pz-lg-tabs" id="pz-lg-tabs"><button type="button" data-doc="kvkk">KVKK Aydınlatma</button><button type="button" data-doc="privacy">Gizlilik</button><button type="button" data-doc="terms">Kullanım Şartları</button></div><button type="button" class="pz-lg-x" id="pz-lg-x" aria-label="Kapat">&#10005;</button></div>
   <div class="pz-lg-body" id="pz-lg-body"></div>
@@ -2748,6 +2782,61 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   const consentBox = document.getElementById("pz-consent"), consentRow = document.getElementById("pz-consent-row");
   consentBox.addEventListener("change", () => { consentRow.classList.remove("bad"); if (consentBox.checked) showMessage(""); });
 
+
+  // ---- Eski üyeler: zorunlu onay ----
+  const gate = document.getElementById("pz-gate"), gateCheck = document.getElementById("pz-gate-check"), gateRow = document.getElementById("pz-gate-row"), gateMsg = document.getElementById("pz-gate-msg"), gateOk = document.getElementById("pz-gate-ok");
+  const denyEl = document.getElementById("denyToast");
+  let consentOk = true, denyBusy = false;
+  window.__consentOk = true;
+  function setConsent(ok) { consentOk = ok; window.__consentOk = ok; gate.classList.toggle("open", !ok); if (!ok) { gateCheck.checked = false; gateMsg.textContent = ""; } }
+  function evalConsent(user) {
+    const meta = (user && user.user_metadata) || {};
+    setConsent(meta.consent_version === LEGAL_VER);
+  }
+  function showDeny() {
+    if (denyBusy) return;
+    denyBusy = true;
+    const t = denyEl;
+    t.hidden = false; t.classList.remove("wide", "pop", "out"); void t.offsetWidth;
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      t.classList.add("pop");
+      setTimeout(() => t.classList.add("wide"), 520);
+      setTimeout(() => { t.classList.remove("wide"); t.classList.add("out"); }, 3800);
+      setTimeout(() => { t.classList.remove("pop", "out"); t.hidden = true; denyBusy = false; }, 4400);
+    }));
+  }
+  function guardOn() { return !consentOk && window.__in === true; }
+  function allowedZone(el) { return !!(el && el.closest && el.closest("#pz-gate,#pz-legal,#pz-userbar,#pz-auth,#denyToast")); }
+  function deny(e) { e.preventDefault(); e.stopPropagation(); if (e.stopImmediatePropagation) e.stopImmediatePropagation(); showDeny(); }
+  ["click", "submit", "dblclick", "contextmenu"].forEach(ev => document.addEventListener(ev, e => { if (guardOn() && !allowedZone(e.target)) deny(e); }, true));
+  document.addEventListener("keydown", e => { if (guardOn() && !allowedZone(e.target) && e.key !== "Tab" && e.key !== "Escape") deny(e); }, true);
+  document.addEventListener("focusin", e => { const t = e.target; if (guardOn() && !allowedZone(t) && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) { t.blur(); showDeny(); } }, true);
+  document.addEventListener("click", e => {
+    const a = e.target.closest && e.target.closest("#pz-gate [data-legal]");
+    if (a) { e.preventDefault(); e.stopPropagation(); openLegal(a.dataset.legal); }
+  });
+  gateCheck.addEventListener("change", () => { gateRow.classList.remove("bad"); gateMsg.textContent = ""; });
+  gateOk.addEventListener("click", async () => {
+    if (!gateCheck.checked) {
+      gateRow.classList.remove("bad"); void gateRow.offsetWidth; gateRow.classList.add("bad");
+      gateMsg.textContent = "Devam etmek için kutuyu işaretleyip kabul etmelisin.";
+      return;
+    }
+    gateOk.disabled = true; gateMsg.textContent = "Kaydediliyor...";
+    try {
+      const { data, error } = await client.auth.updateUser({ data: { consent_version: LEGAL_VER, consent_at: new Date().toISOString() } });
+      if (error) throw error;
+      gateMsg.textContent = "";
+      evalConsent(data && data.user ? data.user : { user_metadata: { consent_version: LEGAL_VER } });
+    } catch (err) {
+      gateMsg.textContent = "Kaydedilemedi: " + (err.message || "bağlantını kontrol et") + ". Tekrar dene.";
+    } finally { gateOk.disabled = false; }
+  });
+  document.getElementById("pz-gate-out").addEventListener("click", async () => {
+    try { await client.auth.signOut(); } catch (_) {}
+    setConsent(true);
+  });
+
   function showMessage(text) {
     message.textContent = text;
   }
@@ -2759,6 +2848,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
     overlay.style.display = "none";
     document.getElementById("pz-userbar").style.display = "block";
     document.getElementById("pz-user-email").textContent = user.email || "Hesap";
+    evalConsent(user);
     window.dispatchEvent(new CustomEvent("pz-login", { detail: user }));
   }
 
@@ -2769,6 +2859,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
       root.classList.add("pz-guest");
     }
     overlay.style.display = "flex";
+    setConsent(true);
     document.getElementById("pz-userbar").style.display = "none";
     window.dispatchEvent(new CustomEvent("pz-logout"));
   }
