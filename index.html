@@ -250,6 +250,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .avatar.big{width:84px;height:84px;font-size:30px}
 button.profile-mini{background:none;border:0;color:inherit;text-align:left;width:100%;cursor:pointer;font:inherit}
 .yks{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.msu-x{background:none;border:0;color:var(--muted);font-size:20px;line-height:1;cursor:pointer;padding:4px 8px;border-radius:8px}.msu-x:hover{background:var(--panel2);color:var(--text)}
 .yks-days{font-size:40px;font-weight:800;letter-spacing:-1px;line-height:1.1}
 .yks-days small{font-size:15px;font-weight:600;color:var(--muted);margin-left:6px;letter-spacing:0}
 .sw-guide{flex-basis:100%;margin:6px 0 0;padding-left:18px;color:var(--muted);font-size:12px;line-height:1.8}
@@ -631,6 +632,10 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
       <div><div class="eyebrow">YKS 2027 · TYT 19 HAZİRAN</div><div class="yks-days"><span id="yksDays">–</span><small id="yksUnit">gün kaldı</small></div><div class="card-sub">TYT 19 Haziran 2027 Cumartesi, AYT 20 Haziran 2027 Pazar (ÖSYM takvimi)</div></div>
       <span class="tag" id="yksWeeks"></span>
     </div>
+    <div class="card yks" id="msuCard">
+      <div><div class="eyebrow">MSÜ 2027 · 20 MART</div><div class="yks-days"><span id="msuDays">–</span><small id="msuUnit">gün kaldı</small></div><div class="card-sub" id="msuSub"></div></div>
+      <div style="display:flex;align-items:center;gap:6px"><span class="tag" id="msuWeeks"></span><button class="msu-x" id="msuHide" type="button" aria-label="MSÜ geri sayımını gizle" title="Gizle">×</button></div>
+    </div>
     <div class="card yks" id="wkBanner" hidden>
       <div><h2>Haftalık özetin hazır 📊</h2><div class="card-sub" id="wkBannerSub"></div></div>
       <button class="btn primary" id="wkBannerBtn">Özeti gör ↗</button>
@@ -772,6 +777,10 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
         <button class="swatch" data-a="cosmic" style="background:#e8793a" aria-label="Cosmic Orange" title="Cosmic Orange"></button>
       </div>
       <div class="small" id="accentName" style="margin-top:10px"></div>
+    </div>
+    <div class="card" style="margin-bottom:16px">
+      <h2>Geri sayımlar</h2><p>Ana sayfadaki MSÜ geri sayımını gizleyebilir, istediğinde tekrar açabilirsin. YKS geri sayımı her zaman görünür.</p>
+      <div style="margin-top:12px"><button class="btn" id="msuToggle" type="button"></button></div>
     </div>
     <div style="margin-bottom:16px"><div class="card">
         <h2>Hedeflerim</h2><p>Kendine ulaşılabilir hedefler koy, ilerlemeni düzenli takip et.</p>
@@ -1675,6 +1684,30 @@ function renderYks(){
   else if(d===-1){$("yksDays").textContent="Bugün";$("yksUnit").textContent="AYT günü, başarılar! 🍀";$("yksWeeks").textContent=""}
   else{$("yksDays").textContent="✓";$("yksUnit").textContent="YKS tamamlandı";$("yksWeeks").textContent=""}
 }
+const MSU_EXAM=[2027,2,20],MSU_APPLY=[[2027,0,13],[2027,1,10]],MSU_RESULT=[2027,3,15];
+const msuHidden=()=>!!(state.msuHide&&state.msuHide.v);
+function setMsuHide(v){state.msuHide={v:!!v,t:Date.now()};persist();renderMsu()}
+function renderMsu(){
+  const card=$("msuCard");if(!card)return;
+  const hid=msuHidden();
+  card.hidden=hid;
+  $("msuToggle").textContent=hid?"MSÜ geri sayımını göster":"MSÜ geri sayımını gizle";
+  if(hid)return;
+  const n=new Date(),today=new Date(n.getFullYear(),n.getMonth(),n.getDate()),D=a=>new Date(a[0],a[1],a[2]);
+  const d=Math.round((D(MSU_EXAM)-today)/86400000),res=Math.round((D(MSU_RESULT)-today)/86400000);
+  const a0=Math.round((D(MSU_APPLY[0])-today)/86400000),a1=Math.round((D(MSU_APPLY[1])-today)/86400000);
+  if(d>0){$("msuDays").textContent=d;$("msuUnit").textContent="gün kaldı";$("msuWeeks").textContent=Math.floor(d/7)+" hafta "+d%7+" gün"}
+  else if(d===0){$("msuDays").textContent="Bugün";$("msuUnit").textContent="MSÜ sınav günü, başarılar! 🍀";$("msuWeeks").textContent=""}
+  else if(res>0){$("msuDays").textContent="✓";$("msuUnit").textContent="Sınav tamamlandı, sonuç "+res+" gün sonra";$("msuWeeks").textContent=""}
+  else{$("msuDays").textContent="✓";$("msuUnit").textContent=res===0?"Sonuçlar bugün açıklanıyor":"Sonuçlar açıklandı";$("msuWeeks").textContent=""}
+  let note="2027-MSÜ · 20 Mart 2027 Cumartesi";
+  if(a0>0)note+=" · Başvuru 13 Ocak'ta başlıyor";
+  else if(a1>=0)note+=" · Başvurular açık, son gün 10 Şubat (geç başvuru 16 Şubat)";
+  note+=" · Sonuç 15 Nisan (ÖSYM takvimi)";
+  $("msuSub").textContent=note;
+}
+$("msuHide").addEventListener("click",()=>setMsuHide(true));
+$("msuToggle").addEventListener("click",()=>setMsuHide(!msuHidden()));
 function paintAvatar(el,name,av){
   if(avatarOk(av)){el.style.backgroundImage="url('"+av+"')";el.textContent=""}
   else{el.style.backgroundImage="";el.textContent=(name||"?").trim().charAt(0).toUpperCase()||"?"}
@@ -1989,6 +2022,7 @@ function mergeStates(L,R){
   M.profile={...(R.profile||{}),...(L.profile||{})};
   M.badges={...(R.badges||{}),...(L.badges||{})};
   M.bestStreak=Math.max(L.bestStreak||0,R.bestStreak||0);
+  {const a=L.msuHide,b=R.msuHide;if(a||b)M.msuHide=(a&&(!b||(a.t||0)>=(b.t||0)))?a:b}
   M.badgeN={...(R.badgeN||{})};Object.keys(L.badgeN||{}).forEach(k=>{M.badgeN[k]=Math.max(M.badgeN[k]||0,L.badgeN[k]||0)});
   M.cards={...(R.cards||{})};Object.keys(L.cards||{}).forEach(k=>{const a=L.cards[k],b=M.cards[k];if(!b||(a.u||0)>=(b.u||0))M.cards[k]=a});
   // elle düzeltilen günler: en son düzelten cihazın o günkü kaydı aynen alınır
@@ -2479,7 +2513,7 @@ $("qSubject").innerHTML='<option value="">Ders seç</option>'+subOpts;
 setInterval(renderGreeting,60000);
 function refreshAll(){
   if(fixState(state))persist();
-  renderTasks();renderChart();renderGoal();renderHistory();renderWeek();renderProfile();renderLastExam();renderYks();swDraw();renderLoyalty();renderSubjectStats();renderGreeting();renderQToday();fillTopics();renderProfileSummary();renderWeak();renderWeeklyReport();renderWkBanner();renderBadges();
+  renderTasks();renderChart();renderGoal();renderHistory();renderWeek();renderProfile();renderLastExam();renderYks();renderMsu();swDraw();renderLoyalty();renderSubjectStats();renderGreeting();renderQToday();fillTopics();renderProfileSummary();renderWeak();renderWeeklyReport();renderWkBanner();renderBadges();
   renderExamSubjects(document.querySelector(".exam-tab.active").dataset.exam);
   $("dailyNote").value=state.note||"";$("goalInput").value=state.goal;
   applyTheme();renderThemeSettings();
