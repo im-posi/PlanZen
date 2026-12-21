@@ -483,11 +483,11 @@ body{padding-top:env(safe-area-inset-top,0px)}
 .sm-bars{position:relative;display:flex;align-items:flex-end;gap:6px;height:170px;margin:6px 0 4px;padding-bottom:20px}
 .sm-bars.thin{gap:2px}
 .sm-bcol{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative}
-.sm-bar{width:70%;min-height:2px;background:var(--sm-bar);border-radius:6px 6px 3px 3px}.sm-bar.hi{background:var(--sm-blue)}
+.sm-bar{width:70%;min-height:2px;flex-shrink:0;background:var(--sm-bar);border-radius:6px 6px 3px 3px}.sm-bar.hi{background:var(--sm-blue)}
 .sm-bars.thin .sm-bar{width:80%;border-radius:3px}
 .sm-bval{font-size:11px;color:var(--sm-muted);margin-bottom:3px}.sm-blab{position:absolute;bottom:-20px;font-size:11px;color:var(--sm-muted);white-space:nowrap}
-.sm-goal{position:absolute;left:0;right:0;border-top:2px dashed var(--sm-green);z-index:2;margin-bottom:20px;pointer-events:none}
-.sm-goal em{position:absolute;right:0;top:-18px;font-style:normal;font-size:11px;color:var(--sm-green)}
+.sm-goal{position:absolute;left:0;right:0;border-top:2px dashed var(--sm-green);z-index:2;pointer-events:none}
+.sm-panel h3 em{float:right;font-style:normal;font-weight:400;font-size:12px;line-height:20px;color:var(--sm-green)}
 .sm-line{font-size:13px;margin-top:8px}.sm-line b{font-weight:800}
 .sm-tr{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--sm-line)}
 .sm-tt{font-size:15px;min-width:46px}.sm-tn{flex:1;min-width:0;font-size:14px}.sm-tn small,.sm-li small{display:block;color:var(--sm-muted);font-size:11px;margin-top:2px}
@@ -3776,14 +3776,14 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
           + (pn.hint ? `<div class="sm-hint">${esc(pn.hint)}</div>` : "");
       } else if (pn.type === "bars") {
         const mx = Math.max(pn.goal, ...pn.items.map(i => i.m), 1) * 1.12;
-        b = `<div class="sm-bars ${pn.thin ? "thin" : ""}"><div class="sm-goal" style="bottom:${pn.goal / mx * 100}%"><em>hedef ${pn.goal}</em></div>${pn.items.map(i => `<div class="sm-bcol"><span class="sm-bval">${pn.thin ? "" : i.m}</span><div class="sm-bar ${i.hi ? "hi" : ""}" style="height:${i.m / mx * 100}%"></div><span class="sm-blab">${esc(i.l)}</span></div>`).join("")}</div>`
+        b = `<div class="sm-bars ${pn.thin ? "thin" : ""}"><div class="sm-goal" style="bottom:calc(20px + (100% - 20px) * ${(pn.goal / mx).toFixed(4)})"></div>${pn.items.map(i => `<div class="sm-bcol"><span class="sm-bval">${pn.thin ? "" : i.m}</span><div class="sm-bar ${i.hi ? "hi" : ""}" style="height:${i.m / mx * 100}%"></div><span class="sm-blab">${esc(i.l)}</span></div>`).join("")}</div>`
           + pn.lines.map(l => `<div class="sm-line">${esc(l.t)}${l.v ? `<b style="color:${CL[l.c || ""]}">${esc(l.v)}</b>` : ""}${l.r ? esc(l.r) : ""}</div>`).join("");
       } else if (pn.type === "table") {
         b = pn.rows.length ? pn.rows.map(r => `<div class="sm-tr"><span class="sm-tt">${esc(r.a)}</span><div class="sm-tn"><div>${esc(r.b)}</div>${r.c ? `<small>${esc(r.c)}</small>` : ""}</div><span class="sm-pill ${r.ok ? "ok" : "no"}">${r.ok ? "Yapıldı" : "Yapılmadı"}</span></div>`).join("") : `<div class="sm-hint">${esc(pn.empty)}</div>`;
       } else {
         b = pn.groups.map(g => `<div class="sm-gh">${esc(g.h)}</div>` + g.items.map((it, i) => `<div class="sm-li">${g.num ? `<span class="sm-n">${i + 1}</span>` : ""}<div><div>${esc(it.a)}</div>${it.b ? `<small>${esc(it.b)}</small>` : ""}</div></div>`).join("")).join("");
       }
-      return `<section class="sm-panel"><h3>${esc(pn.title)}</h3>${b}</section>`;
+      return `<section class="sm-panel"><h3>${pn.type === "bars" ? `<em>- - hedef ${pn.goal} dk</em>` : ""}${esc(pn.title)}</h3>${b}</section>`;
     }).join("");
     const n = S.notes;
     return `<div class="sm-wrap"><div class="sm-head"><div><h2>${esc(S.title)}</h2><span>${esc(S.sub)}</span></div><em>${esc(S.tag)}</em></div><div class="sm-kpis">${kp}</div><div class="sm-panels">${panels}</div><div class="sm-notes"><div><b style="color:var(--sm-green)">İyi olan</b><p>${esc(n.good)}</p></div><div><b style="color:var(--sm-coral)">Kötü olan</b><p>${esc(n.bad)}</p></div><div><b>Genel</b><p>${esc(n.general)}</p></div></div></div>`;
@@ -3823,12 +3823,12 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
         x.lineWidth = 20; x.strokeStyle = C.track; x.beginPath(); x.arc(cx, cy, r, 0, 7); x.stroke();
         x.strokeStyle = C.blue; x.lineCap = "round"; x.beginPath(); x.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.min(1, pn.pct / 100) * Math.PI * 2); x.stroke(); x.lineCap = "butt";
         T(pn.big, cx, cy + 14, { w: 800, s: 38, a: "center" });
-        let sy = cy - 22; pn.side.forEach(s => { T(s.t, px + 28 + 180, sy + (s.big ? 22 : 0), { w: s.big ? 800 : 400, s: s.big ? 38 : 26, c: s.big ? cc(s.c) : C.text }); sy += 44; });
-        let by = PY + 262; (pn.bars || []).slice(0, 5).forEach(r2 => {
+        let sy = cy - 2; pn.side.forEach(s => { T(s.t, px + 28 + 180, sy, { w: s.big ? 800 : 400, s: s.big ? 38 : 26, c: s.big ? cc(s.c) : C.text }); sy += 42; });
+        let by = PY + 264; (pn.bars || []).slice(0, 5).forEach(r2 => {
           T(r2.n, px + 28, by, { s: 24 }); T(r2.m + " dk", px + pw - 28, by, { s: 24, a: "right" });
-          rr(px + 28, by + 14, pw - 56, 12, 6, C.track); rr(px + 28, by + 14, Math.max(12, (pw - 56) * Math.min(1, r2.m / pn.scale)), 12, 6, C.blue); by += 62;
+          rr(px + 28, by + 14, pw - 56, 12, 6, C.track); rr(px + 28, by + 14, Math.max(12, (pw - 56) * Math.min(1, r2.m / pn.scale)), 12, 6, C.blue); by += 54;
         });
-        if (pn.hint) wrap(pn.hint, px + 28, Math.max(by + 6, PY + 262 + 5 * 62 > by ? by + 6 : by), pw - 56, 26, { s: 19, c: C.muted }, 3);
+        const hl = Math.floor((PY + PH - 18 - (by + 6)) / 26) + 1; if (pn.hint && hl > 0) wrap(pn.hint, px + 28, by + 6, pw - 56, 26, { s: 19, c: C.muted }, Math.min(3, hl));
       } else if (pn.type === "bars") {
         const ax = px + 28, aw = pw - 56, ay = PY + 86, ah = 240, mx = Math.max(pn.goal, ...pn.items.map(b2 => b2.m), 1) * 1.12, n = pn.items.length, slot = aw / n, bw = pn.thin ? Math.max(6, slot * 0.6) : slot * 0.62;
         pn.items.forEach((b2, j) => {
@@ -3838,7 +3838,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
           if (b2.l) T(b2.l, bx + bw / 2, ay + ah + 34, { s: 22, c: C.muted, a: "center" });
         });
         const gy = ay + ah - pn.goal / mx * ah; x.setLineDash([7, 6]); x.strokeStyle = C.green; x.lineWidth = 2.5; x.beginPath(); x.moveTo(ax, gy); x.lineTo(ax + aw, gy); x.stroke(); x.setLineDash([]);
-        T("hedef " + pn.goal, ax + aw, gy - 10, { s: 21, c: C.green, a: "right" });
+        T("- - hedef " + pn.goal + " dk", ax + aw, PY + 52, { s: 21, c: C.green, a: "right" });
         let ly = ay + ah + 84; pn.lines.forEach(l => {
           let lx = ax; T(l.t, lx, ly, { s: 26 }); font(400, 26); lx += x.measureText(l.t).width;
           if (l.v) { T(l.v, lx, ly, { w: 800, s: 26, c: cc(l.c) }); font(800, 26); lx += x.measureText(l.v).width; }
@@ -3860,17 +3860,19 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
         });
         if (pn.rows.length > MAXR) T("+" + (pn.rows.length - MAXR) + " blok daha", px + 28, ry + 30, { s: 20, c: C.muted });
       } else {
-        let ly = PY + 100;
+        // sığmayan liste kutudan taşmasın: önce görünmez ölç, gerekirse biraz küçült
+        const lay = z => { let ly = PY + 96, end = ly;
         pn.groups.forEach(gp => {
-          T(gp.h, px + 28, ly, { w: 700, s: 22, c: C.blue }); ly += 14;
+          T(gp.h, px + 28, ly, { w: 700, s: 22 * z, c: C.blue }); ly += 10 * z;
           gp.items.slice(0, 3).forEach((it, k) => {
-            ly += 36; const tx = px + 28 + (gp.num ? 44 : 0);
-            if (gp.num) { x.beginPath(); x.arc(px + 28 + 17, ly - 8, 17, 0, 7); x.fillStyle = C.track; x.fill(); T(String(k + 1), px + 28 + 17, ly, { w: 700, s: 20, a: "center" }); }
-            ly = wrap(it.a, tx, ly, pw - 56 - (gp.num ? 44 : 0), 30, { s: 24 }, 2) - 30;
-            if (it.b) { ly += 28; T(it.b, tx, ly, { s: 20, c: C.muted }); }
+            ly += 36 * z; const tx = px + 28 + (gp.num ? 44 : 0);
+            if (gp.num) { x.beginPath(); x.arc(px + 28 + 17, ly - 8 * z, 16 * z, 0, 7); x.fillStyle = C.track; x.fill(); T(String(k + 1), px + 28 + 17, ly - z, { w: 700, s: 20 * z, a: "center" }); }
+            ly = wrap(it.a, tx, ly, pw - 56 - (gp.num ? 44 : 0), 29 * z, { s: 24 * z }, 2) - 29 * z;
+            if (it.b) { ly += 26 * z; T(it.b, tx, ly, { s: 20 * z, c: C.muted }); }
           });
-          ly += 40;
-        });
+          end = ly; ly += 42 * z;
+        }); return end; };
+        let z = 1; x.globalAlpha = 0; while (z > 0.7 && lay(z) > PY + PH - 20) z -= 0.02; x.globalAlpha = 1; lay(z);
       }
     });
     // yorumlar
