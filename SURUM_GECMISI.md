@@ -1,6 +1,6 @@
 # PlanZen Sürüm Geçmişi
 
-İlk yüklemeden bugüne bütün güncellemeler, eskiden yeniye. Açıklamalar commit notlarından aynen alındı. Sürüm numaraları sonradan verildi.
+İlk yüklemeden bugüne bütün güncellemeler, eskiden yeniye. Açıklamalar commit notlarından aynen alındı, notu olmayan ilk iki sürümün açıklaması sonradan yazıldı. Sürüm numaraları sonradan verildi.
 
 | Numara | Ne zaman artar | Örnek |
 |---|---|---|
@@ -12,15 +12,19 @@ README gibi sadece belgeyi değiştiren güncellemeler numara almaz.
 
 ## 1.0.0 · 04.11.2026 01:54
 
-**Add files via upload**
+**PlanZen'in ilk sürümü yayınlandı**
 
 Tür: Büyük · Commit: `fe1e13d`
 
 ## 1.0.1 · 04.11.2026 02:05
 
-**Add files via upload**
+**Program sekmesi tek yerde toplandı**
 
 Tür: Düzeltme / küçük · Commit: `c345cb3`
+
+- Günlük ve haftalık program tek Program sekmesinde birleştirildi
+- Bu hafta / Gelecek hafta seçimi ve geçmiş haftalar için program arşivi eklendi
+- Ana ekranda günün planı gösterilmeye başlandı, örnek görevler kaldırıldı
 
 ## 1.0.2 · 04.11.2026 12:43
 
