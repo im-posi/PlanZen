@@ -731,10 +731,10 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
 
   <section class="section" id="cards">
     <div id="cdHome">
-      <div class="card"><div class="card-head"><div><h2>Hafıza Kartları</h2><div class="card-sub">Karta dokunup çevir. Bildiklerin seyrekleşir, bilmediklerin sık gelir.</div></div><span class="tag" id="cdDue">–</span></div><div id="cdDecks"></div></div>
+      <div class="card"><div class="card-head"><div><h2>Hafıza Kartları</h2><div class="card-sub">Kartlar 15'erli setler hâlinde gelir, her kartı 3 kez bilince set biter.</div></div><span class="tag" id="cdDue">–</span></div><div id="cdDecks"></div></div>
     </div>
     <div id="cdDeck" hidden>
-      <div class="card"><div class="card-head"><div><h2 id="cdDeckTitle"></h2><div class="card-sub">Bir döneme basıp çalış ya da hepsini karışık çalış.</div></div><button class="btn" id="cdBack">← Geri</button></div>
+      <div class="card"><div class="card-head"><div><h2 id="cdDeckTitle"></h2><div class="card-sub">Bir bölüme basıp çalış ya da hepsini karışık çalış.</div></div><button class="btn" id="cdBack">← Geri</button></div>
         <button class="btn primary" id="cdAll" style="margin-bottom:6px">Hepsini karışık çalış</button>
         <div id="cdPeriods"></div></div>
     </div>
@@ -2280,7 +2280,7 @@ $("wkShare").addEventListener("click",shareWeekly);
   setTimeout(done,3000);
 })();
 // ---- Hafıza kartları ----
-const BOX_DAYS=[0,0,1,3,7,16];
+const BOX_DAYS=[0,0,1,3,7,16],CD_SET=15,CD_TURS=3; // set başına kart, her kart kaç kez bilinmeli
 let DECKS=null,cdSess=null,cdDeckId=null;
 async function loadDecks(){
   if(DECKS)return DECKS;
@@ -2325,23 +2325,27 @@ function startStudy(periodId){
   const d=DECKS.decks.find(x=>x.id===cdDeckId);if(!d)return;
   const periods=periodId?d.periods.filter(p=>p.id===periodId):d.periods;
   const today=dayKey(new Date()),cs=state.cards||{},cards=periods.flatMap(p=>p.cards);
-  const due=shuffle(cards.filter(c=>cs[c.id]&&cs[c.id].d<=today)),fresh=shuffle(cards.filter(c=>!cs[c.id])).slice(0,15);
-  const queue=due.concat(fresh);
+  const due=shuffle(cards.filter(c=>cs[c.id]&&cs[c.id].d<=today)),fresh=shuffle(cards.filter(c=>!cs[c.id]));
+  const queue=shuffle(due.concat(fresh).slice(0,CD_SET)); // önce zamanı gelen tekrarlar, kalan yere yeni kart
   $("cdDeck").hidden=true;$("cdStudy").hidden=false;$("cdDone").hidden=true;
   $("cdStudyTitle").textContent=periodId?periods[0].title:d.title;
-  cdSess={queue,total:queue.length,yes:0,no:0,seen:0,cur:null,periodId:periodId||null};
+  cdSess={queue,next:[],tur:1,total:queue.length,yes:0,no:0,missed:new Set(),cur:null,periodId:periodId||null};
   if(!queue.length){$("fc").hidden=true;$("fcHint").hidden=true;$("fcActions").hidden=true;$("cdDone").hidden=false;$("cdDone").innerHTML='<p style="font-size:18px;font-weight:700">Bugünlük tekrar edilecek kart yok 🎉</p><p class="small">Yeni kartlar ya da zamanı gelen tekrarlar olunca burada görünür.</p>';$("cdStudyInfo").textContent="";$("cdBar").style.width="100%";return}
   $("fc").hidden=false;$("fcHint").hidden=false;nextCard();
 }
 function nextCard(){
   const S=cdSess;
+  if(!S.queue.length&&S.next.length){ // tur bitti: kartları karıştırıp yeni tura geç
+    const last=S.cur;S.queue=shuffle(S.next);S.next=[];S.tur++;
+    if(S.queue.length>1&&S.queue[0]===last)S.queue.push(S.queue.shift());
+  }
   if(!S.queue.length){finishStudy();return}
   const c=S.cur=S.queue[0];
   $("fc").classList.remove("flipped");$("fcActions").hidden=true;$("fcHint").hidden=false;
   const face=(el,t,tag)=>{el.innerHTML='<span class="fc-tag">'+tag+(c.demo?" · örnek kart":"")+'</span><div>'+cardText(t)+'</div>';el.classList.toggle("long",String(t).length>150)};
   face($("fcFront"),c.f,"Soru");face($("fcBack"),c.b,"Cevap");
-  $("cdStudyInfo").textContent=(S.total-S.queue.length)+" / "+S.total+" · kalan "+S.queue.length;
-  $("cdBar").style.width=(S.total?(S.total-S.queue.length)/S.total*100:0)+"%";
+  $("cdStudyInfo").textContent=S.tur+". tur / "+CD_TURS+" · bu turda kalan "+S.queue.length+" kart";
+  $("cdBar").style.width=(S.total?S.yes/(S.total*CD_TURS)*100:0)+"%";
 }
 function flipCard(){
   if(!cdSess||!cdSess.cur||$("cdStudy").hidden)return;
@@ -2350,15 +2354,20 @@ function flipCard(){
 function answerCard(ok){
   const S=cdSess;if(!S||!S.cur||!$("fc").classList.contains("flipped"))return;
   const c=S.cur,cs=state.cards=state.cards||{},st=cs[c.id]||{b:0,d:"",n:0},today=dayKey(new Date());
-  S.queue.shift();S.seen++;
-  if(ok){st.b=Math.min(5,Math.max(2,(st.b||0)+1));const nd=new Date();nd.setDate(nd.getDate()+BOX_DAYS[st.b]);st.d=dayKey(nd);S.yes++}
-  else{st.b=1;st.d=today;S.no++;S.queue.push(c)}
+  S.queue.shift();
+  if(ok){
+    S.yes++;
+    if(S.tur<CD_TURS){S.next.push(c);nextCard();return} // 3 kez bilinmeden kart öğrenilmiş sayılmaz
+    st.b=S.missed.has(c.id)?2:Math.min(5,Math.max(2,(st.b||0)+1)); // takıldığın kart yarın yine gelir
+    const nd=new Date();nd.setDate(nd.getDate()+BOX_DAYS[st.b]);st.d=dayKey(nd);
+  }else{st.b=1;st.d=today;S.no++;S.missed.add(c.id);S.queue.push(c)} // bilemediğin kart turun sonuna
   st.n=(st.n||0)+1;st.u=Date.now();cs[c.id]=st;persist();nextCard();
 }
 function finishStudy(){
   const S=cdSess;$("fc").hidden=true;$("fcHint").hidden=true;$("fcActions").hidden=true;$("cdBar").style.width="100%";
   $("cdStudyInfo").textContent="Tamamlandı";$("cdDone").hidden=false;
-  $("cdDone").innerHTML='<p style="font-size:20px;font-weight:800;margin:6px 0">Harika, bitirdin! 🎉</p><p class="small">'+S.yes+' doğru cevap · '+S.no+' kez bilemedin</p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px"><button class="btn primary" id="cdAgain">Yeniden çalış</button><button class="btn" id="cdToDeck">Dönemlere dön</button></div>';
+  const d=DECKS.decks.find(x=>x.id===cdDeckId),left=cardStats((S.periodId?d.periods.filter(p=>p.id===S.periodId):d.periods).flatMap(p=>p.cards)),more=Math.min(CD_SET,left.due+left.fresh);
+  $("cdDone").innerHTML='<p style="font-size:20px;font-weight:800;margin:6px 0">Hepsini kavradın! 🎉</p><p class="small">'+S.total+' kartın her birini '+CD_TURS+' kez bildin'+(S.missed.size?' · '+S.missed.size+' kartta takıldın, yarın yine gelecek':' · hiç takılmadın')+'</p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px">'+(more?'<button class="btn primary" id="cdAgain">Sıradaki '+more+' kart</button>':'')+'<button class="btn" id="cdToDeck">Bölümlere dön</button></div>';
 }
 $("cdDecks").addEventListener("click",async e=>{const b=e.target.closest("[data-deck]");if(!b)return;await loadDecks();openDeck(b.dataset.deck)});
 $("cdPeriods").addEventListener("click",e=>{const b=e.target.closest("[data-period]");if(b&&!b.disabled)startStudy(b.dataset.period)});
