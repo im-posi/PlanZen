@@ -536,3 +536,11 @@ Ana sayfaya 20 Mart 2027 MSÜ sınavı için geri sayım kartı eklendi. Kart gi
 Tür: Düzeltme / küçük · Commit: `7e063f6`
 
 Özet görselinde üst üste binen yazılar ve kutudan taşan satırlar düzeltildi. Grafikteki hedef çizgisi çubuklarla hizalandı.
+
+## 3.12.0 · 23.12.2026 16:02
+
+**Tarih ve coğrafya hafıza kartları eklendi**
+
+Tür: Yeni özellik · Commit: `1c4fc9e`
+
+TYT ve AYT için 14 bölümde 516 tarih kartı ve 12 bölümde 358 coğrafya kartı eklendi. Konular 2018-2026 ÖSYM sorularına bakılarak seçildi.
