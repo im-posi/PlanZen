@@ -543,4 +543,14 @@ Tür: Düzeltme / küçük · Commit: `7e063f6`
 
 Tür: Yeni özellik · Commit: `1c4fc9e`
 
-TYT ve AYT için 14 bölümde 516 tarih kartı ve 12 bölümde 358 coğrafya kartı eklendi. Konular 2018-2026 ÖSYM sorularına bakılarak seçildi.
+TYT ve AYT için 14 bölümde 706 tarih kartı ve 12 bölümde 566 coğrafya kartı eklendi. Konular 2018-2026 ÖSYM sorularına bakılarak seçildi, daha az çıkan konular da eklendi.
+
+## 3.13.0 · 23.12.2026 16:07
+
+**Hafıza kartlarında 15'erli set ve 3 tur sistemi**
+
+Tür: Yeni özellik · Commit: `eb3bad0`
+
+- Kartlar 15'erli setler hâlinde gelir, set her kart 3 kez bilinince biter
+- Bilinemeyen kart o turun sonuna gider ve yarın yeniden gelir
+- Set bitince sıradaki karta geçme düğmesi çıkar
