@@ -1953,6 +1953,76 @@
        "id": "ta-bilim-40",
        "f": "Roma'da patrici ile pleb arasındaki eşitsizliği azaltmak için yazılan kanunlar hangisidir?",
        "b": "12 Levha Kanunları"
+      },
+      {
+       "id": "ta-bilim-41",
+       "f": "Yazının bulunmasından önceki döneme ne ad verilir?",
+       "b": "Tarih öncesi (prehistorik) dönem"
+      },
+      {
+       "id": "ta-bilim-42",
+       "f": "Tarih öncesi dönemler sırasıyla hangileridir?",
+       "b": "Paleolitik, Mezolitik, Neolitik, Kalkolitik, Maden Çağı"
+      },
+      {
+       "id": "ta-bilim-43",
+       "f": "Ateşin kullanılmaya başlandığı dönem hangisidir?",
+       "b": "Paleolitik (Eski Taş) Çağ"
+      },
+      {
+       "id": "ta-bilim-44",
+       "f": "Yerleşik hayata ve tarıma geçilen dönem hangisidir?",
+       "b": "Neolitik (Yeni Taş) Çağ"
+      },
+      {
+       "id": "ta-bilim-45",
+       "f": "İlk kez merkezî imparatorluk kuran Mezopotamya uygarlığı hangisidir?",
+       "b": "Akadlar"
+      },
+      {
+       "id": "ta-bilim-46",
+       "f": "Tek tanrılı inancı benimseyen ilk uygarlık hangisidir?",
+       "b": "İbraniler"
+      },
+      {
+       "id": "ta-bilim-47",
+       "f": "İlk kütüphaneyi (Ninova) kuran uygarlık hangisidir?",
+       "b": "Asurlular"
+      },
+      {
+       "id": "ta-bilim-48",
+       "f": "Tarihte ilk düzenli posta teşkilatını kuran uygarlık hangisidir?",
+       "b": "Persler"
+      },
+      {
+       "id": "ta-bilim-49",
+       "f": "Efes, Milet ve İzmir gibi şehir devletlerinde yaşayan, özgür düşüncesiyle bilinen uygarlık hangisidir?",
+       "b": "İyonyalılar"
+      },
+      {
+       "id": "ta-bilim-50",
+       "f": "Doğu ve Batı kültürünün karışmasıyla doğan, Büyük İskender'in seferlerinin sonucu olan uygarlık hangisidir?",
+       "b": "Helenistik uygarlık"
+      },
+      {
+       "id": "ta-bilim-51",
+       "f": "Atina'da demokrasinin gelişmesinde etkili kanun yapıcılar kimlerdir?",
+       "b": "Drakon, Solon, Klistenes"
+      },
+      {
+       "id": "ta-bilim-52",
+       "f": "Hindistan'daki katı toplumsal sınıflara ne ad verilir?",
+       "b": "Kast sistemi"
+      },
+      {
+       "id": "ta-bilim-53",
+       "f": "Hristiyanlığı serbest bırakan 313 tarihli belge hangisidir?",
+       "b": "Milano Fermanı"
+      },
+      {
+       "id": "ta-bilim-54",
+       "f": "Bizans'ta Roma hukukunu derleyen imparator kimdir?",
+       "b": "Justinianus"
       }
      ]
     },
@@ -2164,6 +2234,81 @@
        "id": "ta-ilk-turk-41",
        "f": "Hükümdarın çocukları olan prenslere ne unvan verilir?",
        "b": "Tigin"
+      },
+      {
+       "id": "ta-ilk-turk-42",
+       "f": "Türklerin bilinen ilk ana yurdu neresidir?",
+       "b": "Orta Asya"
+      },
+      {
+       "id": "ta-ilk-turk-43",
+       "f": "Bilinen ilk Türk topluluklarından, altın elbiseli adamıyla tanınan hangisidir?",
+       "b": "İskitler (Sakalar)"
+      },
+      {
+       "id": "ta-ilk-turk-44",
+       "f": "İskitlerin ünlü kadın hükümdarı kimdir?",
+       "b": "Tomris Hatun"
+      },
+      {
+       "id": "ta-ilk-turk-45",
+       "f": "Altay ve Pazırık kurganlarında bulunan dünyanın en eski halılarından biri hangisidir?",
+       "b": "Pazırık Halısı"
+      },
+      {
+       "id": "ta-ilk-turk-46",
+       "f": "Türklerle Çinliler arasındaki mücadelenin en önemli ekonomik nedeni nedir?",
+       "b": "İpek Yolu'na hâkim olma isteği"
+      },
+      {
+       "id": "ta-ilk-turk-47",
+       "f": "Çinlilerin Hun akınlarına karşı yaptığı savunma yapısı hangisidir?",
+       "b": "Çin Seddi"
+      },
+      {
+       "id": "ta-ilk-turk-48",
+       "f": "Bugün Avrupa'da devletini sürdüren, Hristiyanlığı kabul etmiş Ural kökenli topluluk hangisidir?",
+       "b": "Macarlar"
+      },
+      {
+       "id": "ta-ilk-turk-49",
+       "f": "864'te Boris Han döneminde Hristiyanlığı kabul edip Slavlaşan topluluk hangisidir?",
+       "b": "Tuna Bulgarları"
+      },
+      {
+       "id": "ta-ilk-turk-50",
+       "f": "İslamiyet'i kabul eden İdil (Volga) boyundaki Türk topluluğu hangisidir?",
+       "b": "İdil Bulgarları"
+      },
+      {
+       "id": "ta-ilk-turk-51",
+       "f": "Gök Tanrı inancında ölümden sonra gidilen iyi yere ve kötü yere ne ad verilir?",
+       "b": "İyi yer uçmağ, kötü yer tamu"
+      },
+      {
+       "id": "ta-ilk-turk-52",
+       "f": "Eski Türk inancında din adamına ne ad verilir?",
+       "b": "Kam (şaman)"
+      },
+      {
+       "id": "ta-ilk-turk-53",
+       "f": "İlk Türk devletlerinde vergi toplayan görevliye ne ad verilir?",
+       "b": "Tudun"
+      },
+      {
+       "id": "ta-ilk-turk-54",
+       "f": "İlk Türk devletlerinde başbakana ve bakanlara ne ad verilir?",
+       "b": "Başbakan aygucı, bakan buyruk"
+      },
+      {
+       "id": "ta-ilk-turk-55",
+       "f": "İlk Türk devletlerinde yargıca ne ad verilir?",
+       "b": "Yargan (yargucı)"
+      },
+      {
+       "id": "ta-ilk-turk-56",
+       "f": "Uygurların hukuk ve ticaret belgeleri neyi gösterir?",
+       "b": "Yerleşik hayat ve yazılı hukukun geliştiğini"
       }
      ]
     },
@@ -2360,6 +2505,91 @@
        "id": "ta-islam-38",
        "f": "Moğolları Ayn Calut'ta durduran devlet hangisidir?",
        "b": "Memlûkler (1260)"
+      },
+      {
+       "id": "ta-islam-39",
+       "f": "İslamiyet öncesi Arap Yarımadası'ndaki döneme ne ad verilir?",
+       "b": "Cahiliye Dönemi"
+      },
+      {
+       "id": "ta-islam-40",
+       "f": "İslamiyet öncesi Mekke'de haksızlığa karşı kurulan birlik hangisidir?",
+       "b": "Hilfü'l-Fudul"
+      },
+      {
+       "id": "ta-islam-41",
+       "f": "Mekke'nin Fethi'nden sonra Hevazin ve Sakif kabileleriyle yapılan savaş hangisidir?",
+       "b": "Huneyn"
+      },
+      {
+       "id": "ta-islam-42",
+       "f": "Hz. Ömer döneminde Sasanilere karşı kazanılan savaşlar hangileridir?",
+       "b": "Kadisiye, Celula, Nihavend"
+      },
+      {
+       "id": "ta-islam-43",
+       "f": "Suriye'nin fethini sağlayan, Bizans'a karşı kazanılan savaş hangisidir?",
+       "b": "Yermük"
+      },
+      {
+       "id": "ta-islam-44",
+       "f": "Hz. Ömer döneminde kurulan ordugâh şehirleri hangileridir?",
+       "b": "Basra, Kûfe, Fustat"
+      },
+      {
+       "id": "ta-islam-45",
+       "f": "Dört Halife Dönemi'ne neden \"Cumhuriyet Dönemi\" denir?",
+       "b": "Halifeler seçimle iş başına geldiği için"
+      },
+      {
+       "id": "ta-islam-46",
+       "f": "Abbasi Devleti'nin kurulmasını sağlayan ihtilalin öncüsü kimdir?",
+       "b": "Ebu Müslim Horasani"
+      },
+      {
+       "id": "ta-islam-47",
+       "f": "Mısır'da kurulan, Şii halifeliğini temsil eden devlet hangisidir?",
+       "b": "Fatımiler"
+      },
+      {
+       "id": "ta-islam-48",
+       "f": "Arapçayı resmî dil yapan Emevi halifesi kimdir?",
+       "b": "Abdülmelik"
+      },
+      {
+       "id": "ta-islam-49",
+       "f": "Cebirin kurucusu sayılan bilgin kimdir?",
+       "b": "Harezmi"
+      },
+      {
+       "id": "ta-islam-50",
+       "f": "\"El-Kanun fi't-Tıb\" adlı tıp eserini yazan bilgin kimdir?",
+       "b": "İbni Sina"
+      },
+      {
+       "id": "ta-islam-51",
+       "f": "Muallim-i Sani (ikinci öğretmen) olarak bilinen bilgin kimdir?",
+       "b": "Farabi"
+      },
+      {
+       "id": "ta-islam-52",
+       "f": "Dünya'nın çevresini hesaplayan, Gazneliler döneminde yaşayan bilgin kimdir?",
+       "b": "Biruni"
+      },
+      {
+       "id": "ta-islam-53",
+       "f": "Optik biliminin öncüsü sayılan bilgin kimdir?",
+       "b": "İbnü'l-Heysem"
+      },
+      {
+       "id": "ta-islam-54",
+       "f": "Mukaddime'yi yazan, tarih felsefesinin kurucusu sayılan bilgin kimdir?",
+       "b": "İbn Haldun"
+      },
+      {
+       "id": "ta-islam-55",
+       "f": "Memlûklerde diğer Türk devletlerinden farklı olan yönetim özelliği nedir?",
+       "b": "Tahta soydan geçmek yerine güçlü komutanlar da çıkabilmiştir."
       }
      ]
     },
@@ -2541,6 +2771,71 @@
        "id": "ta-turk-islam-35",
        "f": "Timur neden \"han\" yerine \"emir\" unvanını kullanmıştır?",
        "b": "Cengiz Han soyundan gelmediği için (kut anlayışı ve töre)"
+      },
+      {
+       "id": "ta-turk-islam-36",
+       "f": "Türkçe ile İslam kültürünü birleştiren ilk büyük eserler hangi devlet döneminde yazılmıştır?",
+       "b": "Karahanlılar"
+      },
+      {
+       "id": "ta-turk-islam-37",
+       "f": "Gazneli Mahmut'un Hindistan seferlerinin sonuçlarından biri nedir?",
+       "b": "İslamiyet Kuzey Hindistan'da yayılmıştır."
+      },
+      {
+       "id": "ta-turk-islam-38",
+       "f": "Nizamiye Medreselerini kim kurdurmuştur?",
+       "b": "Nizamülmülk (ilk büyüğü Bağdat'ta)"
+      },
+      {
+       "id": "ta-turk-islam-39",
+       "f": "Nizamiye Medreselerinin kuruluş amaçlarından biri nedir?",
+       "b": "Batıni düşünceyle mücadele ve devlet görevlisi yetiştirmek"
+      },
+      {
+       "id": "ta-turk-islam-40",
+       "f": "Moğol İmparatorluğu'nun kurucusu kimdir?",
+       "b": "Cengiz Han"
+      },
+      {
+       "id": "ta-turk-islam-41",
+       "f": "Cengiz Han'ın yasalarına ne ad verilir?",
+       "b": "Cengiz Yasası (Yasa)"
+      },
+      {
+       "id": "ta-turk-islam-42",
+       "f": "Moğol Devleti'nin parçalanmasıyla kurulan devletler hangileridir?",
+       "b": "Altın Orda, İlhanlı, Çağatay, Kubilay (Yuan)"
+      },
+      {
+       "id": "ta-turk-islam-43",
+       "f": "Harzemşahlar Devleti'ne son veren kimlerdir?",
+       "b": "Moğollar"
+      },
+      {
+       "id": "ta-turk-islam-44",
+       "f": "Timur'un Altın Orda Devleti'ni zayıflatması hangi devletin güçlenmesini sağlamıştır?",
+       "b": "Rusya (Moskova Knezliği)"
+      },
+      {
+       "id": "ta-turk-islam-45",
+       "f": "Semerkant'ta rasathane kuran Timurlu hükümdarı kimdir?",
+       "b": "Uluğ Bey"
+      },
+      {
+       "id": "ta-turk-islam-46",
+       "f": "Hindistan'da Babür İmparatorluğu'nu kuran kimdir?",
+       "b": "Babür Şah (1526 Panipat Savaşı)"
+      },
+      {
+       "id": "ta-turk-islam-47",
+       "f": "Tac Mahal'i yaptıran Babür hükümdarı kimdir?",
+       "b": "Şah Cihan"
+      },
+      {
+       "id": "ta-turk-islam-48",
+       "f": "Safevi Devleti'nin kurucusu kimdir?",
+       "b": "Şah İsmail"
       }
      ]
     },
@@ -2672,6 +2967,51 @@
        "id": "ta-turkiye-selcuklu-25",
        "f": "Haçlı Seferleri Avrupa'da hangi düzeni zayıflatmıştır?",
        "b": "Feodaliteyi"
+      },
+      {
+       "id": "ta-turkiye-selcuklu-26",
+       "f": "Konya'daki ünlü Selçuklu medreseleri hangileridir?",
+       "b": "Karatay ve İnce Minareli Medrese"
+      },
+      {
+       "id": "ta-turkiye-selcuklu-27",
+       "f": "Sivas'taki ünlü medreseler hangileridir?",
+       "b": "Gök Medrese, Çifte Minareli Medrese"
+      },
+      {
+       "id": "ta-turkiye-selcuklu-28",
+       "f": "Anadolu'daki kadın dayanışma örgütüne ne ad verilir?",
+       "b": "Bacıyan-ı Rum"
+      },
+      {
+       "id": "ta-turkiye-selcuklu-29",
+       "f": "Rumeli ve Anadolu'nun Türkleşmesinde rol oynayan derviş gazilere ne ad verilir?",
+       "b": "Alperenler (abdallar)"
+      },
+      {
+       "id": "ta-turkiye-selcuklu-30",
+       "f": "Türkiye Selçuklularında tersane kurulan ve üs olarak kullanılan şehirler hangileridir?",
+       "b": "Alanya (Alaiye) ve Sinop"
+      },
+      {
+       "id": "ta-turkiye-selcuklu-31",
+       "f": "Türkiye Selçuklularında soyguna uğrayan tüccarın zararını devletin karşılamasına ne ad verilir?",
+       "b": "Devlet sigortası"
+      },
+      {
+       "id": "ta-turkiye-selcuklu-32",
+       "f": "Türkiye Selçuklu Devleti'nin son hükümdarı kimdir?",
+       "b": "II. Gıyaseddin Mesut"
+      },
+      {
+       "id": "ta-turkiye-selcuklu-33",
+       "f": "Haçlı Seferleri'nin dinî nedeni nedir?",
+       "b": "Kudüs'ü ve kutsal yerleri Müslümanlardan almak"
+      },
+      {
+       "id": "ta-turkiye-selcuklu-34",
+       "f": "Haçlı Seferleri sonunda Avrupa'nın öğrendiği teknikler hangileridir?",
+       "b": "Barut, pusula, kâğıt ve matbaa"
       }
      ]
     },
@@ -2808,6 +3148,46 @@
        "id": "ta-osmanli-kurulus-26",
        "f": "Osmanlı'nın Rumeli'de uyguladığı iskân politikası nedir?",
        "b": "Anadolu'dan Türkmenleri yerleştirerek fetihleri kalıcı yapma"
+      },
+      {
+       "id": "ta-osmanli-kurulus-27",
+       "f": "Osmanlı Beyliği hangi boydandır ve nereye yerleşmiştir?",
+       "b": "Kayı boyu, Söğüt ve Domaniç"
+      },
+      {
+       "id": "ta-osmanli-kurulus-28",
+       "f": "Osmanlı'nın kısa sürede büyümesinin coğrafi nedeni nedir?",
+       "b": "Bizans sınırında (uçta) kurulması"
+      },
+      {
+       "id": "ta-osmanli-kurulus-29",
+       "f": "İlk Osmanlı parasını kim bastırmıştır?",
+       "b": "Osman Bey"
+      },
+      {
+       "id": "ta-osmanli-kurulus-30",
+       "f": "Divan teşkilatını kuran padişah kimdir?",
+       "b": "Orhan Bey"
+      },
+      {
+       "id": "ta-osmanli-kurulus-31",
+       "f": "Germiyanoğullarından çeyiz, Hamitoğullarından satın alma yoluyla toprak kazanan padişah kimdir?",
+       "b": "I. Murat"
+      },
+      {
+       "id": "ta-osmanli-kurulus-32",
+       "f": "Osmanlı'nın Venedik ile yaptığı ilk deniz savaşı hangi padişah dönemindedir?",
+       "b": "Çelebi Mehmet (1416)"
+      },
+      {
+       "id": "ta-osmanli-kurulus-33",
+       "f": "Tahtını oğluna bırakıp sonra geri dönen padişah kimdir?",
+       "b": "II. Murat"
+      },
+      {
+       "id": "ta-osmanli-kurulus-34",
+       "f": "Yıldırım Bayezid'e Niğbolu Zaferi'nden sonra Abbasi halifesinin verdiği unvan nedir?",
+       "b": "Sultan-ı İklim-i Rum"
       }
      ]
     },
@@ -2954,6 +3334,56 @@
        "id": "ta-osmanli-yukselme-28",
        "f": "Osmanlı'nın doğuda en geniş sınırlara ulaştığı antlaşma hangisidir?",
        "b": "Ferhat Paşa Antlaşması (1590)"
+      },
+      {
+       "id": "ta-osmanli-yukselme-29",
+       "f": "İstanbul'un Fethi'nde kullanılan büyük toplara ne ad verilir?",
+       "b": "Şahi toplar"
+      },
+      {
+       "id": "ta-osmanli-yukselme-30",
+       "f": "İstanbul'un fethinden önce Boğaz'da yaptırılan hisar hangisidir?",
+       "b": "Rumeli Hisarı"
+      },
+      {
+       "id": "ta-osmanli-yukselme-31",
+       "f": "İstanbul'un Fethi hangi çağı kapatıp hangisini başlatmış sayılır?",
+       "b": "Orta Çağ'ı kapatıp Yeni Çağ'ı başlatır."
+      },
+      {
+       "id": "ta-osmanli-yukselme-32",
+       "f": "Karamanoğulları Beyliği'ne kesin olarak hangi padişah döneminde son verilmiştir?",
+       "b": "II. Bayezid (1487)"
+      },
+      {
+       "id": "ta-osmanli-yukselme-33",
+       "f": "İspanya'daki Müslüman ve Yahudilere yardım eden padişah kimdir?",
+       "b": "II. Bayezid (Kemal Reis görevlendirilmiştir)"
+      },
+      {
+       "id": "ta-osmanli-yukselme-34",
+       "f": "Rodos'u alan padişah kimdir?",
+       "b": "Kanuni (1522)"
+      },
+      {
+       "id": "ta-osmanli-yukselme-35",
+       "f": "Trablusgarp'ı fetheden denizci kimdir?",
+       "b": "Turgut Reis (1551)"
+      },
+      {
+       "id": "ta-osmanli-yukselme-36",
+       "f": "Dünya haritasıyla ve Kitab-ı Bahriye ile tanınan denizci kimdir?",
+       "b": "Piri Reis"
+      },
+      {
+       "id": "ta-osmanli-yukselme-37",
+       "f": "II. Viyana'dan önceki ilk Viyana kuşatmasını kim yapmıştır?",
+       "b": "Kanuni (1529)"
+      },
+      {
+       "id": "ta-osmanli-yukselme-38",
+       "f": "Girit'in fethi hangi yıl tamamlanmıştır?",
+       "b": "1669"
       }
      ]
     },
@@ -3160,6 +3590,51 @@
        "id": "ta-osmanli-kultur-40",
        "f": "Şehzadelerin yönetim deneyimi için gönderildiği yere ve hocasına ne ad verilir?",
        "b": "Sancak; hocası lala"
+      },
+      {
+       "id": "ta-osmanli-kultur-41",
+       "f": "Mimar Sinan'ın çıraklık, kalfalık ve ustalık eserleri hangileridir?",
+       "b": "Şehzadebaşı, Süleymaniye, Selimiye"
+      },
+      {
+       "id": "ta-osmanli-kultur-42",
+       "f": "Minyatür sanatının Osmanlı'daki ünlü temsilcileri kimlerdir?",
+       "b": "Matrakçı Nasuh, Nakkaş Osman, Levni"
+      },
+      {
+       "id": "ta-osmanli-kultur-43",
+       "f": "Osmanlı'da ilk rasathaneyi kim kurmuştur?",
+       "b": "Takiyüddin (1575-1577, İstanbul)"
+      },
+      {
+       "id": "ta-osmanli-kultur-44",
+       "f": "Fatih'in İstanbul'a getirdiği ünlü astronomi ve matematik bilgini kimdir?",
+       "b": "Ali Kuşçu"
+      },
+      {
+       "id": "ta-osmanli-kultur-45",
+       "f": "Cihannüma ve Keşfü'z-Zünun'un yazarı kimdir?",
+       "b": "Kâtip Çelebi"
+      },
+      {
+       "id": "ta-osmanli-kultur-46",
+       "f": "Saraydaki kadınların yaşadığı ve eğitildiği bölüm hangisidir?",
+       "b": "Harem"
+      },
+      {
+       "id": "ta-osmanli-kultur-47",
+       "f": "Topkapı Sarayı'nın dış hizmet görevlilerinin bulunduğu bölüm hangisidir?",
+       "b": "Birun"
+      },
+      {
+       "id": "ta-osmanli-kultur-48",
+       "f": "Kapıkulu ocaklarından top dökümünü ve taşınmasını yapanlar hangileridir?",
+       "b": "Topçu ve top arabacıları ocakları"
+      },
+      {
+       "id": "ta-osmanli-kultur-49",
+       "f": "Osmanlı'da ilköğretim düzeyindeki okul hangisidir?",
+       "b": "Sıbyan mektebi"
       }
      ]
     },
@@ -3326,6 +3801,66 @@
        "id": "ta-degisim-32",
        "f": "İngiltere'de kralın yetkilerini sınırlayan 1215 tarihli belge hangisidir?",
        "b": "Magna Carta"
+      },
+      {
+       "id": "ta-degisim-33",
+       "f": "Osmanlı'nın Rusya ile yaptığı ilk resmî antlaşma hangisidir?",
+       "b": "Bahçesaray Antlaşması (1681)"
+      },
+      {
+       "id": "ta-degisim-34",
+       "f": "Lale Devri'nin ünlü padişahı ve sadrazamı kimlerdir?",
+       "b": "III. Ahmet, Nevşehirli Damat İbrahim Paşa"
+      },
+      {
+       "id": "ta-degisim-35",
+       "f": "Lale Devri'nde Yalova'da açılan fabrika hangisidir?",
+       "b": "Kâğıt fabrikası"
+      },
+      {
+       "id": "ta-degisim-36",
+       "f": "XVII. yüzyıl ıslahatlarının genel özelliği nedir?",
+       "b": "Avrupa örnek alınmamış, sorunlar baskı ve şiddetle çözülmek istenmiştir."
+      },
+      {
+       "id": "ta-degisim-37",
+       "f": "Amerika'ya ulaşan ve buranın yeni bir kıta olduğunu fark eden denizciler kimlerdir?",
+       "b": "Kristof Kolomb ulaşmış, Amerigo Vespucci yeni kıta olduğunu fark etmiştir."
+      },
+      {
+       "id": "ta-degisim-38",
+       "f": "Dünya'yı dolaşan ilk sefer kimlerin adıyla anılır?",
+       "b": "Macellan ve Del Kano"
+      },
+      {
+       "id": "ta-degisim-39",
+       "f": "Keşiflerle zenginleşen, toprağa bağlı olmayan sınıf hangisidir?",
+       "b": "Burjuva sınıfı"
+      },
+      {
+       "id": "ta-degisim-40",
+       "f": "Avrupa'da hareketli harflerle matbaayı geliştiren kimdir?",
+       "b": "Gutenberg"
+      },
+      {
+       "id": "ta-degisim-41",
+       "f": "Fransa'da Protestanlara haklar tanıyan 1598 tarihli belge hangisidir?",
+       "b": "Nant Fermanı"
+      },
+      {
+       "id": "ta-degisim-42",
+       "f": "Dünya'nın Güneş çevresinde döndüğünü savunan bilim insanı kimdir?",
+       "b": "Kopernik"
+      },
+      {
+       "id": "ta-degisim-43",
+       "f": "ABD'nin bağımsızlığını ilan ettiği yıl hangisidir?",
+       "b": "1776"
+      },
+      {
+       "id": "ta-degisim-44",
+       "f": "Orta Çağ Avrupası'nda toprağa ve sınıf ayrılığına dayanan düzen hangisidir?",
+       "b": "Feodalite (derebeylik)"
       }
      ]
     },
@@ -3552,6 +4087,91 @@
        "id": "ta-denge-44",
        "f": "Sanayi Devrimi ilk nerede başlamıştır?",
        "b": "İngiltere"
+      },
+      {
+       "id": "ta-denge-45",
+       "f": "Fransız İhtilali hangi yıl olmuştur?",
+       "b": "1789"
+      },
+      {
+       "id": "ta-denge-46",
+       "f": "Fransız İhtilali'nin yaydığı düşünceler hangileridir?",
+       "b": "Milliyetçilik, özgürlük, eşitlik, adalet"
+      },
+      {
+       "id": "ta-denge-47",
+       "f": "Fransız İhtilali'nden sonra yayımlanan belge hangisidir?",
+       "b": "İnsan ve Yurttaş Hakları Bildirisi"
+      },
+      {
+       "id": "ta-denge-48",
+       "f": "Napolyon Savaşları sonrası Avrupa'yı yeniden düzenleyen kongre hangisidir?",
+       "b": "Viyana Kongresi (1815)"
+      },
+      {
+       "id": "ta-denge-49",
+       "f": "Şark Meselesi (Doğu Sorunu) ifadesi ilk nerede kullanılmıştır?",
+       "b": "Viyana Kongresi"
+      },
+      {
+       "id": "ta-denge-50",
+       "f": "İtalya ve Almanya siyasi birliklerini hangi yıllarda tamamlamıştır?",
+       "b": "İtalya 1870, Almanya 1871"
+      },
+      {
+       "id": "ta-denge-51",
+       "f": "Kavalalı sorununda Osmanlı ile Mısır arasında 1833'te yapılan antlaşma hangisidir?",
+       "b": "Kütahya Antlaşması"
+      },
+      {
+       "id": "ta-denge-52",
+       "f": "Kavalalı ordusuna karşı kaybedilen savaşlar hangileridir?",
+       "b": "Konya (1832) ve Nizip (1839)"
+      },
+      {
+       "id": "ta-denge-53",
+       "f": "Mısır'ın iç işlerinde serbest, dışta Osmanlı'ya bağlı kaldığı düzenleme hangisidir?",
+       "b": "1840 Londra Sözleşmesi"
+      },
+      {
+       "id": "ta-denge-54",
+       "f": "Kırım Savaşı'nda Osmanlı'nın yanında hangi devletler savaşmıştır?",
+       "b": "İngiltere, Fransa, Piyemonte (Sardinya)"
+      },
+      {
+       "id": "ta-denge-55",
+       "f": "İlk özel Türk gazetesi hangisidir?",
+       "b": "Tercüman-ı Ahval (1860)"
+      },
+      {
+       "id": "ta-denge-56",
+       "f": "Medreseye alternatif olarak açılan, bugünkü üniversite düzeyindeki kurum hangisidir?",
+       "b": "Darülfünun"
+      },
+      {
+       "id": "ta-denge-57",
+       "f": "İslam hukukuna dayalı ilk medeni kanun derlemesi hangisidir ve kim başkanlık etmiştir?",
+       "b": "Mecelle, Ahmet Cevdet Paşa"
+      },
+      {
+       "id": "ta-denge-58",
+       "f": "Türkçülük akımının önemli temsilcileri kimlerdir?",
+       "b": "Ziya Gökalp, Yusuf Akçura"
+      },
+      {
+       "id": "ta-denge-59",
+       "f": "Berlin Antlaşması'nda Bosna-Hersek'in yönetimi hangi devlete bırakılmıştır?",
+       "b": "Avusturya-Macaristan"
+      },
+      {
+       "id": "ta-denge-60",
+       "f": "II. Meşrutiyet'in ilanından sonra Avusturya-Macaristan hangi toprağı ilhak etmiştir?",
+       "b": "Bosna-Hersek (1908)"
+      },
+      {
+       "id": "ta-denge-61",
+       "f": "Müze-i Hümayun'un başına geçen ve eserlerin yurt dışına çıkışını yasaklayan kimdir?",
+       "b": "Osman Hamdi Bey"
       }
      ]
     },
@@ -3703,6 +4323,66 @@
        "id": "ta-yirminci-29",
        "f": "Mondros'un 24. maddesi neyi öngörür?",
        "b": "Altı doğu ilinde (Vilayet-i Sitte) karışıklık çıkarsa işgal edilebilir."
+      },
+      {
+       "id": "ta-yirminci-30",
+       "f": "I. Dünya Savaşı öncesindeki bloklar hangileridir?",
+       "b": "Üçlü İttifak (Almanya, Avusturya-Macaristan, İtalya) ve Üçlü İtilaf (İngiltere, Fransa, Rusya)"
+      },
+      {
+       "id": "ta-yirminci-31",
+       "f": "Savaş başladıktan sonra taraf değiştiren devlet hangisidir?",
+       "b": "İtalya"
+      },
+      {
+       "id": "ta-yirminci-32",
+       "f": "Osmanlı'nın savaşa girmesiyle açılan yeni cephelerin Almanya'ya yararı nedir?",
+       "b": "Yükü hafiflemiştir."
+      },
+      {
+       "id": "ta-yirminci-33",
+       "f": "ABD'nin I. Dünya Savaşı'na girme nedeni nedir?",
+       "b": "Almanya'nın denizaltı savaşıyla ABD gemilerini batırması"
+      },
+      {
+       "id": "ta-yirminci-34",
+       "f": "Rusya'nın I. Dünya Savaşı'ndan çekilmesine yol açan olay hangisidir?",
+       "b": "1917 Bolşevik İhtilali"
+      },
+      {
+       "id": "ta-yirminci-35",
+       "f": "Gizli antlaşmaları dünyaya kim açıklamıştır?",
+       "b": "Bolşevik Rusya"
+      },
+      {
+       "id": "ta-yirminci-36",
+       "f": "Mustafa Kemal'in Kafkas Cephesi'nde geri aldığı iller hangileridir?",
+       "b": "Muş ve Bitlis"
+      },
+      {
+       "id": "ta-yirminci-37",
+       "f": "Mustafa Kemal'in Şam'da kurduğu cemiyet hangisidir?",
+       "b": "Vatan ve Hürriyet Cemiyeti"
+      },
+      {
+       "id": "ta-yirminci-38",
+       "f": "1915'te Ermenilerin göç ettirilmesini düzenleyen kanun hangi adla bilinir?",
+       "b": "Sevk ve İskân Kanunu"
+      },
+      {
+       "id": "ta-yirminci-39",
+       "f": "Şerif Hüseyin isyanı hangi cepheyle ilgilidir?",
+       "b": "Hicaz-Yemen"
+      },
+      {
+       "id": "ta-yirminci-40",
+       "f": "Avusturya ve Bulgaristan ile savaş sonunda imzalanan antlaşmalar hangileridir?",
+       "b": "Avusturya: Saint Germain. Bulgaristan: Nöyyi."
+      },
+      {
+       "id": "ta-yirminci-41",
+       "f": "Macaristan ile savaş sonunda imzalanan antlaşma hangisidir?",
+       "b": "Trianon"
       }
      ]
     },
@@ -4024,6 +4704,71 @@
        "id": "ta-milli-63",
        "f": "Lozan'da kabul edilip sonra Türkiye lehine değiştirilen konular hangileridir?",
        "b": "Boğazların statüsü (Montrö) ve Suriye sınırı (Hatay)"
+      },
+      {
+       "id": "ta-milli-64",
+       "f": "Yunan ilerleyişine karşı toplanan Batı Anadolu kongreleri hangileridir?",
+       "b": "Balıkesir ve Alaşehir Kongreleri"
+      },
+      {
+       "id": "ta-milli-65",
+       "f": "İzmir'in işgalinde Yunanlara ilk kurşunu atan kimdir?",
+       "b": "Gazeteci Hasan Tahsin"
+      },
+      {
+       "id": "ta-milli-66",
+       "f": "Güney Cephesi'nde düşmana karşı savaşan kimlerdir?",
+       "b": "Kuvayımilliye (Fransızlara ve Ermenilere karşı)"
+      },
+      {
+       "id": "ta-milli-67",
+       "f": "Kurtuluş mücadelesinden dolayı Gazi, Şanlı ve Kahraman unvanı alan şehirler hangileridir?",
+       "b": "Antep, Urfa, Maraş"
+      },
+      {
+       "id": "ta-milli-68",
+       "f": "Antep ve Maraş savunmasının kahramanları kimlerdir?",
+       "b": "Antep: Şahin Bey. Maraş: Sütçü İmam."
+      },
+      {
+       "id": "ta-milli-69",
+       "f": "Millî Mücadele'de İstanbul'dan Anadolu'ya silah kaçıran gizli örgüt hangisidir?",
+       "b": "Karakol Cemiyeti, Mim Mim Grubu"
+      },
+      {
+       "id": "ta-milli-70",
+       "f": "Batı Cephesi'nin ilk komutanı kimdir?",
+       "b": "Ali Fuat Paşa"
+      },
+      {
+       "id": "ta-milli-71",
+       "f": "Mustafa Kemal askerlikten hangi tarihte istifa etmiştir?",
+       "b": "8 Temmuz 1919 (Erzurum)"
+      },
+      {
+       "id": "ta-milli-72",
+       "f": "I. TBMM hangi tarihte açılmıştır?",
+       "b": "23 Nisan 1920"
+      },
+      {
+       "id": "ta-milli-73",
+       "f": "İstiklal Marşı hangi tarihte kabul edilmiştir?",
+       "b": "12 Mart 1921"
+      },
+      {
+       "id": "ta-milli-74",
+       "f": "I. TBMM'nin aldığı ilk ekonomik karar hangi vergiyle ilgilidir?",
+       "b": "Ağnam (hayvan) vergisi"
+      },
+      {
+       "id": "ta-milli-75",
+       "f": "Maarif Kongresi Ankara'da hangi savaşlar sürerken toplanmıştır?",
+       "b": "Kütahya-Eskişehir Muharebeleri (1921)"
+      },
+      {
+       "id": "ta-milli-76",
+       "f": "Londra Konferansı'na TBMM adına kim katılmıştır?",
+       "b": "Bekir Sami Bey"
       }
      ]
     },
@@ -4215,6 +4960,86 @@
        "id": "ta-ataturk-37",
        "f": "Hatay Türkiye'ye hangi yıl katılmıştır?",
        "b": "1939"
+      },
+      {
+       "id": "ta-ataturk-38",
+       "f": "İkinci Meclis hangi önemli kararları almıştır?",
+       "b": "Lozan'ın onayı, Ankara'nın başkent olması, Cumhuriyet'in ilanı"
+      },
+      {
+       "id": "ta-ataturk-39",
+       "f": "Ankara hangi tarihte başkent olmuştur?",
+       "b": "13 Ekim 1923"
+      },
+      {
+       "id": "ta-ataturk-40",
+       "f": "Şapka Kanunu hangi yıl çıkarılmıştır?",
+       "b": "1925"
+      },
+      {
+       "id": "ta-ataturk-41",
+       "f": "Tekke, zaviye ve türbeler hangi yıl kapatılmıştır?",
+       "b": "1925"
+      },
+      {
+       "id": "ta-ataturk-42",
+       "f": "Uluslararası saat ve takvim hangi yıl kullanılmaya başlanmıştır?",
+       "b": "1926"
+      },
+      {
+       "id": "ta-ataturk-43",
+       "f": "Uluslararası ölçü birimleri hangi yıl kabul edilmiştir?",
+       "b": "1931"
+      },
+      {
+       "id": "ta-ataturk-44",
+       "f": "İzmir Suikastı girişimi hangi yıl olmuştur?",
+       "b": "1926"
+      },
+      {
+       "id": "ta-ataturk-45",
+       "f": "Menemen Olayı'nda şehit edilen öğretmen asteğmen kimdir?",
+       "b": "Kubilay (1930)"
+      },
+      {
+       "id": "ta-ataturk-46",
+       "f": "Atatürk'ün bütünleyici ilkeleri hangileridir?",
+       "b": "Millî egemenlik, millî bağımsızlık, millî birlik ve beraberlik, akılcılık ve bilimsellik, çağdaşlık, insan sevgisi, barışçılık"
+      },
+      {
+       "id": "ta-ataturk-47",
+       "f": "İstanbul Darülfünunu 1933'te hangi adı almıştır?",
+       "b": "İstanbul Üniversitesi"
+      },
+      {
+       "id": "ta-ataturk-48",
+       "f": "Yurtta sulh, cihanda sulh ilkesi neyi anlatır?",
+       "b": "Barışçı dış politika"
+      },
+      {
+       "id": "ta-ataturk-49",
+       "f": "Cumhuriyetin ilk özel bankası hangisidir?",
+       "b": "Türkiye İş Bankası (1924)"
+      },
+      {
+       "id": "ta-ataturk-50",
+       "f": "Halkın kültür düzeyini artırmak için 1932'de açılan kurum hangisidir?",
+       "b": "Halkevleri"
+      },
+      {
+       "id": "ta-ataturk-51",
+       "f": "Boğazlar Komisyonu hangi sözleşmeyle kaldırılmıştır?",
+       "b": "Montrö"
+      },
+      {
+       "id": "ta-ataturk-52",
+       "f": "Atatürk Nutuk'u hangi yıl okumuştur?",
+       "b": "1927"
+      },
+      {
+       "id": "ta-ataturk-53",
+       "f": "Altı ilke anayasaya hangi yıl girmiştir?",
+       "b": "1937"
       }
      ]
     },
@@ -4411,6 +5236,131 @@
        "id": "ta-cagdas-38",
        "f": "1996'da kopyalanan ilk memeli hangisidir?",
        "b": "Koyun Dolly"
+      },
+      {
+       "id": "ta-cagdas-39",
+       "f": "II. Dünya Savaşı'nın dönüm noktası sayılan Doğu Cephesi savaşı hangisidir?",
+       "b": "Stalingrad"
+      },
+      {
+       "id": "ta-cagdas-40",
+       "f": "Savaş sonrası düzenin görüşüldüğü 1945 konferansları hangileridir?",
+       "b": "Yalta ve Potsdam"
+      },
+      {
+       "id": "ta-cagdas-41",
+       "f": "Türkiye'nin savaşa girmesinin istendiği görüşmeler hangileridir?",
+       "b": "Adana ve Kahire Görüşmeleri (1943)"
+      },
+      {
+       "id": "ta-cagdas-42",
+       "f": "Savaş suçlularının yargılandığı mahkeme hangisidir?",
+       "b": "Nürnberg"
+      },
+      {
+       "id": "ta-cagdas-43",
+       "f": "İsrail Devleti hangi yıl kurulmuştur?",
+       "b": "1948"
+      },
+      {
+       "id": "ta-cagdas-44",
+       "f": "İsrail'in Sina, Gazze, Batı Şeria ve Golan'ı işgal ettiği savaş hangisidir?",
+       "b": "Altı Gün Savaşı (1967)"
+      },
+      {
+       "id": "ta-cagdas-45",
+       "f": "Petrol krizine yol açan 1973 savaşı hangisidir?",
+       "b": "Yom Kippur Savaşı"
+      },
+      {
+       "id": "ta-cagdas-46",
+       "f": "Mısır ile İsrail arasındaki 1978 tarihli anlaşma hangisidir?",
+       "b": "Camp David"
+      },
+      {
+       "id": "ta-cagdas-47",
+       "f": "Süveyş Kanalı'nı 1956'da millîleştiren lider kimdir?",
+       "b": "Cemal Abdünnasır"
+      },
+      {
+       "id": "ta-cagdas-48",
+       "f": "İngiltere'ye karşı pasif direnişle Hindistan'ı bağımsızlığa götüren lider kimdir?",
+       "b": "Mahatma Gandi (1947)"
+      },
+      {
+       "id": "ta-cagdas-49",
+       "f": "Çin Halk Cumhuriyeti'ni 1949'da kuran lider kimdir?",
+       "b": "Mao Zedong"
+      },
+      {
+       "id": "ta-cagdas-50",
+       "f": "ABD'nin yenilgiyle çekildiği Güneydoğu Asya savaşı hangisidir?",
+       "b": "Vietnam Savaşı"
+      },
+      {
+       "id": "ta-cagdas-51",
+       "f": "SSCB'nin 1979'da işgal ettiği ülke hangisidir?",
+       "b": "Afganistan"
+      },
+      {
+       "id": "ta-cagdas-52",
+       "f": "İran'da 1979'da ne olmuştur?",
+       "b": "İslam Devrimi olmuş, şahlık yıkılmıştır (Humeyni)."
+      },
+      {
+       "id": "ta-cagdas-53",
+       "f": "İran ile Irak arasında 1980-1988'de yaşanan savaşın bir nedeni nedir?",
+       "b": "Şattülarap su yolu sorunu"
+      },
+      {
+       "id": "ta-cagdas-54",
+       "f": "I. Körfez Savaşı'nın nedeni nedir?",
+       "b": "Irak'ın Kuveyt'i işgal etmesi (1990)"
+      },
+      {
+       "id": "ta-cagdas-55",
+       "f": "Bosna Savaşı'nı bitiren antlaşma hangisidir?",
+       "b": "Dayton (1995)"
+      },
+      {
+       "id": "ta-cagdas-56",
+       "f": "SSCB dağılınca bağımsız olan Türk cumhuriyetleri hangileridir?",
+       "b": "Azerbaycan, Kazakistan, Kırgızistan, Özbekistan, Türkmenistan"
+      },
+      {
+       "id": "ta-cagdas-57",
+       "f": "Çok partili hayatta iktidarın ilk kez seçimle değiştiği tarih hangisidir?",
+       "b": "14 Mayıs 1950"
+      },
+      {
+       "id": "ta-cagdas-58",
+       "f": "27 Mayıs 1960'ta ve 12 Eylül 1980'de ne olmuştur?",
+       "b": "Askerî darbe"
+      },
+      {
+       "id": "ta-cagdas-59",
+       "f": "Bugün yürürlükte olan anayasa hangi yılın anayasasıdır?",
+       "b": "1982"
+      },
+      {
+       "id": "ta-cagdas-60",
+       "f": "Kıbrıs'ta garantör devletler hangileridir?",
+       "b": "Türkiye, Yunanistan, İngiltere"
+      },
+      {
+       "id": "ta-cagdas-61",
+       "f": "Köy Enstitüleri hangi yıl kurulmuştur?",
+       "b": "1940"
+      },
+      {
+       "id": "ta-cagdas-62",
+       "f": "Uzaya çıkan ilk insan kimdir?",
+       "b": "Yuri Gagarin (1961)"
+      },
+      {
+       "id": "ta-cagdas-63",
+       "f": "Ay'a ayak basan ilk insan kimdir?",
+       "b": "Neil Armstrong (1969)"
       }
      ]
     }
@@ -4524,6 +5474,61 @@
        "id": "co-doga-harita-20",
        "f": "Deniz seviyesine göre eşit derinlikteki noktaları birleştiren eğriye ne ad verilir?",
        "b": "İzobat (eş derinlik eğrisi)"
+      },
+      {
+       "id": "co-doga-harita-21",
+       "f": "Yerleşmeleri inceleyen coğrafya dalı hangisidir?",
+       "b": "Yerleşme coğrafyası"
+      },
+      {
+       "id": "co-doga-harita-22",
+       "f": "Toprakları inceleyen bilim dalı hangisidir?",
+       "b": "Pedoloji"
+      },
+      {
+       "id": "co-doga-harita-23",
+       "f": "Coğrafyanın dağılış ilkesi neyi araştırır?",
+       "b": "Olayın nerelerde ve nasıl dağıldığını"
+      },
+      {
+       "id": "co-doga-harita-24",
+       "f": "Coğrafyanın bağlantı (ilgi) ilkesi neyi araştırır?",
+       "b": "Olayların birbiriyle neden-sonuç ilişkisini"
+      },
+      {
+       "id": "co-doga-harita-25",
+       "f": "Matematik konum ile özel konum arasındaki fark nedir?",
+       "b": "Matematik konum enlem ve boylamı, özel konum çevreye göre yeri belirtir."
+      },
+      {
+       "id": "co-doga-harita-26",
+       "f": "Türkiye'nin özel konum özelliklerine örnek veriniz.",
+       "b": "Üç tarafının denizlerle çevrili, boğazlara sahip ve kıtalar arasında köprü olması"
+      },
+      {
+       "id": "co-doga-harita-27",
+       "f": "Büyük ölçekli haritalarda çizgisel uzunluk nasıldır?",
+       "b": "Gerçeği daha ayrıntılı gösterir, bozulma azdır."
+      },
+      {
+       "id": "co-doga-harita-28",
+       "f": "Uzaydaki verileri toplayan sisteme ve konum bulan sisteme ne ad verilir?",
+       "b": "Uzaktan algılama ve GPS"
+      },
+      {
+       "id": "co-doga-harita-29",
+       "f": "Konumsal verileri bilgisayarda birleştirip analiz eden sisteme ne ad verilir?",
+       "b": "Coğrafi Bilgi Sistemleri (CBS)"
+      },
+      {
+       "id": "co-doga-harita-30",
+       "f": "Yükseltiyi renklerle gösteren yöntem hangisidir?",
+       "b": "Renklendirme yöntemi"
+      },
+      {
+       "id": "co-doga-harita-31",
+       "f": "Eğimi kısa, kalın veya uzun, ince çizgilerle gösteren yöntem hangisidir?",
+       "b": "Tarama yöntemi"
       }
      ]
     },
@@ -4620,6 +5625,46 @@
        "id": "co-dunya-18",
        "f": "Güneş ışınlarının düşme açısını etkileyen faktörler hangileridir?",
        "b": "Dünya'nın şekli, eksen eğikliği, günlük ve yıllık hareket, yer şekilleri"
+      },
+      {
+       "id": "co-dunya-19",
+       "f": "Dünya'nın Güneş'e en yakın ve en uzak olduğu konumlara ne ad verilir?",
+       "b": "En yakın günberi (3 Ocak), en uzak günöte (4 Temmuz)"
+      },
+      {
+       "id": "co-dunya-20",
+       "f": "Dünya'nın günlük hareketinin yönü nedir?",
+       "b": "Batıdan doğuya"
+      },
+      {
+       "id": "co-dunya-21",
+       "f": "Dünya'nın günlük hareketinin sürekli rüzgârlara etkisi nedir?",
+       "b": "Yönlerini saptırır."
+      },
+      {
+       "id": "co-dunya-22",
+       "f": "Doğudaki bir yerin yerel saati batıdakine göre nasıldır?",
+       "b": "İleridir, çünkü Güneş doğuda daha erken doğar."
+      },
+      {
+       "id": "co-dunya-23",
+       "f": "Başlangıç meridyeni nereden geçer?",
+       "b": "Greenwich (Londra)"
+      },
+      {
+       "id": "co-dunya-24",
+       "f": "Tarih değiştirme çizgisi hangi meridyendir?",
+       "b": "180° meridyeni"
+      },
+      {
+       "id": "co-dunya-25",
+       "f": "Eksen eğikliği olmasaydı ne olurdu?",
+       "b": "Mevsimler oluşmaz, gece ile gündüz hep eşit olurdu."
+      },
+      {
+       "id": "co-dunya-26",
+       "f": "Türkiye 2016'dan beri hangi ortak saati kullanır?",
+       "b": "45° doğu meridyeninin saatini (UTC+3)"
       }
      ]
     },
@@ -4781,6 +5826,86 @@
        "id": "co-iklim-31",
        "f": "İç Anadolu'da ilkbaharda görülen kısa süreli sağanaklara ne ad verilir?",
        "b": "Kırkikindi yağışları"
+      },
+      {
+       "id": "co-iklim-32",
+       "f": "Hava durumu ile iklim arasındaki fark nedir?",
+       "b": "Hava durumu kısa süreli ve dar alandaki, iklim uzun süreli ve geniş alandaki ortalamadır."
+      },
+      {
+       "id": "co-iklim-33",
+       "f": "Sıcaklığı etkileyen başlıca faktörler hangileridir?",
+       "b": "Enlem, yükselti, karasallık-denizellik, nem, bakı, okyanus akıntıları"
+      },
+      {
+       "id": "co-iklim-34",
+       "f": "Yamacın Güneş'e dönük olmasına ne ad verilir?",
+       "b": "Bakı"
+      },
+      {
+       "id": "co-iklim-35",
+       "f": "Basıncı etkileyen faktörler hangileridir?",
+       "b": "Sıcaklık, yükselti, yer çekimi, yoğunluk"
+      },
+      {
+       "id": "co-iklim-36",
+       "f": "Sıcaklık artınca basınç nasıl değişir?",
+       "b": "Azalır"
+      },
+      {
+       "id": "co-iklim-37",
+       "f": "Dinamik yüksek basınç kuşağı hangi enlemlerdedir?",
+       "b": "30° enlemleri"
+      },
+      {
+       "id": "co-iklim-38",
+       "f": "Dinamik alçak basınç kuşağı hangi enlemlerdedir?",
+       "b": "60° enlemleri"
+      },
+      {
+       "id": "co-iklim-39",
+       "f": "Rüzgâr hangi basınçtan hangisine eser?",
+       "b": "Yüksek basınçtan alçak basınca"
+      },
+      {
+       "id": "co-iklim-40",
+       "f": "Rüzgârın hızını etkileyen faktörler hangileridir?",
+       "b": "Basınç farkı, uzaklık, sürtünme, Dünya'nın dönüşü"
+      },
+      {
+       "id": "co-iklim-41",
+       "f": "Gündüz ve gece meltemlerin yönü nedir?",
+       "b": "Gündüz denizden karaya, gece karadan denize"
+      },
+      {
+       "id": "co-iklim-42",
+       "f": "Kuzeybatı Avrupa'yı ısıtan okyanus akıntısı hangisidir?",
+       "b": "Gulf Stream (Kuzey Atlantik)"
+      },
+      {
+       "id": "co-iklim-43",
+       "f": "Mutlak nem nedir?",
+       "b": "1 m³ havada bulunan su buharı miktarı"
+      },
+      {
+       "id": "co-iklim-44",
+       "f": "Sıcaklık artınca bağıl nem nasıl değişir?",
+       "b": "Azalır"
+      },
+      {
+       "id": "co-iklim-45",
+       "f": "Havadaki su buharının yerde donmasıyla oluşan yoğuşma şekli hangisidir?",
+       "b": "Kırağı"
+      },
+      {
+       "id": "co-iklim-46",
+       "f": "Türkiye'de yaz kuraklığının nedeni nedir?",
+       "b": "Dinamik yüksek basınç (Asor) ve alçalıcı hava hareketi"
+      },
+      {
+       "id": "co-iklim-47",
+       "f": "Güneydoğu Anadolu'da yazları sıcaklığı artıran kuru rüzgâr hangisidir?",
+       "b": "Samyeli"
       }
      ]
     },
@@ -4982,6 +6107,151 @@
        "id": "co-yer-sekil-39",
        "f": "Türkiye'nin yükseltisi hangi yöne doğru artar?",
        "b": "Batıdan doğuya"
+      },
+      {
+       "id": "co-yer-sekil-40",
+       "f": "Dünya'nın katmanları dıştan içe nasıl sıralanır?",
+       "b": "Yer kabuğu, manto, çekirdek"
+      },
+      {
+       "id": "co-yer-sekil-41",
+       "f": "Yer kabuğunun iki katmanı hangileridir?",
+       "b": "Sial (granitik) ve sima (bazaltik)"
+      },
+      {
+       "id": "co-yer-sekil-42",
+       "f": "Taş kömürü yataklarının oluştuğu jeolojik zaman hangisidir?",
+       "b": "I. Jeolojik Zaman (Paleozoik)"
+      },
+      {
+       "id": "co-yer-sekil-43",
+       "f": "Dinozorların yaşadığı ve sonunda yok olduğu zaman hangisidir?",
+       "b": "II. Jeolojik Zaman (Mezozoik)"
+      },
+      {
+       "id": "co-yer-sekil-44",
+       "f": "Alp-Himalaya kıvrımlarının, linyit, petrol ve tuz yataklarının oluştuğu zaman hangisidir?",
+       "b": "III. Jeolojik Zaman (Tersiyer)"
+      },
+      {
+       "id": "co-yer-sekil-45",
+       "f": "İnsanın ortaya çıktığı ve boğazların oluştuğu zaman hangisidir?",
+       "b": "IV. Jeolojik Zaman (Kuaterner)"
+      },
+      {
+       "id": "co-yer-sekil-46",
+       "f": "Egeid karası hangi zamanda çökmüştür?",
+       "b": "IV. Jeolojik Zaman"
+      },
+      {
+       "id": "co-yer-sekil-47",
+       "f": "Levhaların uzaklaştığı ve yaklaştığı sınırlarda neler oluşur?",
+       "b": "Uzaklaşan: okyanus sırtı. Yaklaşan: okyanus çukuru ve kıvrım dağları."
+      },
+      {
+       "id": "co-yer-sekil-48",
+       "f": "Dünyada deprem ve volkanların en yoğun olduğu kuşak hangisidir?",
+       "b": "Pasifik Ateş Çemberi"
+      },
+      {
+       "id": "co-yer-sekil-49",
+       "f": "İç kuvvetler hangileridir?",
+       "b": "Orojenez, epirojenez, volkanizma, depremler"
+      },
+      {
+       "id": "co-yer-sekil-50",
+       "f": "Dış kuvvetler hangileridir?",
+       "b": "Akarsu, rüzgâr, buzul, dalga ve akıntı, yer altı suları"
+      },
+      {
+       "id": "co-yer-sekil-51",
+       "f": "Kayaçların fiziksel (mekanik) parçalanması hangi iklimlerde fazladır?",
+       "b": "Kurak, yarı kurak ve soğuk iklimler"
+      },
+      {
+       "id": "co-yer-sekil-52",
+       "f": "Kimyasal çözünme hangi iklimlerde fazladır?",
+       "b": "Sıcak ve nemli iklimler"
+      },
+      {
+       "id": "co-yer-sekil-53",
+       "f": "Türkiye'nin kıvrım dağları hangileridir?",
+       "b": "Kuzey Anadolu ve Toros Dağları"
+      },
+      {
+       "id": "co-yer-sekil-54",
+       "f": "Türkiye'nin volkanik dağlarına örnek veriniz.",
+       "b": "Ağrı, Süphan, Nemrut, Tendürek, Erciyes, Hasan, Karacadağ"
+      },
+      {
+       "id": "co-yer-sekil-55",
+       "f": "Türkiye'nin en yüksek dağı hangisidir?",
+       "b": "Ağrı Dağı (5137 m)"
+      },
+      {
+       "id": "co-yer-sekil-56",
+       "f": "Türkiye'nin delta ovaları hangileridir?",
+       "b": "Çukurova, Bafra, Çarşamba, Silifke, Küçük ve Büyük Menderes, Gediz"
+      },
+      {
+       "id": "co-yer-sekil-57",
+       "f": "Türkiye'nin karstik ovaları en çok nerededir?",
+       "b": "Batı Toroslar (Elmalı, Kestel, Acıpayam)"
+      },
+      {
+       "id": "co-yer-sekil-58",
+       "f": "Tektonik ovalara örnek veriniz.",
+       "b": "Bursa, Adapazarı, Erzurum, Muş, Iğdır, Amik"
+      },
+      {
+       "id": "co-yer-sekil-59",
+       "f": "Karstik platolar hangileridir?",
+       "b": "Teke ve Taşeli"
+      },
+      {
+       "id": "co-yer-sekil-60",
+       "f": "Volkanik plato hangisidir?",
+       "b": "Erzurum-Kars"
+      },
+      {
+       "id": "co-yer-sekil-61",
+       "f": "İç Anadolu'nun platoları hangileridir?",
+       "b": "Haymana, Cihanbeyli, Obruk, Bozok"
+      },
+      {
+       "id": "co-yer-sekil-62",
+       "f": "Akarsuyun döküldüğü deniz seviyesine göre aşındırabileceği en alt düzeye ne ad verilir?",
+       "b": "Taban seviyesi"
+      },
+      {
+       "id": "co-yer-sekil-63",
+       "f": "Yatağın basamaklarından suyun düştüğü yere ve altında oyulan çukura ne ad verilir?",
+       "b": "Şelale (çağlayan) ve dev kazanı"
+      },
+      {
+       "id": "co-yer-sekil-64",
+       "f": "Akarsuların aşındırmasıyla oluşan hafif dalgalı düzlüğe ne ad verilir?",
+       "b": "Peneplen (yontukdüz)"
+      },
+      {
+       "id": "co-yer-sekil-65",
+       "f": "Akarsuyun gömülmesiyle eski tabanın basamak hâlinde kalmasına ne ad verilir?",
+       "b": "Seki (taraça)"
+      },
+      {
+       "id": "co-yer-sekil-66",
+       "f": "Karstik suyun oluşturduğu basamaklı birikim şekli hangisidir?",
+       "b": "Traverten (örnek: Pamukkale)"
+      },
+      {
+       "id": "co-yer-sekil-67",
+       "f": "Türkiye'de haliç kıyı tipi neden görülmez?",
+       "b": "Gelgit etkisi az olduğu için"
+      },
+      {
+       "id": "co-yer-sekil-68",
+       "f": "Dalmaçya kıyı tipi Türkiye'de nerede görülür?",
+       "b": "Kaş-Finike arası"
       }
      ]
     },
@@ -5158,6 +6428,121 @@
        "id": "co-su-toprak-bitki-34",
        "f": "Yamaçta yükseldikçe orman kuşakları nasıl sıralanır?",
        "b": "Geniş yapraklı, karışık, iğne yapraklı orman, sonra alpin çayır"
+      },
+      {
+       "id": "co-su-toprak-bitki-35",
+       "f": "Dünyanın en büyük okyanusu hangisidir?",
+       "b": "Büyük Okyanus (Pasifik)"
+      },
+      {
+       "id": "co-su-toprak-bitki-36",
+       "f": "Karalar en çok hangi yarım kürededir?",
+       "b": "Kuzey Yarım Küre"
+      },
+      {
+       "id": "co-su-toprak-bitki-37",
+       "f": "Gelgitin temel nedeni nedir?",
+       "b": "Ay'ın (ve Güneş'in) çekimi"
+      },
+      {
+       "id": "co-su-toprak-bitki-38",
+       "f": "Marmara'da üst ve alt akıntının yönü nedir?",
+       "b": "Üst akıntı Karadeniz'den Ege'ye, alt akıntı Ege'den Karadeniz'e"
+      },
+      {
+       "id": "co-su-toprak-bitki-39",
+       "f": "Rejimi düzenli olan akarsuların yağış ve beslenme özelliği nedir?",
+       "b": "Yağış yıla dengeli dağılır (Ekvatoral ve ılıman okyanusal)."
+      },
+      {
+       "id": "co-su-toprak-bitki-40",
+       "f": "Türkiye akarsularının ortak özellikleri nelerdir?",
+       "b": "Rejimleri düzensiz, akışları hızlı, enerji potansiyelleri yüksek; genelde taşımacılığa uygun değil"
+      },
+      {
+       "id": "co-su-toprak-bitki-41",
+       "f": "Türkiye'de sınırlarımızı aşan önemli akarsular hangileridir?",
+       "b": "Fırat, Dicle, Aras, Kura, Çoruh, Meriç, Asi"
+      },
+      {
+       "id": "co-su-toprak-bitki-42",
+       "f": "Sularını Hazar'a (kapalı havza) ulaştıran akarsular hangileridir?",
+       "b": "Aras ve Kura"
+      },
+      {
+       "id": "co-su-toprak-bitki-43",
+       "f": "Türkiye'nin en büyük üç gölü hangileridir?",
+       "b": "Van, Tuz, Beyşehir"
+      },
+      {
+       "id": "co-su-toprak-bitki-44",
+       "f": "Nemrut Gölü'nün oluşum türü nedir?",
+       "b": "Volkanik (kaldera) göl"
+      },
+      {
+       "id": "co-su-toprak-bitki-45",
+       "f": "Salda Gölü hangi ildedir?",
+       "b": "Burdur"
+      },
+      {
+       "id": "co-su-toprak-bitki-46",
+       "f": "Abant ve Yedigöller'in oluşum türü nedir?",
+       "b": "Heyelan set gölü"
+      },
+      {
+       "id": "co-su-toprak-bitki-47",
+       "f": "Bir gölün suyunun tatlı olması için ne gerekir?",
+       "b": "Fazla suyunu dışarı gönderen bir akarsuyun (gideğenin) olması"
+      },
+      {
+       "id": "co-su-toprak-bitki-48",
+       "f": "Toprağın en verimli, humusça zengin üst katmanı hangisidir?",
+       "b": "A horizonu"
+      },
+      {
+       "id": "co-su-toprak-bitki-49",
+       "f": "Toprak oluşumunu etkileyen faktörler hangileridir?",
+       "b": "İklim, ana kaya, yer şekli, canlılar, zaman"
+      },
+      {
+       "id": "co-su-toprak-bitki-50",
+       "f": "Tundra ikliminde oluşan toprak hangisidir?",
+       "b": "Tundra toprağı"
+      },
+      {
+       "id": "co-su-toprak-bitki-51",
+       "f": "Çöllerde oluşan toprak hangisidir?",
+       "b": "Çöl toprağı (sierozem)"
+      },
+      {
+       "id": "co-su-toprak-bitki-52",
+       "f": "Tuzlu ve kireçli topraklara ne ad verilir?",
+       "b": "Halomorfik (tuzlu) topraklar"
+      },
+      {
+       "id": "co-su-toprak-bitki-53",
+       "f": "Orta kuşak nemli iklim ormanlarının altında oluşan toprak hangisidir?",
+       "b": "Kahverengi orman toprağı"
+      },
+      {
+       "id": "co-su-toprak-bitki-54",
+       "f": "Türkiye'ye özgü bitkilere örnek veriniz.",
+       "b": "Kasnak meşesi, sığla (günlük) ağacı, datça hurması"
+      },
+      {
+       "id": "co-su-toprak-bitki-55",
+       "f": "Muson ormanlarının özelliği nedir?",
+       "b": "Kurak dönemde yaprağını döker."
+      },
+      {
+       "id": "co-su-toprak-bitki-56",
+       "f": "Türkiye'de orman oranı en yüksek bölge hangisidir?",
+       "b": "Karadeniz"
+      },
+      {
+       "id": "co-su-toprak-bitki-57",
+       "f": "Türkiye'de orman oranı en düşük bölge hangisidir?",
+       "b": "Güneydoğu Anadolu"
       }
      ]
     },
@@ -5329,6 +6714,91 @@
        "id": "co-nufus-33",
        "f": "Evleri ahşap olan yer ile kerpiç olan yer nerededir?",
        "b": "Ahşap: Karadeniz. Kerpiç: İç ve Güneydoğu Anadolu."
+      },
+      {
+       "id": "co-nufus-34",
+       "f": "Türkiye'de nüfus kayıtlarında 2007'den beri kullanılan sistem hangisidir?",
+       "b": "Adrese Dayalı Nüfus Kayıt Sistemi"
+      },
+      {
+       "id": "co-nufus-35",
+       "f": "Dünyada nüfusun en yoğun olduğu alanlar hangileridir?",
+       "b": "Güneydoğu Asya, Batı Avrupa, ABD'nin kuzeydoğusu"
+      },
+      {
+       "id": "co-nufus-36",
+       "f": "Dünyada nüfusun seyrek olduğu alanlar hangileridir?",
+       "b": "Çöller, kutuplar, yüksek dağlar, Ekvatoral ormanlar"
+      },
+      {
+       "id": "co-nufus-37",
+       "f": "Doğal nüfus artış hızı neyi ifade eder?",
+       "b": "Doğum oranı ile ölüm oranı arasındaki farkı"
+      },
+      {
+       "id": "co-nufus-38",
+       "f": "Nüfus artış hızı fazla olan ülkelerin sorunları nelerdir?",
+       "b": "İşsizlik, düşük kişi başı gelir, göç, çevre sorunları"
+      },
+      {
+       "id": "co-nufus-39",
+       "f": "Nüfus artış hızı az olan ülkelerin sorunları nelerdir?",
+       "b": "Yaşlanma, iş gücü açığı, sosyal güvenlik yükü"
+      },
+      {
+       "id": "co-nufus-40",
+       "f": "Türkiye'de nüfusun en yoğun olduğu bölge hangisidir?",
+       "b": "Marmara"
+      },
+      {
+       "id": "co-nufus-41",
+       "f": "Türkiye'de nüfusu en az yoğun olan bölge hangisidir?",
+       "b": "Doğu Anadolu"
+      },
+      {
+       "id": "co-nufus-42",
+       "f": "Türkiye'de nüfusun seyrek olduğu yerlere örnek veriniz.",
+       "b": "Tuz Gölü çevresi, Teke ve Taşeli platoları, Menteşe Yöresi, Hakkâri"
+      },
+      {
+       "id": "co-nufus-43",
+       "f": "Türkiye'de faal nüfusun en çok çalıştığı sektör hangisidir?",
+       "b": "Hizmet sektörü"
+      },
+      {
+       "id": "co-nufus-44",
+       "f": "Gelişmiş ülkelerde faal nüfusun sektörlere dağılımı nasıldır?",
+       "b": "En çok hizmet, en az tarım"
+      },
+      {
+       "id": "co-nufus-45",
+       "f": "Kırsaldan kente göçün başlıca nedenleri nelerdir?",
+       "b": "Tarımda makineleşme, toprağın parçalanması, iş ve eğitim imkânları"
+      },
+      {
+       "id": "co-nufus-46",
+       "f": "Şehirlerin büyümesiyle çevrelerindeki yerleşmelerle birleşmesine ne ad verilir?",
+       "b": "Konurbasyon"
+      },
+      {
+       "id": "co-nufus-47",
+       "f": "Türkiye'de turizmle büyüyen şehirler hangileridir?",
+       "b": "Antalya, Bodrum, Kuşadası, Marmaris"
+      },
+      {
+       "id": "co-nufus-48",
+       "f": "Türkiye'de maden işletmeciliğiyle gelişen şehirler hangileridir?",
+       "b": "Zonguldak, Batman, Soma"
+      },
+      {
+       "id": "co-nufus-49",
+       "f": "Bir kasabanın nüfusu ve yönetim bakımından tanımı nedir?",
+       "b": "Nüfusu genelde 2.000-20.000 olan, belediyesi bulunan yerleşme"
+      },
+      {
+       "id": "co-nufus-50",
+       "f": "Türkiye'de köy altı yerleşmelere örnek veriniz.",
+       "b": "Mezra, kom, oba, yayla, mahalle, çiftlik, dam, divan"
       }
      ]
     },
@@ -5435,6 +6905,51 @@
        "id": "co-ekosistem-20",
        "f": "Kurak alanlarda arazinin verimini yitirmesine ne ad verilir?",
        "b": "Çölleşme"
+      },
+      {
+       "id": "co-ekosistem-21",
+       "f": "Doğadaki denge için temel madde döngüleri hangileridir?",
+       "b": "Su, karbon, azot, oksijen, fosfor"
+      },
+      {
+       "id": "co-ekosistem-22",
+       "f": "Ölü organizmaları parçalayan canlılara ne ad verilir?",
+       "b": "Ayrıştırıcılar"
+      },
+      {
+       "id": "co-ekosistem-23",
+       "f": "Kanguru gibi canlıların yalnızca Avustralya'da bulunmasının nedeni nedir?",
+       "b": "Kıtanın diğerlerinden erken ayrılması (kıtaların kayması)"
+      },
+      {
+       "id": "co-ekosistem-24",
+       "f": "Biyoçeşitliliği azaltan insan etkileri nelerdir?",
+       "b": "Orman tahribi, aşırı avlanma, kirlilik, yapılaşma"
+      },
+      {
+       "id": "co-ekosistem-25",
+       "f": "Türkiye'nin biyoçeşitliliğinin zengin olmasının nedenleri nelerdir?",
+       "b": "İklim ve yer şekli çeşitliliği, üç bitki bölgesinin birleşmesi, buzul çağında sığınak olması"
+      },
+      {
+       "id": "co-ekosistem-26",
+       "f": "Türkiye'nin yer aldığı bitki coğrafyası bölgeleri hangileridir?",
+       "b": "Avrupa-Sibirya, Akdeniz, İran-Turan"
+      },
+      {
+       "id": "co-ekosistem-27",
+       "f": "Su döngüsünü kesintiye uğratan etkenler hangileridir?",
+       "b": "Şehirleşme, orman tahribi, barajlar, betonlaşma"
+      },
+      {
+       "id": "co-ekosistem-28",
+       "f": "Azot döngüsünü bozan insan etkileri nelerdir?",
+       "b": "Yapay gübre, fosil yakıt, atıklar"
+      },
+      {
+       "id": "co-ekosistem-29",
+       "f": "Kutuplardaki buzulların erimesinin sonuçları nelerdir?",
+       "b": "Deniz seviyesinin yükselmesi, kıyıların su altında kalması"
       }
      ]
     },
@@ -5601,6 +7116,76 @@
        "id": "co-tarim-32",
        "f": "Türkiye'de en çok balık hangi denizden avlanır?",
        "b": "Karadeniz"
+      },
+      {
+       "id": "co-tarim-33",
+       "f": "Türkiye'de tarımsal verimi artıran başlıca uygulamalar nelerdir?",
+       "b": "Sulama, gübreleme, iyi tohum, makineleşme, ilaçlama"
+      },
+      {
+       "id": "co-tarim-34",
+       "f": "Nadas alanlarının en fazla olduğu bölge hangisidir?",
+       "b": "İç Anadolu"
+      },
+      {
+       "id": "co-tarim-35",
+       "f": "Sera tarımının en gelişmiş olduğu bölge hangisidir?",
+       "b": "Akdeniz (Antalya, Mersin)"
+      },
+      {
+       "id": "co-tarim-36",
+       "f": "Türkiye'de tarım alanlarının bölge yüz ölçümüne oranı en yüksek bölge hangisidir?",
+       "b": "Marmara"
+      },
+      {
+       "id": "co-tarim-37",
+       "f": "Pamuk hangi iklim şartında yetişir?",
+       "b": "Yetişme döneminde su, hasatta kuraklık ister."
+      },
+      {
+       "id": "co-tarim-38",
+       "f": "Tütün en çok nerelerde yetişir?",
+       "b": "Ege, Güneydoğu Anadolu, Karadeniz"
+      },
+      {
+       "id": "co-tarim-39",
+       "f": "Keten ve kenevirin Türkiye'deki geleneksel üretim yeri neresidir?",
+       "b": "Kastamonu ve Karadeniz çevresi"
+      },
+      {
+       "id": "co-tarim-40",
+       "f": "Türkiye'de haşhaş ekimi neden devlet denetimindedir?",
+       "b": "Uyuşturucu elde edilebildiği için"
+      },
+      {
+       "id": "co-tarim-41",
+       "f": "İpek böcekçiliği hangi ilde ünlüdür?",
+       "b": "Bursa"
+      },
+      {
+       "id": "co-tarim-42",
+       "f": "Arıcılıkta öne çıkan iller hangileridir?",
+       "b": "Ordu, Muğla, Adana"
+      },
+      {
+       "id": "co-tarim-43",
+       "f": "Türkiye'de küçükbaş hayvancılığın yaygın olduğu bölgeler hangileridir?",
+       "b": "İç, Doğu ve Güneydoğu Anadolu"
+      },
+      {
+       "id": "co-tarim-44",
+       "f": "Merinos koyunu hangi bölgede yetiştirilir?",
+       "b": "Marmara (Bursa, Balıkesir)"
+      },
+      {
+       "id": "co-tarim-45",
+       "f": "Muz ve kahve gibi ürünlerin dünyada yetiştiği iklim kuşağı hangisidir?",
+       "b": "Tropikal kuşak"
+      },
+      {
+       "id": "co-tarim-46",
+       "f": "Dünyada en çok kahve üreten ülke hangisidir?",
+       "b": "Brezilya"
       }
      ]
     },
@@ -5787,6 +7372,106 @@
        "id": "co-maden-enerji-36",
        "f": "Taş kömürünün sanayide enerji kaynağı olarak ilk kullanıldığı ülke hangisidir?",
        "b": "İngiltere"
+      },
+      {
+       "id": "co-maden-enerji-37",
+       "f": "Kükürt nerede çıkarılır?",
+       "b": "Isparta (Keçiborlu)"
+      },
+      {
+       "id": "co-maden-enerji-38",
+       "f": "Cıva nerelerde çıkarılmıştır?",
+       "b": "Konya (Sarayönü), İzmir (Ödemiş, Karaburun)"
+      },
+      {
+       "id": "co-maden-enerji-39",
+       "f": "Kaya tuzu nerelerde çıkarılır?",
+       "b": "Çankırı, Iğdır (Tuzluca), Nevşehir (Gülşehir)"
+      },
+      {
+       "id": "co-maden-enerji-40",
+       "f": "Altın nerelerde çıkarılır?",
+       "b": "İzmir (Bergama), Uşak (Eşme), Gümüşhane, Erzincan (İliç)"
+      },
+      {
+       "id": "co-maden-enerji-41",
+       "f": "Barit nerelerde çıkarılır?",
+       "b": "Muş, Antalya, Isparta"
+      },
+      {
+       "id": "co-maden-enerji-42",
+       "f": "Zımpara taşı nerelerde çıkarılır?",
+       "b": "Aydın, Muğla, İzmir"
+      },
+      {
+       "id": "co-maden-enerji-43",
+       "f": "Volfram (tungsten) nerede çıkarılır?",
+       "b": "Bursa (Uludağ)"
+      },
+      {
+       "id": "co-maden-enerji-44",
+       "f": "Manganez nerelerde çıkarılır?",
+       "b": "Denizli (Tavas), Zonguldak (Ereğli), Artvin"
+      },
+      {
+       "id": "co-maden-enerji-45",
+       "f": "Asbest (amyant) neden artık kullanılmaz?",
+       "b": "Kanserojen olduğu için"
+      },
+      {
+       "id": "co-maden-enerji-46",
+       "f": "Trona (doğal soda) nerede çıkarılır?",
+       "b": "Ankara (Beypazarı)"
+      },
+      {
+       "id": "co-maden-enerji-47",
+       "f": "Türkiye hangi enerji kaynaklarında dışa bağımlıdır?",
+       "b": "Petrol ve doğal gaz"
+      },
+      {
+       "id": "co-maden-enerji-48",
+       "f": "Atatürk Barajı'nın yanında Fırat üzerindeki diğer büyük barajlar hangileridir?",
+       "b": "Keban, Karakaya, Birecik, Karkamış"
+      },
+      {
+       "id": "co-maden-enerji-49",
+       "f": "Jeotermalin kullanım alanları nelerdir?",
+       "b": "Elektrik, konut ve sera ısıtma, kaplıca turizmi"
+      },
+      {
+       "id": "co-maden-enerji-50",
+       "f": "Türkiye'nin ilk rüzgâr santrali nerede kurulmuştur?",
+       "b": "İzmir (Çeşme)"
+      },
+      {
+       "id": "co-maden-enerji-51",
+       "f": "Sanayinin kuruluş yerini etkileyen faktörler hangileridir?",
+       "b": "Ham madde, enerji, ulaşım, iş gücü, sermaye, pazar"
+      },
+      {
+       "id": "co-maden-enerji-52",
+       "f": "Otomotiv sanayisinin geliştiği iller hangileridir?",
+       "b": "Bursa, Kocaeli, Sakarya"
+      },
+      {
+       "id": "co-maden-enerji-53",
+       "f": "Türkiye'de petrokimya tesisi nerededir?",
+       "b": "İzmir (Aliağa)"
+      },
+      {
+       "id": "co-maden-enerji-54",
+       "f": "Kâğıt fabrikaları hangi ham maddeye yakın kurulur?",
+       "b": "Ormana (oduna)"
+      },
+      {
+       "id": "co-maden-enerji-55",
+       "f": "Pamuklu dokumanın geliştiği iller hangileridir?",
+       "b": "Denizli, Gaziantep, Adana, Kahramanmaraş"
+      },
+      {
+       "id": "co-maden-enerji-56",
+       "f": "Halı dokumacılığıyla ünlü yerler hangileridir?",
+       "b": "Isparta, Uşak, Gördes, Hereke"
       }
      ]
     },
@@ -5973,6 +7658,116 @@
        "id": "co-ulasim-turizm-36",
        "f": "Rafting için uygun akarsular hangileridir?",
        "b": "Çoruh, Köprüçay, Melen, Dalaman"
+      },
+      {
+       "id": "co-ulasim-turizm-37",
+       "f": "Kara yollarında doğu-batı yönünün kolay olmasının nedeni nedir?",
+       "b": "Dağların doğu-batı uzanması"
+      },
+      {
+       "id": "co-ulasim-turizm-38",
+       "f": "Türkiye'nin hinterlandı en geniş limanları hangileridir?",
+       "b": "İstanbul, İzmir, Mersin"
+      },
+      {
+       "id": "co-ulasim-turizm-39",
+       "f": "Sinop Limanı doğal liman olduğu hâlde neden gelişmemiştir?",
+       "b": "Hinterlandı dar, iç kesimle ulaşımı zor"
+      },
+      {
+       "id": "co-ulasim-turizm-40",
+       "f": "Türkiye'nin en çok ihracat yaptığı ülke hangisidir?",
+       "b": "Almanya"
+      },
+      {
+       "id": "co-ulasim-turizm-41",
+       "f": "Türkiye'nin ihracatında en büyük pay hangi ürün grubundadır?",
+       "b": "Sanayi ürünleri"
+      },
+      {
+       "id": "co-ulasim-turizm-42",
+       "f": "Tarihî İpek Yolu nereden başlayıp nereye uzanırdı?",
+       "b": "Çin'den Anadolu ve Akdeniz üzerinden Avrupa'ya"
+      },
+      {
+       "id": "co-ulasim-turizm-43",
+       "f": "Baharat Yolu nereden başlardı?",
+       "b": "Hindistan"
+      },
+      {
+       "id": "co-ulasim-turizm-44",
+       "f": "Rusya gazını Karadeniz'in altından Türkiye'ye taşıyan hatlar hangileridir?",
+       "b": "Mavi Akım ve TürkAkım"
+      },
+      {
+       "id": "co-ulasim-turizm-45",
+       "f": "Irak petrolünü Türkiye'ye taşıyan boru hattı hangisidir?",
+       "b": "Kerkük-Yumurtalık (Ceyhan)"
+      },
+      {
+       "id": "co-ulasim-turizm-46",
+       "f": "Bakü-Tiflis-Kars hattı hangi ulaşım türündedir?",
+       "b": "Demir yolu"
+      },
+      {
+       "id": "co-ulasim-turizm-47",
+       "f": "Dünya ticaretinin yoğunlaştığı üç merkez hangileridir?",
+       "b": "Kuzey Amerika, Batı Avrupa, Doğu Asya"
+      },
+      {
+       "id": "co-ulasim-turizm-48",
+       "f": "İnanç turizmi merkezlerine örnek veriniz.",
+       "b": "Meryem Ana Evi (Selçuk), Sümela (Trabzon), Mevlana (Konya), Balıklıgöl (Şanlıurfa)"
+      },
+      {
+       "id": "co-ulasim-turizm-49",
+       "f": "Türkiye'nin en ünlü mağaralarına örnek veriniz.",
+       "b": "Damlataş, Karain, İnsuyu, Cehennem-Cennet"
+      },
+      {
+       "id": "co-ulasim-turizm-50",
+       "f": "Kaplıca ve içmelere dayanan turizm türü hangisidir?",
+       "b": "Sağlık (termal) turizmi"
+      },
+      {
+       "id": "co-ulasim-turizm-51",
+       "f": "Turizmin ekonomiye temel katkıları nelerdir?",
+       "b": "Döviz, istihdam, bölgesel gelişme"
+      },
+      {
+       "id": "co-ulasim-turizm-52",
+       "f": "UNESCO listesindeki Çatalhöyük ve Göbeklitepe hangi illerdedir?",
+       "b": "Çatalhöyük Konya, Göbeklitepe Şanlıurfa"
+      },
+      {
+       "id": "co-ulasim-turizm-53",
+       "f": "UNESCO listesindeki Gordion ve Arslantepe hangi illerdedir?",
+       "b": "Gordion Ankara, Arslantepe Malatya"
+      },
+      {
+       "id": "co-ulasim-turizm-54",
+       "f": "UNESCO listesindeki Aphrodisias hangi ildedir?",
+       "b": "Aydın"
+      },
+      {
+       "id": "co-ulasim-turizm-55",
+       "f": "UNESCO listesindeki Cumalıkızık hangi ildedir?",
+       "b": "Bursa"
+      },
+      {
+       "id": "co-ulasim-turizm-56",
+       "f": "UNESCO listesindeki Xanthos-Letoon hangi illerdedir?",
+       "b": "Antalya ve Muğla"
+      },
+      {
+       "id": "co-ulasim-turizm-57",
+       "f": "UNESCO listesindeki Diyarbakır alanı hangisidir?",
+       "b": "Diyarbakır Kalesi ve Hevsel Bahçeleri"
+      },
+      {
+       "id": "co-ulasim-turizm-58",
+       "f": "DAP hangi bölgeyi kalkındırmayı amaçlar?",
+       "b": "Doğu Anadolu"
       }
      ]
     },
@@ -6164,6 +7959,131 @@
        "id": "co-bolge-orgut-37",
        "f": "Yer altı kaynaklarının zengin olması neden tek başına gelişmişlik ölçütü sayılmaz?",
        "b": "Kaynağı işleyecek sanayi, sermaye ve teknoloji de gerekir."
+      },
+      {
+       "id": "co-bolge-orgut-38",
+       "f": "Kültürü oluşturan maddi öğelere örnek veriniz.",
+       "b": "Mimari, giyim, araç gereç"
+      },
+      {
+       "id": "co-bolge-orgut-39",
+       "f": "Kültürü oluşturan manevi öğelere örnek veriniz.",
+       "b": "Dil, din, gelenek, tarih"
+      },
+      {
+       "id": "co-bolge-orgut-40",
+       "f": "İslam kültür bölgesi en çok hangi alanlara yayılır?",
+       "b": "Orta Doğu, Kuzey Afrika, Orta ve Güneydoğu Asya"
+      },
+      {
+       "id": "co-bolge-orgut-41",
+       "f": "Hint kültür bölgesinde yaygın din hangisidir?",
+       "b": "Hinduizm"
+      },
+      {
+       "id": "co-bolge-orgut-42",
+       "f": "Çin ve Japon kültür bölgelerinde etkili inançlar hangileridir?",
+       "b": "Budizm, Konfüçyüsçülük, Taoizm, Şintoizm"
+      },
+      {
+       "id": "co-bolge-orgut-43",
+       "f": "Yerli kültürün Avrupa sömürgeciliğiyle geri plana itildiği kıtalar hangileridir?",
+       "b": "Amerika ve Avustralya"
+      },
+      {
+       "id": "co-bolge-orgut-44",
+       "f": "Slav-Rus kültür bölgesinde yaygın mezhep hangisidir?",
+       "b": "Ortodoksluk"
+      },
+      {
+       "id": "co-bolge-orgut-45",
+       "f": "Avrupa Birliği hangi örgütle başlamıştır?",
+       "b": "Avrupa Kömür ve Çelik Topluluğu (1951)"
+      },
+      {
+       "id": "co-bolge-orgut-46",
+       "f": "AB'nin ortak para birimi nedir?",
+       "b": "Euro"
+      },
+      {
+       "id": "co-bolge-orgut-47",
+       "f": "Dünyada ülkelerin ekonomisini ve ticaretini düzenleyen örgütler hangileridir?",
+       "b": "IMF, Dünya Bankası, DTÖ (Dünya Ticaret Örgütü)"
+      },
+      {
+       "id": "co-bolge-orgut-48",
+       "f": "İslam ülkelerinin kurduğu, merkezi Cidde'de olan örgüt hangisidir?",
+       "b": "İİT (İslam İşbirliği Teşkilatı)"
+      },
+      {
+       "id": "co-bolge-orgut-49",
+       "f": "Dünya Sağlık Örgütü ile UNESCO'nun merkezleri nerededir?",
+       "b": "Sağlık örgütü Cenevre, UNESCO Paris"
+      },
+      {
+       "id": "co-bolge-orgut-50",
+       "f": "ABD, Kanada ve Meksika arasındaki ticaret anlaşması hangi adla bilinirdi?",
+       "b": "NAFTA (yerini 2020'de USMCA aldı)"
+      },
+      {
+       "id": "co-bolge-orgut-51",
+       "f": "Güneydoğu Asya ülkelerinin örgütü hangisidir?",
+       "b": "ASEAN"
+      },
+      {
+       "id": "co-bolge-orgut-52",
+       "f": "Türk dünyasını bir araya getiren örgüt hangisidir?",
+       "b": "Türk Devletleri Teşkilatı"
+      },
+      {
+       "id": "co-bolge-orgut-53",
+       "f": "Türkiye'nin yurt dışındaki kalkınma yardımlarını yürüten kurum hangisidir?",
+       "b": "TİKA"
+      },
+      {
+       "id": "co-bolge-orgut-54",
+       "f": "Jeopolitik önemde değişmeyen unsur hangisidir?",
+       "b": "Coğrafi konum"
+      },
+      {
+       "id": "co-bolge-orgut-55",
+       "f": "Türkiye'nin jeopolitik önemini artıran etkenler nelerdir?",
+       "b": "Boğazlar, enerji yollarına yakınlık, üç kıtanın birleşme alanı"
+      },
+      {
+       "id": "co-bolge-orgut-56",
+       "f": "Hindistan ile Pakistan arasındaki sorunlu bölge hangisidir?",
+       "b": "Keşmir"
+      },
+      {
+       "id": "co-bolge-orgut-57",
+       "f": "Orta Doğu'daki sorunların başlıca nedenleri nelerdir?",
+       "b": "Petrol, su, din ve sınır anlaşmazlıkları"
+      },
+      {
+       "id": "co-bolge-orgut-58",
+       "f": "İspanya'da ayrılıkçı hareketlerin olduğu bölgeler hangileridir?",
+       "b": "Bask ve Katalonya"
+      },
+      {
+       "id": "co-bolge-orgut-59",
+       "f": "Sanayisi gelişmiş, ham maddesi ve enerjisi dışa bağımlı ada ülkesi hangisidir?",
+       "b": "Japonya"
+      },
+      {
+       "id": "co-bolge-orgut-60",
+       "f": "Almanya'nın kömür havzası ve sanayi bölgesi hangisidir?",
+       "b": "Ruhr"
+      },
+      {
+       "id": "co-bolge-orgut-61",
+       "f": "Tarım alanı az olmasına rağmen modern tarımda ileri Avrupa ülkesi hangisidir?",
+       "b": "Hollanda"
+      },
+      {
+       "id": "co-bolge-orgut-62",
+       "f": "Az gelişmiş ülkelerde ihracatın yapısı nasıldır?",
+       "b": "Ham madde ve tarım ürünü satar, sanayi ürünü alır."
       }
      ]
     },
@@ -6280,6 +8200,76 @@
        "id": "co-cevre-afet-22",
        "f": "Türkiye'de erozyonun fazla olmasının nedenleri nelerdir?",
        "b": "Eğim, bitki örtüsünün zayıflığı, sağanak yağış, yanlış arazi kullanımı"
+      },
+      {
+       "id": "co-cevre-afet-23",
+       "f": "Ötrofikasyon nedir?",
+       "b": "Azot ve fosforun artmasıyla göllerde alglerin aşırı çoğalması"
+      },
+      {
+       "id": "co-cevre-afet-24",
+       "f": "İklim değişikliği için 2015'te imzalanan anlaşma hangisidir?",
+       "b": "Paris Anlaşması"
+      },
+      {
+       "id": "co-cevre-afet-25",
+       "f": "Toprak kirliliğinin başlıca nedenleri nelerdir?",
+       "b": "Kimyasal gübre ve ilaç, sanayi atıkları, çöpler"
+      },
+      {
+       "id": "co-cevre-afet-26",
+       "f": "Su kirliliğinin başlıca nedenleri nelerdir?",
+       "b": "Sanayi ve evsel atıklar, tarım ilaçları"
+      },
+      {
+       "id": "co-cevre-afet-27",
+       "f": "Aral Gölü neden küçülmüştür?",
+       "b": "Onu besleyen Amuderya ve Siriderya'nın aşırı sulamada kullanılması"
+      },
+      {
+       "id": "co-cevre-afet-28",
+       "f": "Akdeniz'i kirlilikten koruyan sözleşme hangisidir?",
+       "b": "Barselona Sözleşmesi"
+      },
+      {
+       "id": "co-cevre-afet-29",
+       "f": "Afetlerin zararını azaltmak için depremde nelere dikkat edilir?",
+       "b": "Fay ve gevşek zeminden kaçınma, dayanıklı yapı"
+      },
+      {
+       "id": "co-cevre-afet-30",
+       "f": "Heyelandan korunmak için ne yapılır?",
+       "b": "Yamaçlara istinat duvarı, drenaj, ağaçlandırma"
+      },
+      {
+       "id": "co-cevre-afet-31",
+       "f": "Çığdan korunmak için ne yapılır?",
+       "b": "Ağaçlandırma, çığ perdeleri ve tünelleri"
+      },
+      {
+       "id": "co-cevre-afet-32",
+       "f": "Erozyonu önlemek için hangi yöntemler uygulanır?",
+       "b": "Ağaçlandırma, teraslama, eğime dik sürme, nöbetleşe ekim"
+      },
+      {
+       "id": "co-cevre-afet-33",
+       "f": "Kuraklığın tarıma etkisini azaltmak için hangi sulama yapılır?",
+       "b": "Damla ve yağmurlama"
+      },
+      {
+       "id": "co-cevre-afet-34",
+       "f": "Türkiye'de sel en çok nerelerde görülür?",
+       "b": "Karadeniz, Akdeniz ve Ege kıyıları"
+      },
+      {
+       "id": "co-cevre-afet-35",
+       "f": "Türkiye'de afet yönetiminden sorumlu kurum hangisidir?",
+       "b": "AFAD"
+      },
+      {
+       "id": "co-cevre-afet-36",
+       "f": "Ekolojik ayak izi neyi gösterir?",
+       "b": "İnsanın tükettiği kaynaklar için gereken üretken alanı"
       }
      ]
     }
