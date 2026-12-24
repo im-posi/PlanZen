@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="PlanZen" width="100%">
+<img src="assets/banner.png" alt="PlanZen" width="100%">
 
 <br>
 
@@ -20,18 +20,18 @@
 ## 📱 Ekran görüntüleri
 
 <div align="center">
-<img src="ana_ekran.jpg" width="19%" alt="Özet">
-<img src="program_ekran.jpg" width="19%" alt="Program">
-<img src="calis_ekran.jpg" width="19%" alt="Çalış">
-<img src="denemeler_ekran.jpg" width="19%" alt="Denemeler">
-<img src="istatistik_ekran.jpg" width="19%" alt="İstatistik">
+<img src="assets/ekran-goruntuleri/ana_ekran.jpg" width="19%" alt="Özet">
+<img src="assets/ekran-goruntuleri/program_ekran.jpg" width="19%" alt="Program">
+<img src="assets/ekran-goruntuleri/calis_ekran.jpg" width="19%" alt="Çalış">
+<img src="assets/ekran-goruntuleri/denemeler_ekran.jpg" width="19%" alt="Denemeler">
+<img src="assets/ekran-goruntuleri/istatistik_ekran.jpg" width="19%" alt="İstatistik">
 </div>
 
 <br>
 
 <div align="center">
-<img src="kartlar_ekran.jpg" width="19%" alt="Kart destesi">
-<img src="kartlar_calisma_ekran.jpg" width="19%" alt="Kart çalışma">
+<img src="assets/ekran-goruntuleri/kartlar_ekran.jpg" width="19%" alt="Kart destesi">
+<img src="assets/ekran-goruntuleri/kartlar_calisma_ekran.jpg" width="19%" alt="Kart çalışma">
 </div>
 
 <sub>Görüntülerdeki öğrenci ve veriler örnektir.</sub>
@@ -60,9 +60,12 @@
 |---|---|
 | `index.html` | Uygulamanın tamamı (HTML, CSS, JS) |
 | `sw.js` | Service worker: çevrimdışı açılış ve push bildirimleri |
-| `manifest.webmanifest`, `icon-*.png` | Ana ekrana ekleme |
+| `manifest.webmanifest`, `assets/ikonlar/` | Ana ekrana ekleme |
 | `kartlar.json` | Hafıza kartlarının içeriği |
-| `supabase_*.sql` | Veritabanı kurulum ve güncelleme dosyaları |
+| `supabase/` | Veritabanı kurulum ve güncelleme dosyaları |
+| `assets/` | İkonlar, banner ve ekran görüntüleri |
+| `wiki/` | Wiki kenar çubuğu ve alt yazısı |
+| `SURUM_GECMISI.md` | Tarihli sürüm geçmişi |
 
 > `planzen-onizleme.html` yalnızca bilgisayarda deneme içindir (giriş ekranı kapalı, sahte veri). Depoya yüklenmemelidir.
 

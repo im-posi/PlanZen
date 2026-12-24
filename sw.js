@@ -1,7 +1,7 @@
 // PlanZen: bildirimler + çevrimdışı açılış
 // Dosyalar "önce internet, yoksa kayıtlı kopya" yöntemiyle sunulur: internet varken hep en yeni sürüm gelir.
 const CACHE = "planzen-v3";
-const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
+const SHELL = ["./", "index.html", "manifest.webmanifest", "assets/ikonlar/icon-192.png", "assets/ikonlar/icon-512.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil((async () => {
@@ -53,8 +53,8 @@ self.addEventListener("push", (e) => {
   try { d = e.data ? e.data.json() : {}; } catch (_) {}
   e.waitUntil(self.registration.showNotification(d.t || "PlanZen", {
     body: d.b || "",
-    icon: "icon-192.png",
-    badge: "icon-192.png",
+    icon: "assets/ikonlar/icon-192.png",
+    badge: "assets/ikonlar/icon-192.png",
     tag: d.id || undefined,
     data: { id: d.id || null, k: d.k || null, sid: d.sid || null }
   }));
