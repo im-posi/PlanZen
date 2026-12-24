@@ -564,3 +564,11 @@ Tür: Düzeltme / küçük · Commit: `e855996`
 - Kış aylarında kar herkeste açık gelir, isteyen kar tanesi düğmesinden kapatır
 - Kapatan kişide sonraki açılışlarda da kapalı kalır
 - Açık temada kar mavi tonda yağar, yazıları kapatmaz
+
+## 3.13.2 · 24.12.2026 19:26
+
+**Karın bazı telefonlarda açılışta görünmemesi düzeltildi**
+
+Tür: Düzeltme / küçük · Commit: `f4099e8`
+
+Uygulama açılırken ekran boyutu geç gelirse kar görünmüyordu, artık boyut gelince kendiliğinden başlıyor.
