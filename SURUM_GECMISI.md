@@ -572,3 +572,11 @@ Tür: Düzeltme / küçük · Commit: `e855996`
 Tür: Düzeltme / küçük · Commit: `f4099e8`
 
 Uygulama açılırken ekran boyutu geç gelirse kar görünmüyordu, artık boyut gelince kendiliğinden başlıyor.
+
+## 3.13.3 · 24.12.2026 19:28
+
+**Kar yağışı herkeste yeniden açıldı**
+
+Tür: Düzeltme / küçük · Commit: `18add55`
+
+Daha önce kapatanlar dahil herkeste kar bir kez yeniden açık başlıyor. Bundan sonra kapatan kişide kapalı kalıyor.
