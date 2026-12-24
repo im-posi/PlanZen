@@ -3999,14 +3999,15 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
       }
       cx.globalAlpha=1;
     }
-    function toggle(){on?stop():start();try{on?localStorage.removeItem("pz_snow_off"):localStorage.setItem("pz_snow_off","1")}catch(_){}}
+    function toggle(){on?stop():start();try{on?localStorage.removeItem("pz_snow_off2"):localStorage.setItem("pz_snow_off2","1")}catch(_){}}
     var SVG='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg>';
     document.querySelectorAll(".top-actions").forEach(function(box){
       var b=document.createElement("button");b.className="bell-btn pz-snowbtn";b.type="button";b.setAttribute("aria-label","Karı durdur / yağdır");b.innerHTML=SVG;b.addEventListener("click",toggle);box.insertBefore(b,box.firstChild);
     });
     logo.addEventListener("click",toggle);
     logo.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle()}});
-    var off=false;try{off=localStorage.getItem("pz_snow_off")==="1"}catch(_){}
+    // "off2": 24.12.2026'da herkeste bir kez yeniden açıldı, eski kapatma kaydı geçersiz
+    var off=false;try{localStorage.removeItem("pz_snow_off");off=localStorage.getItem("pz_snow_off2")==="1"}catch(_){}
     if(!off)start();
   }catch(e){}
 })();
