@@ -596,3 +596,11 @@ Bilgisayarda ve yatay tablette ders blokları dar kalınca harfler alt alta dizi
 Tür: Düzeltme / küçük · Commit: `c94ce9d`
 
 "Kendi hızında, sağlam adımlarla" yazısının altında uygulamanın sürümü ortalı olarak görünüyor.
+
+## 3.13.6 · 24.12.2026 20:29
+
+**Sayfanın altına son güncelleme tarihi eklendi**
+
+Tür: Düzeltme / küçük · Commit: `1bdd872`
+
+Sürüm numarasının üstünde son güncellemenin tarihi ve saati küçük yazıyla görünüyor.
