@@ -13,5 +13,5 @@
 
 **Diğer**
 - [[🛡 Gizlilik ve Veri|Gizlilik ve Veri]]
-- [[❓ Sık Sorulan Sorular|Sık Sorulan Sorular]]
+- [[❓ Sık Sorulan Sorular|SSS (FAQ)]]
 - [[📝 Sürüm Notları|Sürüm Notları]]
