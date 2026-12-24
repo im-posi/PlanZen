@@ -580,3 +580,11 @@ Uygulama açılırken ekran boyutu geç gelirse kar görünmüyordu, artık boyu
 Tür: Düzeltme / küçük · Commit: `18add55`
 
 Daha önce kapatanlar dahil herkeste kar bir kez yeniden açık başlıyor. Bundan sonra kapatan kişide kapalı kalıyor.
+
+## 3.13.4 · 24.12.2026 20:29
+
+**Haftalık programda dar sütunlarda alt alta dizilen yazılar düzeltildi**
+
+Tür: Düzeltme / küçük · Commit: `3c99541`
+
+Bilgisayarda ve yatay tablette ders blokları dar kalınca harfler alt alta diziliyor, düğmeler saatin üstüne biniyordu. Tik ve düğmeler üst satıra alındı, yazılar bloğun tam genişliğini kullanıyor.
