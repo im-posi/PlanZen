@@ -604,3 +604,13 @@ Tür: Düzeltme / küçük · Commit: `c94ce9d`
 Tür: Düzeltme / küçük · Commit: `1bdd872`
 
 Sürüm numarasının üstünde son güncellemenin tarihi ve saati küçük yazıyla görünüyor.
+
+## 3.13.7 · 24.12.2026 20:32
+
+**Depo klasörlere ayrıldı**
+
+Tür: Düzeltme / küçük · Commit: `37d17af`
+
+- İkonlar, banner ve ekran görüntüleri `assets/` klasörüne taşındı
+- Veritabanı dosyaları `supabase/`, wiki parçaları `wiki/` klasörüne taşındı
+- Uygulamanın görünümü ve çalışması değişmedi
