@@ -233,6 +233,16 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .week-form{display:grid;grid-template-columns:150px 110px 1fr auto;gap:8px}
 .friend-row .btn{padding:7px 10px}
 @media(max-width:1100px){.week{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Bilgisayarda 7 gün yan yana: sütun dar, tik ve düğmeler üst satırda, yazı tam genişlikte */
+@media(min-width:1101px){
+  #weekGrid .wday{padding:12px 9px}#weekGrid .wday h3{padding:0 3px}
+  #weekGrid .wslot,.wslot.ghost{flex-wrap:wrap;align-items:center;gap:2px 0;padding:8px 9px}
+  #weekGrid .wslot>input,.wslot.ghost>input{order:1;margin:0 auto 0 0}
+  #weekGrid .wslot>.del,.wslot.ghost>.del{order:2;padding:3px 5px}#weekGrid .wslot>.del:last-child,.wslot.ghost>.del:last-child{margin-right:-5px}
+  #weekGrid .wbody,.wslot.ghost .wbody{order:3;flex:1 1 100%;margin-top:4px}
+  #weekGrid .wtop,.wslot.ghost .wtop{flex-direction:column;gap:2px}#weekGrid .wtitle{margin-top:2px;overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}
+  #weekGrid .wlink{text-align:left}#weekGrid .wres input{width:100%}#weekGrid .wres .btn{flex:1}
+}
 @media(max-width:650px){.week{grid-template-columns:1fr}.week-form #weekTopic{flex-basis:100%}.week-form #weekAdd{flex:1 1 100%}}
 .week-tabs{display:flex;gap:8px;margin-top:14px}
 .week-tab.active,.st-tab.active,.wk-tab.active,.theme-tab.active{background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 38%,transparent),color-mix(in srgb,var(--accent) 12%,transparent));color:var(--accent);border-color:var(--accent)}
