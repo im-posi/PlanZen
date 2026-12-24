@@ -588,3 +588,11 @@ Daha önce kapatanlar dahil herkeste kar bir kez yeniden açık başlıyor. Bund
 Tür: Düzeltme / küçük · Commit: `3c99541`
 
 Bilgisayarda ve yatay tablette ders blokları dar kalınca harfler alt alta diziliyor, düğmeler saatin üstüne biniyordu. Tik ve düğmeler üst satıra alındı, yazılar bloğun tam genişliğini kullanıyor.
+
+## 3.13.5 · 24.12.2026 20:29
+
+**Sayfanın altına sürüm numarası eklendi**
+
+Tür: Düzeltme / küçük · Commit: `c94ce9d`
+
+"Kendi hızında, sağlam adımlarla" yazısının altında uygulamanın sürümü ortalı olarak görünüyor.
