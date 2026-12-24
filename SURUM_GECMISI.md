@@ -614,3 +614,11 @@ Tür: Düzeltme / küçük · Commit: `37d17af`
 - İkonlar, banner ve ekran görüntüleri `assets/` klasörüne taşındı
 - Veritabanı dosyaları `supabase/`, wiki parçaları `wiki/` klasörüne taşındı
 - Uygulamanın görünümü ve çalışması değişmedi
+
+## 3.13.8 · 24.12.2026 20:35
+
+**Sayfa yenilenince en üstten açılıyor**
+
+Tür: Düzeltme / küçük · Commit: `f6f9bd3`
+
+Tarayıcı sayfayı en son bırakılan yerden açıyordu, artık her açılışta en üstten başlıyor.
