@@ -554,3 +554,13 @@ Tür: Yeni özellik · Commit: `eb3bad0`
 - Kartlar 15'erli setler hâlinde gelir, set her kart 3 kez bilinince biter
 - Bilinemeyen kart o turun sonuna gider ve yarın yeniden gelir
 - Set bitince sıradaki karta geçme düğmesi çıkar
+
+## 3.13.1 · 24.12.2026 19:16
+
+**Kar yağışı uygulama açılınca kendiliğinden başlıyor**
+
+Tür: Düzeltme / küçük · Commit: `e855996`
+
+- Kış aylarında kar herkeste açık gelir, isteyen kar tanesi düğmesinden kapatır
+- Kapatan kişide sonraki açılışlarda da kapalı kalır
+- Açık temada kar mavi tonda yağar, yazıları kapatmaz
