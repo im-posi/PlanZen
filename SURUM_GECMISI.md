@@ -622,3 +622,11 @@ Tür: Düzeltme / küçük · Commit: `37d17af`
 Tür: Düzeltme / küçük · Commit: `f6f9bd3`
 
 Tarayıcı sayfayı en son bırakılan yerden açıyordu, artık her açılışta en üstten başlıyor.
+
+## 3.13.9 · 26.12.2026 01:16
+
+**Sayfa sonunda menünün kaybolması ve karın uzaması düzeltildi**
+
+Tür: Düzeltme / küçük · Commit: `92979f8`
+
+Bilgisayarda sayfanın en altında veya en üstünde kaydırmaya devam edince sol menü kayboluyor, kar taneleri uzuyor ve sayaç simgesi yerinden oynuyordu. Lastik hareketi artık sadece içeriği oynatıyor.
