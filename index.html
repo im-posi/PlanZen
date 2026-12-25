@@ -535,8 +535,8 @@ body{padding-top:env(safe-area-inset-top,0px)}
 @keyframes pzRvUp{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
 .pz-rv{animation:pzRv .7s cubic-bezier(.2,.8,.3,1) both}
 .bar.pz-rv{animation-name:pzRvUp}
-body.pz-rb{transition:transform .38s cubic-bezier(.2,1.4,.4,1)}
-@media(prefers-reduced-motion:reduce){.nm .nn,.nm .no,.pz-lbl,.pz-pulse,.pz-rv{animation:none!important}.ring{transition:none}body.pz-rb{transition:none}}
+main.pz-rb{transition:top .38s cubic-bezier(.2,1.4,.4,1)}
+@media(prefers-reduced-motion:reduce){.nm .nn,.nm .no,.pz-lbl,.pz-pulse,.pz-rv{animation:none!important}.ring{transition:none}main.pz-rb{transition:none}}
 </style>
 </head>
 <body>
@@ -1015,7 +1015,7 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
       </div>
     </div>
   </section>
-  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 24 Aralık 2026 · 20:35</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.13.8</div></footer>
+  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 26 Aralık 2026 · 01:16</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.13.9</div></footer>
 </main>
 </div>
 
@@ -1343,8 +1343,10 @@ function pzReveal(root){
     const top=el.scrollTop<=0&&e.deltaY<0,bot=el.scrollTop+el.clientHeight>=el.scrollHeight-1&&e.deltaY>0;
     if(!top&&!bot)return;
     off=Math.max(-14,Math.min(14,off+(top?1:-1)*Math.min(4,Math.abs(e.deltaY)/10)));
-    document.body.classList.remove("pz-rb");document.body.style.transform="translateY("+off+"px)";
-    clearTimeout(t);t=setTimeout(()=>{document.body.classList.add("pz-rb");document.body.style.transform="";off=0},90);
+    // transform kullanma: içindeki position:fixed öğeleri (menü, kar, sayaç, pencereler) ekrana değil sayfaya bağlar, hepsi uzar ve kayar
+    const m=document.querySelector("main");if(!m)return;
+    m.classList.remove("pz-rb");m.style.position="relative";m.style.top=off+"px";
+    clearTimeout(t);t=setTimeout(()=>{m.classList.add("pz-rb");m.style.top="0px";off=0},90);
   },{passive:true});
 })();
 function setSection(id){
