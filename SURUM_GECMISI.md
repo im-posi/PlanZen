@@ -640,3 +640,12 @@ Tür: Yeni özellik · Commit: `7f6e8cc`
 - Koyu ve Açık düğmelerinin yerine kayan cam anahtar geldi, dokunarak ya da kaydırarak kullanılıyor
 - Yeni tema basılan düğmeden daire şeklinde yayılıyor
 - Dinamik seçeneği anahtarın yanında duruyor
+
+## 3.14.1 · 30.12.2026 00:10
+
+**Tema anahtarına güneş tutulması eklendi**
+
+Tür: Düzeltme / küçük · Commit: `9f862ad`
+
+- Anahtar yavaşça sürüklenirken güneş ayın arkasında kalıyor, ortada tam tutulma oluyor, sonra hilal beliriyor
+- Yazılar ve anahtarın rengi de parmağı izliyor
