@@ -333,6 +333,39 @@ button.profile-mini{background:none;border:0;color:inherit;text-align:left;width
 .ph-title{font-size:14px;font-weight:700;margin-top:2px;overflow-wrap:anywhere}
 .ph-body{font-size:13px;opacity:.92;overflow-wrap:anywhere}
 @media(max-width:900px){.admin-grid{grid-template-columns:1fr}.ad-preview{order:-1;position:static}}
+/* ---- Kayan tema anahtarı ---- */
+.theme-row{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:18px}
+.theme-switch{--kx:92px;position:relative;width:156px;height:68px;padding:0;border:0;background:none;color:inherit;border-radius:30px;touch-action:pan-y;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+body.light .theme-switch{--kx:-4px}
+.theme-switch:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.ts-track{position:absolute;inset:8px 0;border-radius:26px;overflow:hidden;background:linear-gradient(100deg,#0b0c13,color-mix(in srgb,var(--accent) 30%,#14151f));box-shadow:inset 0 2px 7px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.12),0 0 22px color-mix(in srgb,var(--accent) 24%,transparent)}
+.ts-track::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .45s;background:linear-gradient(100deg,#fff,color-mix(in srgb,var(--accent) 24%,#dcdbe6));box-shadow:inset 0 2px 6px rgba(60,50,120,.2)}
+body.light .ts-track{box-shadow:0 0 0 1px rgba(60,50,120,.12),0 0 20px rgba(255,255,255,.9)}
+body.light .ts-track::before{opacity:1}
+.ts-lbl{position:absolute;top:0;bottom:0;display:flex;align-items:center;font-size:19px;font-weight:600;transition:opacity .35s,transform .5s cubic-bezier(.3,1.2,.4,1)}
+.ts-dark{left:24px;color:#e9e9f6}
+.ts-light{right:26px;color:#5a5c74;opacity:0;transform:translateX(18px)}
+body.light .ts-dark{opacity:0;transform:translateX(-18px)}
+body.light .ts-light{opacity:1;transform:none}
+.ts-knob{position:absolute;top:0;left:0;width:68px;height:68px;border-radius:28px;display:grid;place-items:center;transform:translate3d(var(--kx),0,0);transition:transform .55s cubic-bezier(.34,1.3,.5,1);
+  background:radial-gradient(circle at 50% 8%,rgba(255,255,255,.2),transparent 55%),rgba(255,255,255,.07);
+  -webkit-backdrop-filter:blur(5px) saturate(160%);backdrop-filter:blur(5px) saturate(160%);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.28),inset 0 2px 3px rgba(255,255,255,.3),inset 0 -7px 12px rgba(255,255,255,.06),0 9px 20px rgba(0,0,0,.5)}
+body.light .ts-knob{background:radial-gradient(circle at 50% 8%,#fff,transparent 60%),rgba(255,255,255,.45);box-shadow:inset 0 0 0 1px #fff,inset 0 -7px 12px rgba(118,84,220,.1),0 8px 18px rgba(60,50,120,.26)}
+.theme-switch.drag .ts-knob{transition:none}
+.ts-knob svg{grid-area:1/1;width:30px;height:30px;transition:opacity .35s,transform .55s cubic-bezier(.34,1.3,.5,1)}
+.ts-moon{color:#fff;filter:drop-shadow(0 0 7px color-mix(in srgb,var(--accent) 80%,#fff))}
+.ts-sun{color:#f0a02c;opacity:0;transform:rotate(-90deg) scale(.3)}
+body.light .ts-sun{opacity:1;transform:none}
+body.light .ts-moon{opacity:0;transform:rotate(90deg) scale(.3)}
+/* tema değişirken yeni görünüm anahtardan daire olarak yayılır */
+.pz-vt body{transition:none}
+.pz-vt .theme-switch{view-transition-name:pz-theme-switch}
+.pz-vt::view-transition-old(root){animation:none;mix-blend-mode:normal}
+.pz-vt::view-transition-new(root){animation:pzThemeIn .65s cubic-bezier(.4,0,.2,1) both;mix-blend-mode:normal}
+.pz-vt::view-transition-old(pz-theme-switch){display:none}
+.pz-vt::view-transition-new(pz-theme-switch){animation:none}
+@keyframes pzThemeIn{from{clip-path:circle(0 at var(--vx) var(--vy))}to{clip-path:circle(var(--vr) at var(--vx) var(--vy))}}
 .swatches{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
 .swatch{width:40px;height:40px;border-radius:50%;border:2px solid transparent;padding:0;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22),inset 0 1px 0 rgba(255,255,255,.35),0 4px 12px var(--glass-sh)}
 .swatch.active{border-color:var(--text);box-shadow:0 0 0 3px var(--panel),0 0 0 5px var(--text)}
@@ -762,8 +795,17 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
 
   <section class="section" id="settings">
     <div class="card" style="margin-bottom:16px">
-      <h2>Görünüm</h2><p>Tema: hep koyu, hep açık ya da saate göre kendiliğinden değişen dinamik.</p>
-      <div class="week-tabs"><button class="btn theme-tab" data-m="dark">Koyu</button><button class="btn theme-tab" data-m="light">Açık</button><button class="btn theme-tab" data-m="auto">Dinamik</button></div>
+      <h2>Görünüm</h2><p>Koyu ya da açık temayı anahtarla seç. Dinamik açıkken tema saate göre kendiliğinden değişir.</p>
+      <div class="theme-row">
+        <button type="button" class="theme-switch" id="themeSwitch" role="switch" aria-checked="true" aria-label="Koyu tema">
+          <span class="ts-track"><span class="ts-lbl ts-dark">Koyu</span><span class="ts-lbl ts-light">Açık</span></span>
+          <span class="ts-knob">
+            <svg class="ts-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor" stroke="none"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M4.9 19.1l1.7-1.7M17.4 6.6l1.7-1.7"/></svg>
+            <svg class="ts-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.8 8.8 0 0 1 9.4 3.5a.6.6 0 0 0-.8-.7 9.6 9.6 0 1 0 12.6 12.6.6.6 0 0 0-.7-.8z"/></svg>
+          </span>
+        </button>
+        <button class="btn theme-tab" data-m="auto">Dinamik</button>
+      </div>
       <div id="themeAuto" hidden style="margin-top:14px">
         <div class="q-form" style="margin-top:0">
           <div style="flex:1 1 150px"><label class="small" for="themeLight">Açık tema başlangıcı</label><input id="themeLight" type="time" value="07:00" style="width:100%;margin-top:7px"></div>
@@ -1015,7 +1057,7 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
       </div>
     </div>
   </section>
-  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 26 Aralık 2026 · 01:16</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.13.9</div></footer>
+  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 29 Aralık 2026 · 23:55</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.14.0</div></footer>
 </main>
 </div>
 
@@ -1402,7 +1444,7 @@ function themeAt(mode,auto,mins){
 function effectiveTheme(){const n=new Date();return themeAt(state.themeMode||state.theme||"dark",state.themeAuto,n.getHours()*60+n.getMinutes())}
 const ACCENTS=["purple","sierra","mist","glacier","pacific","abyss","alpine","midgreen","sage","deeppurple","lavender","burgundy","cosmic"];
 const ACCENT_NAMES={purple:"PlanZen",sierra:"Sierra Blue",mist:"Mist Blue",glacier:"Glacier Blue",pacific:"Pacific Blue",abyss:"Deep Blue",alpine:"Alpine Green",midgreen:"Midnight Green",sage:"Sage",deeppurple:"Deep Purple",lavender:"Lavender",burgundy:"Burgonya",cosmic:"Cosmic Orange"};
-function applyTheme(){document.body.classList.toggle("light",effectiveTheme()==="light");document.body.dataset.accent=ACCENTS.includes(state.accent)?state.accent:"purple"}
+function applyTheme(){const th=effectiveTheme();document.body.classList.toggle("light",th==="light");$("themeSwitch").setAttribute("aria-checked",String(th==="dark"));document.body.dataset.accent=ACCENTS.includes(state.accent)?state.accent:"purple"}
 function renderThemeSettings(){
   const m=state.themeMode||state.theme||"dark",a=state.themeAuto||{light:"07:00",dark:"17:00"};
   document.querySelectorAll(".theme-tab").forEach(b=>b.classList.toggle("active",b.dataset.m===m));
@@ -1416,8 +1458,39 @@ function setThemeMode(m){
   if(!state.themeAuto)state.themeAuto={light:"07:00",dark:"17:00"};
   applyTheme();persist();renderThemeSettings();
 }
-function toggleTheme(){setThemeMode(effectiveTheme()==="dark"?"light":"dark")}
-document.querySelectorAll(".theme-tab").forEach(b=>b.addEventListener("click",()=>setThemeMode(b.dataset.m)));
+function toggleTheme(){switchTheme(effectiveTheme()==="dark"?"light":"dark",$("themeButton"))}
+/* temayı anahtardan yayılan daireyle değiştirir; desteklemeyen tarayıcıda doğrudan değişir */
+let themeVt=0;
+function switchTheme(m,from=$("themeSwitch")){
+  const to=m==="auto"?themeAt("auto",state.themeAuto,new Date().getHours()*60+new Date().getMinutes()):m;
+  if(!document.startViewTransition||reducedMotion()||to===effectiveTheme()){setThemeMode(m);return}
+  const root=document.documentElement,r=from.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,id=++themeVt;
+  root.style.setProperty("--vx",x+"px");root.style.setProperty("--vy",y+"px");
+  root.style.setProperty("--vr",Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y))+"px");
+  root.classList.add("pz-vt");
+  const vt=document.startViewTransition(()=>setThemeMode(m)),end=()=>{if(id===themeVt)root.classList.remove("pz-vt")};
+  vt.ready.catch(()=>{});vt.finished.then(end,end);setTimeout(()=>vt.skipTransition(),1600); // yavaş cihazda ekran kilitli kalmasın
+}
+{
+  const sw=$("themeSwitch"),L=-4,R=92;let sx=null,base=0,kx=0,moved=false;
+  const flip=()=>switchTheme(effectiveTheme()==="dark"?"light":"dark");
+  const drop=()=>{sx=null;sw.classList.remove("drag");sw.style.removeProperty("--kx")};
+  sw.addEventListener("pointerdown",e=>{if(e.button)return;sx=e.clientX;moved=false;base=kx=effectiveTheme()==="dark"?R:L});
+  sw.addEventListener("pointermove",e=>{
+    if(sx===null)return;
+    const dx=e.clientX-sx;
+    if(!moved){if(Math.abs(dx)<6)return;moved=true;sw.setPointerCapture(e.pointerId);sw.classList.add("drag")}
+    kx=Math.min(R,Math.max(L,base+dx));sw.style.setProperty("--kx",kx+"px");
+  });
+  sw.addEventListener("pointerup",()=>{
+    if(sx===null)return;
+    const to=kx>(L+R)/2?"dark":"light",was=moved;drop();
+    if(was&&to!==effectiveTheme())switchTheme(to);
+  });
+  sw.addEventListener("pointercancel",()=>{drop();moved=false});
+  sw.addEventListener("click",()=>{if(moved){moved=false;return}flip()});
+}
+document.querySelectorAll(".theme-tab").forEach(b=>b.addEventListener("click",()=>switchTheme(b.dataset.m,b)));
 document.querySelectorAll(".swatch").forEach(b=>b.addEventListener("click",()=>{state.accent=b.dataset.a;applyTheme();persist();renderThemeSettings()}));
 ["themeLight","themeDark"].forEach(id=>$(id).addEventListener("change",()=>{
   const l=$("themeLight").value,d=$("themeDark").value;
