@@ -630,3 +630,13 @@ Tarayıcı sayfayı en son bırakılan yerden açıyordu, artık her açılışt
 Tür: Düzeltme / küçük · Commit: `92979f8`
 
 Bilgisayarda sayfanın en altında veya en üstünde kaydırmaya devam edince sol menü kayboluyor, kar taneleri uzuyor ve sayaç simgesi yerinden oynuyordu. Lastik hareketi artık sadece içeriği oynatıyor.
+
+## 3.14.0 · 29.12.2026 23:55
+
+**Ayarlar'a kayan tema anahtarı eklendi**
+
+Tür: Yeni özellik · Commit: `7f6e8cc`
+
+- Koyu ve Açık düğmelerinin yerine kayan cam anahtar geldi, dokunarak ya da kaydırarak kullanılıyor
+- Yeni tema basılan düğmeden daire şeklinde yayılıyor
+- Dinamik seçeneği anahtarın yanında duruyor
