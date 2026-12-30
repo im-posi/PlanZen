@@ -1,7 +1,7 @@
 // PlanZen: bildirimler + çevrimdışı açılış
 // Dosyalar "önce internet, yoksa kayıtlı kopya" yöntemiyle sunulur: internet varken hep en yeni sürüm gelir.
-const CACHE = "planzen-v3";
-const SHELL = ["./", "index.html", "manifest.webmanifest", "assets/ikonlar/icon-192.png", "assets/ikonlar/icon-512.png"];
+const CACHE = "planzen-v4";
+const SHELL = ["./", "index.html", "kartlar.json", "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js", "manifest.webmanifest", "assets/ikonlar/icon-192.png", "assets/ikonlar/icon-512.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil((async () => {
@@ -29,20 +29,23 @@ self.addEventListener("fetch", (e) => {
   if (!own && !cdn) return; // Supabase ve diğer sunuculara karışma
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
-    try {
-      const res = await withTimeout(fetch(req), 4500);
+    const net = fetch(req).then((res) => {
       if (res && (res.ok || res.type === "opaque")) {
-        cache.put(req, res.clone());
-        if (req.mode === "navigate") cache.put("index.html", res.clone());
+        cache.put(req, res.clone()).catch(() => {});
+        if (req.mode === "navigate") cache.put("index.html", res.clone()).catch(() => {});
       }
       return res;
+    });
+    try {
+      return await withTimeout(net, 4500);
     } catch (_) {
-      const hit = await cache.match(req, { ignoreSearch: true });
+      const hit = await cache.match(req, { ignoreSearch: true, ignoreVary: true });
       if (hit) return hit;
       if (req.mode === "navigate") {
         const idx = (await cache.match("index.html")) || (await cache.match("./"));
         if (idx) return idx;
       }
+      try { return await net; } catch (_) {} // kayıtlı kopya yok; bağlantı sadece yavaşsa bekle
       return new Response("Çevrimdışısın ve bu sayfa henüz cihazına kaydedilmemiş. İnternete bağlanıp bir kez aç.", { status: 503, headers: { "Content-Type": "text/plain; charset=utf-8" } });
     }
   })());

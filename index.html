@@ -1103,7 +1103,7 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
       </div>
     </div>
   </section>
-  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 30 Aralık 2026 · 23:58</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.17.0</div></footer>
+  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 31 Aralık 2026 · 00:22</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.18.0</div></footer>
 </main>
 </div>
 
@@ -2418,9 +2418,9 @@ $("wkShare").addEventListener("click",shareWeekly);
 const BOX_DAYS=[0,0,1,3,7,16],CD_SET=15,CD_TURS=3; // set başına kart, her kart kaç kez bilinmeli
 let DECKS=null,cdSess=null,cdDeckId=null,cdBlkPeriod=null;
 async function loadDecks(){
-  if(DECKS)return DECKS;
-  try{const r=await fetch("kartlar.json",{cache:"no-cache"});DECKS=r.ok?await r.json():{decks:[]}}catch(_){DECKS={decks:[]}}
-  if(!DECKS||!Array.isArray(DECKS.decks))DECKS={decks:[]};
+  if(DECKS&&!DECKS.fail)return DECKS;
+  try{const r=await fetch("kartlar.json",{cache:"no-cache"});DECKS=r.ok?await r.json():null}catch(_){DECKS=null}
+  if(!DECKS||!Array.isArray(DECKS.decks))DECKS={decks:[],fail:true}; // yüklenemedi: bir sonraki açılışta yeniden denenir
   return DECKS;
 }
 const cardText=t=>safeText(String(t||"")).replace(/\n/g,"<br>");
@@ -2439,7 +2439,7 @@ async function cardsTeaser(){
 async function cardsOpen(){
   $("cdHome").hidden=false;$("cdDeck").hidden=true;$("cdStudy").hidden=true;
   const D=await loadDecks();
-  if(!D.decks.length){$("cdDecks").innerHTML='<div class="empty">Henüz kart eklenmemiş.</div>';$("cdDue").textContent="–";return}
+  if(!D.decks.length){$("cdDecks").innerHTML='<div class="empty">'+(D.fail?"Kartlar yüklenemedi. İnternete bağlanınca yeniden aç.":"Henüz kart eklenmemiş.")+'</div>';$("cdDue").textContent="–";return}
   let due=0;
   $("cdDecks").innerHTML=D.decks.map(d=>{
     const s=cardStats(deckCards(d));due+=s.due;
@@ -3000,6 +3000,8 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   const head = document.getElementById("pz-head"), titleEl = document.getElementById("pz-title"), subEl = document.getElementById("pz-sub"), btnLabel = document.getElementById("pz-btnlabel"), pwInput = document.getElementById("pz-password");
   const root = document.documentElement;
   const hadStored = !!(() => { try { return localStorage.getItem("sb-pdlgokdassgeknchxipe-auth-token"); } catch (_) { return null; } })();
+  // Cihazda kayıtlı oturumun sahibi. Bağlantı yokken oturum yenilenemez ama kullanıcı yine kendi hesabıyla açılır.
+  const storedUser = () => { try { const x = JSON.parse(localStorage.getItem("sb-pdlgokdassgeknchxipe-auth-token") || "null"); return x && x.user && x.user.id ? x.user : null; } catch (_) { return null; } };
   let wasUser = false;
   const COPY = {
     signup: { t: "Hesap oluştur", s: "Çalışma alanını birkaç saniyede kur.", b: "Kayıt ol", ac: "new-password" },
@@ -3175,7 +3177,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   }
 
   function showUser(user) {
-    wasUser = true;
+    wasUser = true; window.__pzUser = user;
     try { localStorage.setItem("pz_acct", "1"); } catch (_) {}
     root.classList.remove("pz-guest", "pz-skip");
     overlay.style.display = "none";
@@ -3186,6 +3188,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   }
 
   function showLogin() {
+    window.__pzUser = null;
     if (!root.classList.contains("pz-guest")) {
       const sp = document.getElementById("splash"); if (sp) sp.remove();
       if (wasUser) root.classList.add("pz-skip");
@@ -3301,10 +3304,13 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
     if (session?.user) showUser(session.user);
     else {
       // Kayıtlı oturum var ama internet yokken yenilenemediyse giriş ekranına atma.
-      if (_event === "INITIAL_SESSION" && hadStored && navigator.onLine === false) return;
+      // Oturum gerçekten geçersizse Supabase kaydı siler; kayıt duruyorsa sorun sadece bağlantıdır.
+      if (_event === "INITIAL_SESSION" && hadStored && storedUser()) return;
       showLogin();
     }
   });
+
+  if (hadStored && !recovering && !/access_token=/.test(location.hash)) { const u = storedUser(); if (u) showUser(u); }
 
   window.planZenSupabase = client;
 
@@ -3368,7 +3374,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
     if (error) { if (!statsWarned) { statsWarned = true; msg("Arkadaşların detaylarını görebilmesi için yeni güncelleme SQL'ini çalıştırman gerekiyor."); } return; }
     lastStats = js;
   }
-  let lastRemoteAt = null, dirty = false, pulling = false, loadFailed = false, loading = false;
+  let lastRemoteAt = null, dirty = false, pulling = false, loadFailed = false, loading = false, retryTimer = null;
   const OFFLINE = "Çevrimdışı: değişiklikler cihazda, bağlantı gelince gönderilecek";
   // Son eşitlenen sürümün özeti: iki cihaz aynı gün süre eklediyse ikisi de toplanır (en büyüğü almak yetmez)
   let base = null;
@@ -3385,12 +3391,18 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
       if (d > 0) { M.sub[day] = M.sub[day] || {}; M.sub[day][n] = (Number((((R.sub || {})[day]) || {})[n]) || 0) + d; } }); });
     return M;
   }
+  // Cevabı gelmeyen gönderimler: bulutta kendi yazdığımızı görürsek aynı süreyi ikinci kez toplama
+  const sentKey = () => "pz_sent_" + uid;
+  const readSent = () => { try { return JSON.parse(localStorage.getItem(sentKey()) || "[]"); } catch (_) { return []; } };
+  const writeSent = a => { try { a.length ? localStorage.setItem(sentKey(), JSON.stringify(a.slice(-5))) : localStorage.removeItem(sentKey()); } catch (_) {} };
+  function ownBase(at) { const m = readSent().find(x => Date.parse(x.at) === Date.parse(at)); if (m) base = m.base; }
   function markDirty(v) { dirty = v; try { localStorage.setItem("pz_dirty_" + uid, v ? "1" : ""); } catch (_) {} }
   async function saveNow(retry) {
     if (!uid || !loaded) return;
     try {
       const stamp = new Date().toISOString();
-      const sentBase = takeBase(state);
+      const sentBase = takeBase(state), rev = localRev;
+      writeSent([...readSent(), { at: stamp, base: sentBase }]);
       const res = lastRemoteAt
         ? await db.from("user_data").update({ data: state, updated_at: stamp }).eq("user_id", uid).eq("updated_at", lastRemoteAt).select("updated_at")
         : await db.from("user_data").upsert({ user_id: uid, data: state, updated_at: stamp }).select("updated_at");
@@ -3399,10 +3411,11 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
         // başka bir cihaz araya yazmış: onun verisiyle birleştirip bir kez daha dene
         if (retry) { markDirty(true); setSync("Kaydedilemedi: çakışma"); return; }
         const { data: r } = await db.from("user_data").select("data,updated_at").eq("user_id", uid).maybeSingle();
-        if (r && r.data) { state = mergeSt(state, { ...makeState(), ...r.data }); localSave(); lastRemoteAt = r.updated_at; refreshAll(); return saveNow(true); }
+        if (r && r.data) { ownBase(r.updated_at); state = mergeSt(state, { ...makeState(), ...r.data }); localSave(); lastRemoteAt = r.updated_at; refreshAll(); return saveNow(true); }
         markDirty(true); return;
       }
-      lastRemoteAt = res.data[0].updated_at; markDirty(false); setBase(sentBase);
+      lastRemoteAt = res.data[0].updated_at; setBase(sentBase); writeSent([]);
+      if (localRev === rev) markDirty(false); // gönderirken yeni değişiklik olduysa işaret kalır, o da ayrıca gönderilir
       setSync("Kaydedildi ✓"); pushWeek(); pushStats();
     } catch (e) { markDirty(true); setSync(navigator.onLine === false ? OFFLINE : "Kaydedilemedi: bağlantı hatası"); }
   }
@@ -3424,7 +3437,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
           const remote = { ...makeState(), ...r.data };
           if (localRev !== rev0 || saveTimer || dirty) {
             // çekerken burada da bir değişiklik olduysa ezme, birleştir ve gönder
-            state = mergeSt(state, remote); localSave(); lastRemoteAt = r.updated_at; refreshAll(); markDirty(true);
+            ownBase(r.updated_at); state = mergeSt(state, remote); localSave(); lastRemoteAt = r.updated_at; refreshAll(); markDirty(true);
             clearTimeout(saveTimer); saveTimer = setTimeout(saveNow, 300);
           } else { state = remote; setBase(takeBase(remote)); localSave(); lastRemoteAt = r.updated_at; refreshAll(); setSync("Güncellendi ✓"); }
         }
@@ -3447,7 +3460,16 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
     if (!uid || loaded || loading) return false;
     loading = true;
     try {
-      setSync("Senkronize ediliyor…");
+      setSync(navigator.onLine === false ? OFFLINE : "Senkronize ediliyor…");
+      // Geçerli oturum yoksa bulut boş görünür; boşu gerçek sanmamak için önce oturuma bakılır
+      let ses = null; try { ses = (await db.auth.getSession()).data.session; } catch (_) {}
+      if (!uid) return false;
+      if (!ses || ses.user.id !== uid) {
+        loadFailed = true; setSync(OFFLINE);
+        // bağlantı geldiyse oturumun yenilenmesini 45 saniyelik turu beklemeden yokla
+        clearTimeout(retryTimer); if (navigator.onLine !== false && !document.hidden) retryTimer = setTimeout(loadRemote, 4000);
+        return false;
+      }
       let r; try { r = await db.from("user_data").select("data,updated_at").eq("user_id", uid).maybeSingle(); } catch (e) { r = { error: e }; }
       if (r.error) { loadFailed = true; setSync(navigator.onLine === false ? OFFLINE : "Bulut hatası: " + (r.error.message || "")); return false; }
       loadFailed = false;
@@ -3455,7 +3477,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
       let pending = false; try { pending = localStorage.getItem("pz_dirty_" + uid) === "1"; } catch (_) {}
       if (data && data.data && Array.isArray(data.data.tasks)) {
         const remote = { ...makeState(), ...data.data };
-        if (pending) { try { const sb = localStorage.getItem("pz_base_" + uid); base = sb ? JSON.parse(sb) : null; } catch (_) { base = null; } }
+        if (pending) { try { const sb = localStorage.getItem("pz_base_" + uid); base = sb ? JSON.parse(sb) : null; } catch (_) { base = null; } ownBase(data.updated_at); }
         state = pending ? mergeSt(state, remote) : remote; if (!pending) setBase(takeBase(remote)); localSave(); refreshAll();
       }
       lastRemoteAt = data ? data.updated_at : null;
@@ -3475,8 +3497,8 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
 
   window.planZenSync = () => {
     if (!uid) return;
-    localRev++;
-    if (!loaded) { if (loadFailed) { markDirty(true); setSync(OFFLINE); } return; }
+    localRev++; markDirty(true); // gönderilene kadar işaretli kalır, uygulama kapansa da kaybolmaz
+    if (!loaded) { if (loadFailed || navigator.onLine === false) setSync(OFFLINE); return; }
     setSync("Kaydediliyor…");
     clearTimeout(saveTimer);
     saveTimer = setTimeout(saveNow, 800);
@@ -3631,7 +3653,8 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   });
 
   async function onLogin(user) {
-    if (!user || uid === user.id) return;
+    if (!user) return;
+    if (uid === user.id) { if (!loaded) loadRemote(); return; } // oturum yeni yenilendi: bekleyen yükleme şimdi yapılabilir
     uid = user.id; loaded = false; profile = null; loadFailed = false;
     storeKey = "planzen_" + uid;
     let local = null;
@@ -3642,7 +3665,8 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   }
   window.addEventListener("pz-login", e => onLogin(e.detail));
   // Sayfa açılırken oturum, bu script yüklenmeden önce bulunmuş olabilir: olayı kaçırmamak için oturuma ayrıca bak.
-  db.auth.getSession().then(({ data }) => { if (data && data.session && data.session.user) onLogin(data.session.user); });
+  if (window.__pzUser) onLogin(window.__pzUser);
+  else db.auth.getSession().then(({ data }) => { if (data && data.session && data.session.user) onLogin(data.session.user); });
 
   window.addEventListener("pz-logout", () => {
     stopRealtime(); base = null;
@@ -3675,7 +3699,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
     $("delAccount").disabled = true; $("delMsg").textContent = "Siliniyor…";
     const { error } = await db.rpc("delete_my_account");
     if (error) { $("delAccount").disabled = false; $("delMsg").textContent = "Silinemedi: " + error.message; return; }
-    try { localStorage.removeItem("planzen_" + uid); localStorage.removeItem("pz_dirty_" + uid); } catch (_) {}
+    try { localStorage.removeItem("planzen_" + uid); localStorage.removeItem("pz_dirty_" + uid); localStorage.removeItem("pz_sent_" + uid); } catch (_) {}
     clearTimeout(saveTimer); saveTimer = null; loaded = false;
     await db.auth.signOut().catch(() => {});
     $("delConfirm").value = ""; $("delMsg").textContent = ""; $("delAccount").disabled = false;
@@ -3945,17 +3969,20 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   window.planZenAdmin = () => { buildChips(); adPreview(); adLoadRules(); adLoadHistory(); adLoadStats(); };
 
   // ---- oturum ----
+  let userFail = false;
   async function onUser(user) {
-    if (!user || uid === user.id) return;
+    if (!user || (uid === user.id && !userFail)) return; // internetsiz açıldıysa oturum yenilenince bir kez daha bakılır
     uid = user.id; window.__in = true; updateTimerChip();
-    const { data } = await db.from("admins").select("user_id").maybeSingle();
+    const { data, error } = await db.from("admins").select("user_id").maybeSingle();
+    userFail = !!error;
     window.__isAdmin = !!data; $("pmAdmin").hidden = !data;
     await loadInbox();
     if (supported() && Notification.permission === "granted") { const sub = await currentSub(); if (sub) { const j = sub.toJSON(); db.rpc("register_push", { p_endpoint: j.endpoint, p_p256dh: j.keys.p256dh, p_auth: j.keys.auth, p_ua: navigator.userAgent }); } }
     if (pendingN) { const id = pendingN; pendingN = null; history.replaceState(null, "", location.pathname); openAnn(id); }
   }
   window.addEventListener("pz-login", e => onUser(e.detail));
-  db.auth.getSession().then(({ data }) => { if (data && data.session && data.session.user) onUser(data.session.user); });
+  if (window.__pzUser) onUser(window.__pzUser);
+  else db.auth.getSession().then(({ data }) => { if (data && data.session && data.session.user) onUser(data.session.user); });
   window.addEventListener("pz-logout", () => { uid = null; window.__in = false; updateTimerChip(); window.__isAdmin = false; $("pmAdmin").hidden = true; annList = []; reads = new Set(); updateBadge(); renderInbox(); });
   window.__notif = { renderRich, parseMsgs, fillVars, myVars };
 })();
@@ -4258,7 +4285,8 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   document.addEventListener("visibilitychange", () => { if (!document.hidden && uid) load(); });
   window.addEventListener("pz-login", e => { uid = e.detail && e.detail.id; syncToneUi(); load().then(openPending); });
   window.addEventListener("pz-logout", () => { uid = null; list = []; paint(); });
-  db.auth.getSession().then(({ data }) => { if (data && data.session && data.session.user && !uid) { uid = data.session.user.id; syncToneUi(); load().then(openPending); } });
+  if (window.__pzUser) { uid = window.__pzUser.id; syncToneUi(); load().then(openPending); }
+  else db.auth.getSession().then(({ data }) => { if (data && data.session && data.session.user && !uid) { uid = data.session.user.id; syncToneUi(); load().then(openPending); } });
   window.__sum = { spec, html, canvas, tone };
 })();
 </script>

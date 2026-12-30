@@ -71,6 +71,23 @@
       "Mesnevi",
       "Fihi Ma Fih",
       "Divan-ı Kebir"
+     ],
+     "divan": [
+      "İskendername",
+      "Harname",
+      "Şikâyetname",
+      "Hadikatü's-Süeda",
+      "Siham-ı Kaza",
+      "Hayriyye",
+      "Tuhfetü'l-Haremeyn",
+      "Hüsn ü Aşk",
+      "Şem ü Pervane",
+      "Şah u Geda",
+      "Hubanname",
+      "Seyahatname",
+      "Cihannüma",
+      "Tazarruname",
+      "Heşt Behişt"
      ]
     },
     "yazar": {
@@ -110,6 +127,24 @@
       "Eşrefoğlu Rumi",
       "Niyazi Mısri",
       "Süleyman Çelebi"
+     ],
+     "divan": [
+      "Ahmedi",
+      "Şeyhi",
+      "Ahmet Paşa",
+      "Necati Bey",
+      "Fuzuli",
+      "Bâkî",
+      "Zatî",
+      "Hayalî",
+      "Taşlıcalı Yahya",
+      "Nef'i",
+      "Nabi",
+      "Nailî",
+      "Nedim",
+      "Şeyh Galip",
+      "Sünbülzade Vehbi",
+      "Enderunlu Fazıl"
      ]
     },
     "halktur": {
@@ -125,6 +160,30 @@
       "Mani",
       "Türkü",
       "Ninni"
+     ]
+    },
+    "mahlas": {
+     "divan": [
+      "Avni",
+      "Muhibbi",
+      "Selimi",
+      "Adli",
+      "Muradi",
+      "Bahti",
+      "İlhami"
+     ]
+    },
+    "divantur": {
+     "divan": [
+      "Gazel",
+      "Kaside",
+      "Mesnevi",
+      "Şarkı",
+      "Murabba",
+      "Müstezat",
+      "Kıt'a",
+      "Müfred",
+      "Terkib-i bent"
      ]
     }
    },
@@ -2316,317 +2375,1274 @@
       {
        "id": "ed-divan-01",
        "f": "Divan edebiyatının ölçüsü ve nazım birimi nedir?",
-       "b": "Aruz ölçüsü; nazım birimi genellikle beyit (iki dize), bazı biçimlerde bent."
+       "b": "Aruz ölçüsü; nazım birimi genellikle beyit (iki dize), bazı biçimlerde bent.",
+       "l": "Ölçü ve birim",
+       "k": "Saray tartıyla konuşur: aruz. İki dize bir ev: beyit.",
+       "a": "Aruz ölçüsü, beyit",
+       "o": [
+        "Hece ölçüsü, dörtlük",
+        "Aruz ölçüsü, dörtlük",
+        "Hece ölçüsü, beyit"
+       ],
+       "w": [
+        "Serbest ölçü, beyit",
+        "Serbest ölçü, dörtlük",
+        "Hece ölçüsü, bent"
+       ],
+       "q": "Divan edebiyatının ölçüsü ve en yaygın nazım birimi hangisidir?"
       },
       {
        "id": "ed-divan-02",
        "f": "Divan şiirinde kullanılan üç dil nedir?",
-       "b": "Türkçe, Arapça ve Farsça (Osmanlı Türkçesi)"
+       "b": "Türkçe, Arapça ve Farsça (Osmanlı Türkçesi)",
+       "l": "Üç dil",
+       "k": "Dili Türk, dini Arap, şiiri Fars etkisinde: üç dil bir arada.",
+       "a": "Türkçe, Arapça, Farsça",
+       "o": [
+        "Türkçe, Arapça, Urduca",
+        "Türkçe, Farsça, Rumca",
+        "Arapça, Farsça, Çağatayca"
+       ],
+       "w": [
+        "Türkçe, Arapça, Rumca",
+        "Türkçe, Farsça, Fransızca",
+        "Arapça, Farsça, Urduca"
+       ]
       },
       {
        "id": "ed-divan-03",
        "f": "Aruz ölçüsünde heceler nasıl sınıflandırılır?",
-       "b": "Kısa (açık ve kısa ünlülü) ve uzun (kapalı ya da uzun ünlülü) olarak; ölçüyü hecelerin sayısı değil uzun-kısa dizilişi belirler."
+       "b": "Kısa (açık ve kısa ünlülü) ve uzun (kapalı ya da uzun ünlülü) olarak; ölçüyü hecelerin sayısı değil uzun-kısa dizilişi belirler.",
+       "l": "Aruzun temeli",
+       "k": "Aruz parmakla sayılmaz, kulakla tartılır: uzun, kısa.",
+       "a": "Hecelerin uzun-kısa dizilişine",
+       "o": [
+        "Dizelerdeki hece sayısına",
+        "Dizelerin durak yerlerine",
+        "Beyitlerin uyak düzenine"
+       ],
+       "w": [
+        "Sözcüklerin vurgulandığı yerlere",
+        "Dizelerdeki sözcük sayısına",
+        "Bentlerin dize sayısına"
+       ],
+       "q": "Aruz ölçüsünde dizelerin uyumu neye göre kurulur?"
       },
       {
        "id": "ed-divan-04",
        "f": "Divan şiirinde şairin takma adına ne denir?",
-       "b": "Mahlas"
+       "b": "Mahlas",
+       "l": "Takma ad",
+       "k": "Şair şiire imzasını atar: mahlas.",
+       "a": "Mahlas",
+       "o": [
+        "Matla",
+        "Makta",
+        "Mazmun"
+       ],
+       "w": [
+        "Berceste",
+        "Vasıta",
+        "Ziyade",
+        "Nesib"
+       ]
       },
       {
        "id": "ed-divan-05",
        "f": "Divan şiirinde sevgiliye, bülbüle ve güle yüklenen anlamlar nelerdir?",
-       "b": "Bülbül âşığı, gül sevgiliyi temsil eder (mazmun). Şem (mum) ve pervane de aşığın fedakârlığını anlatır."
+       "b": "Bülbül âşığı, gül sevgiliyi temsil eder (mazmun). Şem (mum) ve pervane de aşığın fedakârlığını anlatır.",
+       "l": "Gül ile bülbül",
+       "k": "Bülbül öter, gül nazlanır: âşık ile sevgili.",
+       "a": "Sevgiliyi ve âşığı",
+       "o": [
+        "Âşığı ve sevgiliyi",
+        "Padişahı ve şairi",
+        "Sevgiliyi ve rakibi"
+       ],
+       "w": [
+        "Rakibi ve âşığı",
+        "Zahidi ve rindi",
+        "Âşığı ve rakibi",
+        "Şairi ve padişahı"
+       ],
+       "q": "Divan şiirinde gül ve bülbül sırasıyla kimi temsil eder?"
       },
       {
        "id": "ed-divan-06",
        "f": "Divan şiirindeki \"rind\" ve \"zahit\" kavramları neyi anlatır?",
-       "b": "Rind: hoşgörülü, dünyaya çok bağlanmayan kişi. Zahit: dinin dış biçimine bağlı, katı kişi."
+       "b": "Rind: hoşgörülü, dünyaya çok bağlanmayan kişi. Zahit: dinin dış biçimine bağlı, katı kişi.",
+       "l": "Rind ve zahit",
+       "k": "Rind rahat, zahit zorlu.",
+       "a": "Rind hoşgörülü, zahit katıdır",
+       "o": [
+        "Rind katı, zahit hoşgörülüdür",
+        "Rind cömert, zahit cimridir",
+        "Rind savaşçı, zahit barışçıdır"
+       ],
+       "w": [
+        "Rind zengin, zahit yoksuldur",
+        "Rind kıskanç, zahit sadıktır",
+        "Rind korkak, zahit cesurdur"
+       ],
+       "q": "Divan şiirinde \"rind\" ile \"zahit\" nasıl kişilerdir?"
       },
       {
        "id": "ed-divan-07",
        "f": "Gazelin özellikleri nelerdir?",
-       "b": "5-15 beyit; uyak düzeni aa ba ca da...; aşk, şarap, tabiat işlenir. İlk beyit matla, son beyit (mahlasın geçtiği) makta, en güzel beyit beytü'l-gazel (şah beyit)."
+       "b": "5-15 beyit; uyak düzeni aa ba ca da...; aşk, şarap, tabiat işlenir. İlk beyit matla, son beyit (mahlasın geçtiği) makta, en güzel beyit beytü'l-gazel (şah beyit).",
+       "l": "Gazelin beyitleri",
+       "k": "Matla başlatır, makta kapatır; şah beyit en güzeli.",
+       "a": "Matla ve makta",
+       "o": [
+        "Makta ve matla",
+        "Matla ve beytü'l-gazel",
+        "Nesib ve makta"
+       ],
+       "w": [
+        "Beytü'l-gazel ve makta",
+        "Girizgâh ve dua",
+        "Nesib ve dua",
+        "Matla ve fahriye"
+       ],
+       "q": "Gazelin ilk beytine ve mahlasın geçtiği son beytine sırasıyla ne denir?"
       },
       {
        "id": "ed-divan-08",
        "f": "Kasidenin özellikleri nelerdir?",
-       "b": "33-99 beyit; uyak düzeni gazel gibi aa ba ca...; övgü, din, tabiat gibi konular işlenir."
+       "b": "33-99 beyit; uyak düzeni gazel gibi aa ba ca...; övgü, din, tabiat gibi konular işlenir.",
+       "l": "Kaside",
+       "k": "Övgü uzun sürer: 33'ten 99'a, tespih gibi.",
+       "a": "33-99 beyit, övgü",
+       "o": [
+        "5-15 beyit, övgü",
+        "33-99 beyit, masal",
+        "5-15 beyit, aşk"
+       ],
+       "w": [
+        "4 dize, felsefi düşünce",
+        "Tek beyit, öğüt",
+        "Sınırsız beyit, hikâye"
+       ],
+       "q": "Kasidenin beyit sayısı ve en yaygın konusu nedir?"
       },
       {
        "id": "ed-divan-09",
        "f": "Kasidenin bölümleri nelerdir?",
-       "b": "Nesib (teşbib), girizgâh, medhiye, fahriye, dua"
+       "b": "Nesib (teşbib), girizgâh, medhiye, fahriye, dua",
+       "l": "Kasidenin bölümleri",
+       "k": "Önce bahar, sonra geçiş, sonra padişah, sonra ben, en son dua.",
+       "a": "Nesib, girizgâh, medhiye, fahriye, dua",
+       "o": [
+        "Girizgâh, nesib, medhiye, fahriye, dua",
+        "Nesib, medhiye, girizgâh, dua, fahriye",
+        "Medhiye, nesib, girizgâh, fahriye, dua"
+       ],
+       "w": [
+        "Nesib, girizgâh, fahriye, medhiye, dua",
+        "Fahriye, nesib, girizgâh, medhiye, dua",
+        "Nesib, fahriye, medhiye, girizgâh, dua"
+       ],
+       "q": "Kasidenin bölümleri hangi sırayla gelir?"
       },
       {
        "id": "ed-divan-10",
        "f": "Mesnevinin özellikleri nelerdir?",
-       "b": "Her beyit kendi içinde uyaklıdır (aa bb cc); beyit sayısı sınırsızdır; uzun hikâyeler anlatır."
+       "b": "Her beyit kendi içinde uyaklıdır (aa bb cc); beyit sayısı sınırsızdır; uzun hikâyeler anlatır.",
+       "l": "Mesnevi",
+       "k": "Her beyit kendi uyağını taşır, hikâye uzadıkça uzar.",
+       "a": "aa bb cc uyaklı, beyit sayısı sınırsız",
+       "o": [
+        "aa ba ca uyaklı, beyit sayısı sınırsız",
+        "aa bb cc uyaklı, en çok 15 beyit",
+        "aa ba ca uyaklı, en çok 15 beyit"
+       ],
+       "w": [
+        "aaxa uyaklı, yalnızca dört dize",
+        "xa xa uyaklı, en az iki beyit",
+        "aaaa bbba uyaklı, dörder dizeli bentler"
+       ],
+       "q": "Mesnevinin uyak düzeni ve uzunluğu nasıldır?"
       },
       {
        "id": "ed-divan-11",
        "f": "Hamse nedir?",
-       "b": "Bir şairin beş mesnevi yazıp bir araya getirmesidir (Nizami geleneği)."
+       "b": "Bir şairin beş mesnevi yazıp bir araya getirmesidir (Nizami geleneği).",
+       "l": "Hamse",
+       "k": "Hamse = beş: beş mesnevi, bir takım.",
+       "a": "Bir şairin beş mesnevisinin bütünü",
+       "o": [
+        "Bir şairin beş divanının bütünü",
+        "Beş şairin ortak yazdığı mesnevi",
+        "Beşer dizelik bentlerden oluşan şiir"
+       ],
+       "w": [
+        "Bir şairin bütün gazellerinin toplamı",
+        "Beş bölümden oluşan uzun kaside",
+        "Bir şairin beş kasidesinin bütünü"
+       ]
       },
       {
        "id": "ed-divan-12",
        "f": "Şehrengiz nedir?",
-       "b": "Bir şehrin güzellerini, ünlü kişilerini ve görülecek yerlerini anlatan mesnevidir. Örnek: Mesihi'nin Edirne Şehrengizi."
+       "b": "Bir şehrin güzellerini, ünlü kişilerini ve görülecek yerlerini anlatan mesnevidir. Örnek: Mesihi'nin Edirne Şehrengizi.",
+       "l": "Şehrengiz",
+       "k": "Adında şehir var: şehri ve güzellerini gezdirir.",
+       "a": "Şehrengiz",
+       "o": [
+        "Surname",
+        "Sefaretname",
+        "Tezkire"
+       ],
+       "w": [
+        "Habname",
+        "Hamse",
+        "Münşeat",
+        "Gazavatname"
+       ],
+       "q": "Bir şehrin güzellerini, ünlülerini ve görülecek yerlerini anlatan mesneviye ne denir?"
       },
       {
        "id": "ed-divan-13",
        "f": "Terkib-i bent ile terci-i bent arasındaki fark nedir?",
-       "b": "İkisi de bentlerden oluşur. Terkib-i bentte vasıta beyti her bentte değişir, terci-i bentte aynı kalır."
+       "b": "İkisi de bentlerden oluşur. Terkib-i bentte vasıta beyti her bentte değişir, terci-i bentte aynı kalır.",
+       "l": "Terkib ve terci",
+       "k": "Terci tekrar eder, terkib tazeler.",
+       "a": "Vasıta beytinin her bentte değişmesi",
+       "o": [
+        "Vasıta beytinin her bentte aynı kalması",
+        "Vasıta beytinin hiç bulunmaması",
+        "Bentlerinin dörder dizeden oluşması"
+       ],
+       "w": [
+        "Her beytine kısa bir dize eklenmesi",
+        "Bentlerinin hece ölçüsüyle yazılması",
+        "Yalnızca dört dizeden oluşması"
+       ],
+       "q": "Terkib-i bendi terci-i bentten ayıran özellik nedir?"
       },
       {
        "id": "ed-divan-14",
        "f": "Rubai kaç dizelik nazım biçimidir ve uyak düzeni nedir?",
-       "b": "4 dize; aaxa (üçüncü dize serbest)"
+       "b": "4 dize; aaxa (üçüncü dize serbest)",
+       "l": "Rubai",
+       "k": "Rubai = dörtlü; üçüncü dize serbest kalır.",
+       "a": "4 dize, aaxa",
+       "o": [
+        "4 dize, abab",
+        "4 dize, aabb",
+        "5 dize, aaaab"
+       ],
+       "w": [
+        "2 dize, aa",
+        "6 dize, aaaaab",
+        "4 dize, abba"
+       ]
       },
       {
        "id": "ed-divan-15",
        "f": "Tuyuğ'un özelliği nedir?",
-       "b": "Türklere özgü, rubai gibi 4 dizelik ve aaxa uyaklı nazım biçimidir; aruzla yazılır."
+       "b": "Türklere özgü, rubai gibi 4 dizelik ve aaxa uyaklı nazım biçimidir; aruzla yazılır.",
+       "l": "Tuyuğ",
+       "k": "Rubainin Türk kardeşi: tuyuğ.",
+       "a": "Tuyuğ",
+       "o": [
+        "Gazel",
+        "Şarkı",
+        "Kıt'a"
+       ],
+       "p": "divantur",
+       "q": "Dört dizeli ve aaxa uyaklı olup Türklere özgü olan nazım biçimi hangisidir?"
       },
       {
        "id": "ed-divan-16",
        "f": "Mersiye nedir?",
-       "b": "Ölen birinin ardından yazılan ağıt niteliğinde şiir. Örnek: Bâkî'nin Kanuni Mersiyesi."
+       "b": "Ölen birinin ardından yazılan ağıt niteliğinde şiir. Örnek: Bâkî'nin Kanuni Mersiyesi.",
+       "l": "Mersiye",
+       "k": "Mersiye divanın ağıdıdır: Bâkî, Kanuni'ye ağlar.",
+       "a": "Mersiye",
+       "o": [
+        "Methiye",
+        "Naat",
+        "Münacaat"
+       ],
+       "w": [
+        "Hicviye",
+        "Tevhid",
+        "Fahriye",
+        "Surname"
+       ],
+       "q": "Bâkî'nin, Kanuni'nin ölümü üzerine yazdığı şiirin türü nedir?"
       },
       {
        "id": "ed-divan-17",
        "f": "Tevhid, münacaat ve naat ne anlama gelir?",
-       "b": "Tevhid: Allah'ın birliğini anlatır. Münacaat: Allah'a yakarıştır. Naat: Hz. Muhammed'i över."
+       "b": "Tevhid: Allah'ın birliğini anlatır. Münacaat: Allah'a yakarıştır. Naat: Hz. Muhammed'i över.",
+       "l": "Dinî türler",
+       "k": "Tevhid tek der, münacaat yakarır, naat Peygamber'i över.",
+       "a": "Tevhid, münacaat, naat",
+       "o": [
+        "Münacaat, tevhid, naat",
+        "Tevhid, naat, münacaat",
+        "Naat, münacaat, tevhid"
+       ],
+       "w": [
+        "Tevhid, mersiye, naat",
+        "Münacaat, naat, tevhid",
+        "Mersiye, tevhid, methiye"
+       ],
+       "q": "Allah'ın birliğini, Allah'a yakarışı ve Hz. Muhammed'e övgüyü anlatan türler sırasıyla hangileridir?"
       },
       {
        "id": "ed-divan-18",
        "f": "Şarkı nazım biçimi hangi şairle özdeşleşir?",
-       "b": "Nedim"
+       "b": "Nedim",
+       "l": "Şarkının şairi",
+       "k": "Lale Devri eğlenir, Nedim şarkı söyler.",
+       "a": "Nedim",
+       "o": [
+        "Nef'i",
+        "Bâkî",
+        "Nabi"
+       ],
+       "p": "yazar",
+       "x": [
+        "Enderunlu Fazıl"
+       ]
       },
       {
        "id": "ed-divan-19",
        "f": "Ahmedi'nin en önemli eseri nedir?",
-       "b": "İskendername (içinde Osmanlı hanedanının ilk manzum tarihi bulunur); 14.-15. yüzyıl şairidir."
+       "b": "İskendername (içinde Osmanlı hanedanının ilk manzum tarihi bulunur); 14.-15. yüzyıl şairidir.",
+       "l": "Ahmedi",
+       "k": "İskender'i anlatırken araya Osmanlı tarihini koyar.",
+       "a": "İskendername",
+       "o": [
+        "Harname",
+        "Hüsn ü Aşk",
+        "Hayriyye"
+       ],
+       "p": "eser",
+       "q": "Ahmedi'nin, içinde Osmanlı hanedanının ilk manzum tarihi bulunan eseri hangisidir?"
       },
       {
        "id": "ed-divan-20",
        "f": "Şeyhi'nin ünlü iki eseri nelerdir?",
-       "b": "Hüsrev ü Şirin (mesnevi) ve Harname (hiciv)"
+       "b": "Hüsrev ü Şirin (mesnevi) ve Harname (hiciv)",
+       "l": "Şeyhi",
+       "k": "Bir aşk, bir eşek: Hüsrev ü Şirin ile Harname.",
+       "a": "Hüsrev ü Şirin, Harname",
+       "o": [
+        "İskendername, Harname",
+        "Hüsrev ü Şirin, Hüsn ü Aşk",
+        "Leyla vü Mecnun, Harname"
+       ],
+       "w": [
+        "Şah u Geda, Harname",
+        "Şem ü Pervane, Hayriyye",
+        "Hüsrev ü Şirin, Siham-ı Kaza",
+        "İskendername, Şikâyetname"
+       ]
       },
       {
        "id": "ed-divan-21",
        "f": "Ahmet Paşa'nın tanınmış kasidesi hangisidir?",
-       "b": "Kerem Kasidesi"
+       "b": "Kerem Kasidesi",
+       "l": "Ahmet Paşa",
+       "k": "Affedilmek için kerem diler: Kerem Kasidesi.",
+       "a": "Kerem Kasidesi",
+       "o": [
+        "Su Kasidesi",
+        "Sünbül Kasidesi",
+        "Kaside-i Bürde"
+       ],
+       "w": [
+        "Sühan Kasidesi",
+        "Rahşiyye Kasidesi"
+       ]
       },
       {
        "id": "ed-divan-22",
        "f": "16. yüzyılın Divan edebiyatı açısından önemi nedir?",
-       "b": "Divan şiirinin zirve yüzyılıdır; Fuzuli, Bâkî, Zatî, Hayalî, Taşlıcalı Yahya gibi şairler yetişmiştir."
+       "b": "Divan şiirinin zirve yüzyılıdır; Fuzuli, Bâkî, Zatî, Hayalî, Taşlıcalı Yahya gibi şairler yetişmiştir.",
+       "l": "Zirve yüzyıl",
+       "k": "Kanuni'nin yüzyılı hem devletin hem şiirin zirvesi.",
+       "a": "16. yüzyıl",
+       "o": [
+        "15. yüzyıl",
+        "17. yüzyıl",
+        "18. yüzyıl"
+       ],
+       "w": [
+        "13. yüzyıl",
+        "14. yüzyıl",
+        "19. yüzyıl"
+       ],
+       "q": "Fuzuli, Bâkî ve Taşlıcalı Yahya'nın yetiştiği, divan şiirinin zirvesi sayılan yüzyıl hangisidir?"
       },
       {
        "id": "ed-divan-23",
        "f": "Fuzuli'nin yazdığı üç dil ve doğum yeri nedir?",
-       "b": "Türkçe, Arapça, Farsça; Irak (Kerbela/Hille), Bağdat'ta yaşamıştır."
+       "b": "Türkçe, Arapça, Farsça; Irak (Kerbela/Hille), Bağdat'ta yaşamıştır.",
+       "l": "Fuzuli'nin dilleri",
+       "k": "Üç dilde üç divan, hepsi Irak'tan.",
+       "a": "Irak; Türkçe, Arapça, Farsça",
+       "o": [
+        "Irak; Türkçe, Farsça, Urduca",
+        "Tebriz; Türkçe, Arapça, Farsça",
+        "İstanbul; Türkçe, Arapça, Farsça"
+       ],
+       "w": [
+        "Bursa; Türkçe, Arapça, Farsça",
+        "Irak; Türkçe, Arapça, Rumca",
+        "Şam; Türkçe, Farsça, Urduca"
+       ],
+       "q": "Fuzuli nerede doğmuş ve hangi üç dilde yazmıştır?"
       },
       {
        "id": "ed-divan-24",
        "f": "Fuzuli'nin eserlerinden bazıları nelerdir?",
-       "b": "Leyla vü Mecnun, Beng ü Bade (mesnevi), Su Kasidesi, Hadikatü's-Süeda (Kerbela olayını anlatır), Şikâyetname (nesir)"
+       "b": "Leyla vü Mecnun, Beng ü Bade (mesnevi), Su Kasidesi, Hadikatü's-Süeda (Kerbela olayını anlatır), Şikâyetname (nesir)",
+       "l": "Fuzuli'nin eserleri",
+       "k": "Leyla'ya yanar, Kerbela'ya ağlar, maaşını alamaz şikâyet eder.",
+       "a": "Leyla vü Mecnun, Şikâyetname",
+       "o": [
+        "Leyla vü Mecnun, Harname",
+        "Hüsn ü Aşk, Şikâyetname",
+        "Beng ü Bade, Siham-ı Kaza"
+       ],
+       "w": [
+        "Hadikatü's-Süeda, Cihannüma",
+        "Su Kasidesi, İskendername",
+        "Hüsrev ü Şirin, Beng ü Bade",
+        "Şah u Geda, Leyla vü Mecnun"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca Fuzuli'nin eserleri verilmiştir?"
       },
       {
        "id": "ed-divan-25",
        "f": "Fuzuli kaç yılında ve nerede ölmüştür?",
-       "b": "1556, Kerbela (veba salgını)"
+       "b": "1556, Kerbela (veba salgını)",
+       "l": "Fuzuli'nin ölümü",
+       "k": "Kerbela'yı yazan Kerbela'da göçer: 1556, veba.",
+       "a": "1556, Kerbela",
+       "o": [
+        "1556, Bağdat",
+        "1600, Kerbela",
+        "1600, İstanbul"
+       ],
+       "w": [
+        "1520, Bağdat",
+        "1635, İstanbul",
+        "1712, İstanbul"
+       ]
       },
       {
        "id": "ed-divan-26",
        "f": "Bâkî'ye verilen lakap nedir ve hangi hükümdarın döneminde yaşamıştır?",
-       "b": "Sultanü'ş-şuara (şairler sultanı); Kanuni Sultan Süleyman"
+       "b": "Sultanü'ş-şuara (şairler sultanı); Kanuni Sultan Süleyman",
+       "l": "Bâkî",
+       "k": "Sultanların sultanı Kanuni, şairlerin sultanı Bâkî.",
+       "a": "Sultanü'ş-şuara, Kanuni",
+       "o": [
+        "Sultanü'ş-şuara, Fatih",
+        "Kasideler şairi, IV. Murat",
+        "Sultanü'ş-şuara, III. Ahmet"
+       ],
+       "w": [
+        "Kasideler şairi, Kanuni",
+        "Şeyhü'l-muharririn, Fatih",
+        "Sultanü'ş-şuara, IV. Murat"
+       ]
       },
       {
        "id": "ed-divan-27",
        "f": "Kanuni Sultan Süleyman'ın şiirlerinde kullandığı mahlas nedir?",
-       "b": "Muhibbi"
+       "b": "Muhibbi",
+       "l": "Kanuni'nin mahlası",
+       "k": "Hürrem'e seven yazar: Muhibbi = seven.",
+       "a": "Muhibbi",
+       "o": [
+        "Avni",
+        "Selimi",
+        "Adli"
+       ],
+       "p": "mahlas"
       },
       {
        "id": "ed-divan-28",
        "f": "Fatih Sultan Mehmet'in şiirlerinde kullandığı mahlas nedir?",
-       "b": "Avni"
+       "b": "Avni",
+       "l": "Fatih'in mahlası",
+       "k": "Avn = yardım: fetihte yardım gören Avni.",
+       "a": "Avni",
+       "o": [
+        "Muhibbi",
+        "Selimi",
+        "Adli"
+       ],
+       "p": "mahlas"
       },
       {
        "id": "ed-divan-29",
        "f": "Nef'i hangi yüzyıl şairidir ve hangi türde ustadır?",
-       "b": "17. yüzyıl; kaside (\"kasideler şairi\")"
+       "b": "17. yüzyıl; kaside (\"kasideler şairi\")",
+       "l": "Nef'i",
+       "k": "Överken de söverken de gürler: kasidenin ustası.",
+       "a": "17. yüzyıl, kaside",
+       "o": [
+        "16. yüzyıl, kaside",
+        "17. yüzyıl, mesnevi",
+        "18. yüzyıl, şarkı"
+       ],
+       "w": [
+        "16. yüzyıl, gazel",
+        "18. yüzyıl, kaside",
+        "15. yüzyıl, mesnevi"
+       ]
       },
       {
        "id": "ed-divan-30",
        "f": "Nef'i'nin hiciv eseri hangisidir ve sonu nasıl olmuştur?",
-       "b": "Siham-ı Kaza; IV. Murat zamanında bu hicivleri yüzünden öldürülmüştür."
+       "b": "Siham-ı Kaza; IV. Murat zamanında bu hicivleri yüzünden öldürülmüştür.",
+       "l": "Siham-ı Kaza",
+       "k": "Kaza okları döner, atanı vurur.",
+       "a": "Siham-ı Kaza, IV. Murat",
+       "o": [
+        "Siham-ı Kaza, Kanuni",
+        "Harname, IV. Murat",
+        "Şikâyetname, Kanuni"
+       ],
+       "w": [
+        "Siham-ı Kaza, III. Ahmet",
+        "Harname, II. Murat",
+        "Hayriyye, IV. Murat"
+       ],
+       "q": "Nef'i'nin hiciv eseri hangisidir ve şair hangi padişah zamanında öldürülmüştür?"
       },
       {
        "id": "ed-divan-31",
        "f": "Nabi hangi yüzyılda yaşamıştır ve şiir anlayışı nasıldır?",
-       "b": "17. yüzyıl; hikemi (öğüt ve hikmet içeren) tarzın temsilcisidir."
+       "b": "17. yüzyıl; hikemi (öğüt ve hikmet içeren) tarzın temsilcisidir.",
+       "l": "Nabi",
+       "k": "Nabi nasihat eder: hikmetli, yani hikemi şiir.",
+       "a": "17. yüzyıl, hikemi tarz",
+       "o": [
+        "17. yüzyıl, mahallileşme",
+        "18. yüzyıl, hikemi tarz",
+        "16. yüzyıl, hikemi tarz"
+       ],
+       "w": [
+        "18. yüzyıl, mahallileşme",
+        "16. yüzyıl, Türkî-i basit",
+        "15. yüzyıl, hikemi tarz"
+       ]
       },
       {
        "id": "ed-divan-32",
        "f": "Nabi'nin Hayriyye adlı eseri nedir?",
-       "b": "Oğlu Ebulhayr'a verdiği öğütleri içeren mesnevidir."
+       "b": "Oğlu Ebulhayr'a verdiği öğütleri içeren mesnevidir.",
+       "l": "Hayriyye",
+       "k": "Oğlu Ebulhayr, kitabı Hayriyye.",
+       "a": "Hayriyye",
+       "o": [
+        "Harname",
+        "Hubanname",
+        "İskendername"
+       ],
+       "p": "eser",
+       "q": "Nabi'nin, oğluna öğütler verdiği mesnevisi hangisidir?"
       },
       {
        "id": "ed-divan-33",
        "f": "Sebk-i Hindi (Hint üslubu) nedir ve temsilcileri kimlerdir?",
-       "b": "17. yüzyılda yaygınlaşan, ince hayaller ve karmaşık anlatım içeren üsluptur; Nailî, Neşatî, Şeyh Galip temsilcileridir."
+       "b": "17. yüzyılda yaygınlaşan, ince hayaller ve karmaşık anlatım içeren üsluptur; Nailî, Neşatî, Şeyh Galip temsilcileridir.",
+       "l": "Sebk-i Hindi",
+       "k": "Hint kumaşı gibi ince ve karışık: Nailî, Neşatî, Galip.",
+       "a": "Nailî, Neşatî, Şeyh Galip",
+       "o": [
+        "Fuzuli, Bâkî, Taşlıcalı Yahya",
+        "Ahmedi, Şeyhi, Ahmet Paşa",
+        "Necati Bey, Zatî, Hayalî"
+       ],
+       "w": [
+        "Ahmedi, Bâkî, Enderunlu Fazıl",
+        "Şeyhi, Zatî, Sünbülzade Vehbi",
+        "Necati Bey, Fuzuli, Ahmet Paşa"
+       ],
+       "q": "İnce hayallere ve karmaşık anlatıma dayanan Sebk-i Hindi'nin temsilcileri hangileridir?"
       },
       {
        "id": "ed-divan-34",
        "f": "Lale Devri hangi şairle özdeşleşmiştir ve hangi padişah dönemindedir?",
-       "b": "Nedim; III. Ahmet (Damat İbrahim Paşa)"
+       "b": "Nedim; III. Ahmet (Damat İbrahim Paşa)",
+       "l": "Lale Devri",
+       "k": "Laleler III. Ahmet'in, şiirler Nedim'in.",
+       "a": "Nedim, III. Ahmet",
+       "o": [
+        "Nedim, IV. Murat",
+        "Nef'i, III. Ahmet",
+        "Şeyh Galip, III. Selim"
+       ],
+       "w": [
+        "Nabi, III. Ahmet",
+        "Nedim, III. Selim",
+        "Bâkî, IV. Murat"
+       ]
       },
       {
        "id": "ed-divan-35",
        "f": "Nedim'in şiirinin özellikleri nelerdir?",
-       "b": "Halk söyleyişine yakınlık, dünya zevkleri, İstanbul sevgisi; \"şarkı\" nazım biçimini ustaca kullanmıştır."
+       "b": "Halk söyleyişine yakınlık, dünya zevkleri, İstanbul sevgisi; \"şarkı\" nazım biçimini ustaca kullanmıştır.",
+       "l": "Nedim'in şiiri",
+       "k": "\"Gülelim, oynayalım\": İstanbul'da neşe, halk diliyle.",
+       "a": "İstanbul, neşe ve halk söyleyişi",
+       "o": [
+        "Kerbela, ayrılık ve dinî söyleyiş",
+        "Öğüt, hikmet ve toplum eleştirisi",
+        "Tasavvuf, sembol ve kapalı anlatım"
+       ],
+       "w": [
+        "Övgü, hiciv ve gür bir söyleyiş",
+        "Ölüm, yas ve karamsar söyleyiş",
+        "Savaş, yiğitlik ve destan söyleyişi"
+       ],
+       "q": "Nedim'in şiirini hangi özellikler belirler?"
       },
       {
        "id": "ed-divan-36",
        "f": "Şeyh Galip'in en ünlü eseri nedir?",
-       "b": "Hüsn ü Aşk (1782), tasavvufi mesnevi"
+       "b": "Hüsn ü Aşk (1782), tasavvufi mesnevi",
+       "l": "Şeyh Galip",
+       "k": "Hüsn güzellik, Aşk âşık: ikisi de birer kahraman.",
+       "a": "Hüsn ü Aşk",
+       "o": [
+        "Şah u Geda",
+        "Şem ü Pervane",
+        "Harname"
+       ],
+       "p": "eser"
       },
       {
        "id": "ed-divan-37",
        "f": "Şeyh Galip hangi tarikata mensuptur?",
-       "b": "Mevlevi (Galata Mevlevihanesi şeyhi)"
+       "b": "Mevlevi (Galata Mevlevihanesi şeyhi)",
+       "l": "Galip'in tarikatı",
+       "k": "Galata'da ney sesi: Mevlevihane şeyhi.",
+       "a": "Mevlevilik",
+       "o": [
+        "Bektaşilik",
+        "Halvetilik",
+        "Yesevilik"
+       ],
+       "w": [
+        "Bayramilik",
+        "Kadirilik",
+        "Nakşibendilik"
+       ],
+       "q": "Şeyh Galip hangi tarikata bağlıdır?"
       },
       {
        "id": "ed-divan-38",
        "f": "Surname nedir ve Divan edebiyatındaki ünlü örneği hangisidir?",
-       "b": "Düğün ve şenlikleri anlatan eser; Vehbi'nin Surname'si (III. Ahmet'in şehzadelerinin sünnet düğünü)."
+       "b": "Düğün ve şenlikleri anlatan eser; Seyyid Vehbi'nin Surname'si (III. Ahmet'in şehzadelerinin sünnet düğünü).",
+       "l": "Surname",
+       "k": "Sur = düğün: davul zurna Surname'de.",
+       "a": "Surname",
+       "o": [
+        "Şehrengiz",
+        "Sefaretname",
+        "Habname"
+       ],
+       "w": [
+        "Tezkire",
+        "Gazavatname",
+        "Münşeat",
+        "Siyasetname"
+       ],
+       "q": "Düğün ve şenlikleri anlatan eserlere ne denir?"
       },
       {
        "id": "ed-divan-39",
-       "f": "İlk tezkire (şair biyografisi) hangisidir ve kim yazmıştır?",
-       "b": "Heşt Behişt, Sehi Bey (16. yy)"
+       "f": "Anadolu'da yazılan ilk tezkire (şair biyografisi) hangisidir ve kim yazmıştır?",
+       "b": "Heşt Behişt, Sehi Bey (16. yy). Türk edebiyatının ilk tezkiresi ise Ali Şir Nevai'nin Mecalisü'n-Nefais'idir.",
+       "l": "Anadolu'da ilk tezkire",
+       "k": "Sekiz cennetin kapısını Sehi açar: Heşt Behişt.",
+       "a": "Heşt Behişt, Sehi Bey",
+       "o": [
+        "Heşt Behişt, Latifi",
+        "Mecalisü'n-Nefais, Sehi Bey",
+        "Meşairü'ş-Şuara, Âşık Çelebi"
+       ],
+       "w": [
+        "Tezkiretü'ş-Şuara, Latifi",
+        "Heşt Behişt, Âşık Çelebi",
+        "Mecalisü'n-Nefais, Latifi"
+       ]
       },
       {
        "id": "ed-divan-40",
        "f": "Divan edebiyatındaki başlıca tezkire yazarları kimlerdir?",
-       "b": "Sehi Bey, Latifi, Âşık Çelebi, Kınalızade Hasan Çelebi"
+       "b": "Sehi Bey, Latifi, Âşık Çelebi, Kınalızade Hasan Çelebi",
+       "l": "Tezkire yazarları",
+       "k": "Şairlerin hayatını Sehi başlatır, Latifi ve Âşık Çelebi sürdürür.",
+       "a": "Sehi Bey, Latifi, Âşık Çelebi",
+       "o": [
+        "Naima, Peçevi, Aşıkpaşazade",
+        "Sinan Paşa, Veysi, Nergisi",
+        "Piri Reis, Seydi Ali Reis, Evliya Çelebi"
+       ],
+       "w": [
+        "Latifi, Naima, Katip Çelebi",
+        "Sehi Bey, Mercimek Ahmed, Veysi",
+        "Âşık Çelebi, Evliya Çelebi, Naima"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca tezkire yazarları verilmiştir?"
       },
       {
        "id": "ed-divan-41",
        "f": "Divan edebiyatının kadın şairlerinden bazıları kimlerdir?",
-       "b": "Mihri Hatun, Zeynep Hatun, Fıtnat Hanım, Leyla Hanım"
+       "b": "Mihri Hatun, Zeynep Hatun, Fıtnat Hanım, Leyla Hanım",
+       "l": "Kadın şairler",
+       "k": "Mihri ile Zeynep hatun, Fıtnat ile Leyla hanım.",
+       "a": "Mihri Hatun, Fıtnat Hanım",
+       "o": [
+        "Fatma Aliye, Halide Edip",
+        "Zeynep Hatun, Halide Edip",
+        "Mihri Hatun, Şükûfe Nihal"
+       ],
+       "w": [
+        "Fıtnat Hanım, Fatma Aliye",
+        "Leyla Hanım, Şükûfe Nihal",
+        "Halide Nusret, Zeynep Hatun"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca divan edebiyatının kadın şairleri verilmiştir?"
       },
       {
        "id": "ed-divan-42",
        "f": "Anadolu'da divan sahibi ilk şair kimdir?",
-       "b": "Ahmedi (14.-15. yy); İskendername ve Cemşid ü Hurşid eserleridir."
+       "b": "Ahmedi (14.-15. yy); İskendername ve Cemşid ü Hurşid eserleridir.",
+       "l": "Ahmedi'nin eserleri",
+       "k": "Ahmedi iki kahramana yazar: İskender ve Cemşid.",
+       "a": "Ahmedi",
+       "o": [
+        "Şeyhi",
+        "Ahmet Paşa",
+        "Necati Bey"
+       ],
+       "p": "yazar",
+       "q": "İskendername ile Cemşid ü Hurşid hangi şairin eserleridir?"
       },
       {
        "id": "ed-divan-43",
        "f": "Necati Bey hangi yüzyıl şairidir ve şiirinin özelliği nedir?",
-       "b": "15. yüzyıl; Fatih döneminin önde gelen gazel şairlerindendir, sade bir Türkçe ve halk deyimleriyle yazar."
+       "b": "15. yüzyıl; Fatih döneminin önde gelen gazel şairlerindendir, sade bir Türkçe ve halk deyimleriyle yazar.",
+       "l": "Necati Bey",
+       "k": "Deyimi, atasözünü gazele Necati sokar.",
+       "a": "15. yüzyıl, sade dil ve deyimler",
+       "o": [
+        "17. yüzyıl, sade dil ve deyimler",
+        "15. yüzyıl, ağır dil ve övgü",
+        "16. yüzyıl, ağır dil ve tasavvuf"
+       ],
+       "w": [
+        "18. yüzyıl, sade dil ve eğlence",
+        "17. yüzyıl, ağır dil ve hiciv",
+        "16. yüzyıl, sade dil ve öğüt"
+       ]
       },
       {
        "id": "ed-divan-44",
        "f": "Zati'nin başlıca eserleri nelerdir?",
-       "b": "Şem ü Pervane ve Ahmed ü Mahmud (16. yy)."
+       "b": "Şem ü Pervane ve Ahmed ü Mahmud (16. yy).",
+       "l": "Zatî",
+       "k": "Mum ile pervane, Ahmed ile Mahmud: hep ikililer.",
+       "a": "Şem ü Pervane, Ahmed ü Mahmud",
+       "o": [
+        "Şah u Geda, Yusuf u Züleyha",
+        "Leyla vü Mecnun, Beng ü Bade",
+        "İskendername, Cemşid ü Hurşid"
+       ],
+       "w": [
+        "Hüsrev ü Şirin, Ahmed ü Mahmud",
+        "Şem ü Pervane, Hüsn ü Aşk",
+        "Şah u Geda, Ahmed ü Mahmud"
+       ]
       },
       {
        "id": "ed-divan-45",
        "f": "Taşlıcalı Yahya Bey'in eserleri nelerdir?",
-       "b": "Şah u Geda ve Yusuf u Züleyha (mesnevi); 16. yy şairidir."
+       "b": "Şah u Geda ve Yusuf u Züleyha (mesnevi); 16. yy şairidir.",
+       "l": "Taşlıcalı Yahya",
+       "k": "Padişah ile dilenci: Şah u Geda.",
+       "a": "Şah u Geda, Yusuf u Züleyha",
+       "o": [
+        "Şem ü Pervane, Ahmed ü Mahmud",
+        "Leyla vü Mecnun, Beng ü Bade",
+        "İskendername, Cemşid ü Hurşid"
+       ],
+       "w": [
+        "Şah u Geda, Hüsn ü Aşk",
+        "Şem ü Pervane, Şah u Geda",
+        "Hüsrev ü Şirin, Hüsn ü Aşk"
+       ]
       },
       {
        "id": "ed-divan-46",
        "f": "Nabi'nin hac yolculuğunu anlatan eseri hangisidir?",
-       "b": "Tuhfetü'l-Haremeyn"
+       "b": "Tuhfetü'l-Haremeyn",
+       "l": "Nabi'nin hac yolu",
+       "k": "Haremeyn = Mekke ile Medine: hac hatırası.",
+       "a": "Tuhfetü'l-Haremeyn",
+       "o": [
+        "Hadikatü's-Süeda",
+        "Mir'atü'l-Memalik",
+        "Keşfü'z-Zünun"
+       ],
+       "w": [
+        "Tuhfe-i Vehbi",
+        "Kitab-ı Bahriye",
+        "Hayriyye",
+        "Seyahatname"
+       ]
       },
       {
        "id": "ed-divan-47",
        "f": "Sünbülzade Vehbi'nin eserleri nelerdir?",
-       "b": "Surname ve Tuhfe-i Vehbi (Farsça-Türkçe manzum sözlük); 18. yy."
+       "b": "Lutfiyye (oğlu Lutfullah'a öğütler) ve Tuhfe-i Vehbi (Farsça-Türkçe manzum sözlük); 18. yy.",
+       "l": "Sünbülzade Vehbi",
+       "k": "Nabi oğluna Hayriyye, Vehbi oğluna Lutfiyye yazar.",
+       "a": "Lutfiyye, Tuhfe-i Vehbi",
+       "o": [
+        "Hayriyye, Tuhfe-i Vehbi",
+        "Hubanname, Zenanname",
+        "Lutfiyye, Hüsn ü Aşk"
+       ],
+       "w": [
+        "Hayriyye, Tuhfetü'l-Haremeyn",
+        "Hubanname, Lutfiyye",
+        "Zenanname, Tuhfe-i Vehbi"
+       ]
       },
       {
        "id": "ed-divan-48",
        "f": "Enderunlu Fazıl'ın eserleri nelerdir?",
-       "b": "Hubanname ve Zenanname (erkek ve kadın güzellerini anlatan mesneviler); 18.-19. yy."
+       "b": "Hubanname ve Zenanname (erkek ve kadın güzellerini anlatan mesneviler); 18.-19. yy.",
+       "l": "Enderunlu Fazıl",
+       "k": "Huban erkek güzelleri, zenan kadınlar.",
+       "a": "Hubanname, Zenanname",
+       "o": [
+        "Hayriyye, Lutfiyye",
+        "Harname, Hubanname",
+        "Surname, Zenanname"
+       ],
+       "w": [
+        "Habname, Hubanname",
+        "Surname, Habname",
+        "İskendername, Zenanname"
+       ]
       },
       {
        "id": "ed-divan-49",
        "f": "Müfred nedir?",
-       "b": "Tek beyitlik şiirdir."
+       "b": "Tek beyitlik şiirdir.",
+       "l": "Müfred",
+       "k": "Müfred = tek: tek beyit.",
+       "a": "Tek beyitlik şiir",
+       "o": [
+        "Tek dizelik şiir",
+        "İki beyitlik şiir",
+        "Dört dizelik şiir"
+       ],
+       "w": [
+        "Beş beyitlik şiir",
+        "Tek bentlik şiir",
+        "Altı dizelik şiir"
+       ]
       },
       {
        "id": "ed-divan-50",
        "f": "Kıt'a nedir?",
-       "b": "En az iki beyitten oluşan nazım şeklidir; uyak düzeni xa xa'dır, çoğunlukla öğüt ya da düşünce içerir."
+       "b": "En az iki beyitten oluşan nazım şeklidir; uyak düzeni xa xa'dır, çoğunlukla öğüt ya da düşünce içerir.",
+       "l": "Kıt'a",
+       "k": "Matlası yok, ilk dize boşta: xa xa.",
+       "a": "En az iki beyit, xa xa",
+       "o": [
+        "En az iki beyit, aa bb",
+        "En az beş beyit, aa ba",
+        "Yalnız dört dize, aaxa"
+       ],
+       "w": [
+        "Yalnız tek beyit, aa",
+        "Yalnız dört dize, abab",
+        "En az beş beyit, aa bb"
+       ],
+       "q": "Kıt'anın uzunluğu ve uyak düzeni nasıldır?"
       },
       {
        "id": "ed-divan-51",
        "f": "Müstezat nedir?",
-       "b": "Gazelin her beytine 'ziyade' denen kısa bir dize eklenerek yazılan nazım biçimidir."
+       "b": "Gazelin her beytine 'ziyade' denen kısa bir dize eklenerek yazılan nazım biçimidir.",
+       "l": "Müstezat",
+       "k": "Ziyade = fazlalık: gazelin kuyruklusu.",
+       "a": "Gazelin beyitlerine kısa dizeler eklenerek",
+       "o": [
+        "Gazelin beyitlerinin arasına üçer dize konarak",
+        "Bentlerin sonuna vasıta beyti getirilerek",
+        "Beş ayrı mesnevi bir araya getirilerek"
+       ],
+       "w": [
+        "Kasidenin nesib bölümü çıkarılarak",
+        "Rubainin dizeleri ikiye bölünerek",
+        "Gazelin mahlas beyti çıkarılarak"
+       ],
+       "q": "Müstezat nasıl oluşturulur?"
       },
       {
        "id": "ed-divan-52",
        "f": "Murabba, muhammes ve müseddes arasındaki fark nedir?",
-       "b": "Bentleri sırasıyla dörder, beşer ve altışar dizeliktir. Murabbada uyak aaaa bbba ccca şeklindedir."
+       "b": "Bentleri sırasıyla dörder, beşer ve altışar dizeliktir. Murabbada uyak aaaa bbba ccca şeklindedir.",
+       "l": "Bentli biçimler",
+       "k": "Dört, beş, altı: murabba, muhammes, müseddes.",
+       "a": "4, 5, 6",
+       "o": [
+        "3, 4, 5",
+        "5, 6, 7",
+        "4, 6, 8"
+       ],
+       "w": [
+        "5, 4, 6",
+        "6, 5, 4",
+        "3, 5, 6"
+       ],
+       "q": "Murabba, muhammes ve müseddesin bentleri sırasıyla kaçar dizeliktir?"
       },
       {
        "id": "ed-divan-53",
        "f": "Divan edebiyatında nesre, nesir yazarına ve nesir derlemelerine ne denir?",
-       "b": "Nesre inşa, yazara münşi, derlemelere münşeat denir."
+       "b": "Nesre inşa, yazara münşi, derlemelere münşeat denir.",
+       "l": "İnşa terimleri",
+       "k": "İnşa eden münşi, ürünleri münşeat.",
+       "a": "İnşa, münşi, münşeat",
+       "o": [
+        "Münşi, inşa, münşeat",
+        "Münşeat, münşi, inşa",
+        "İnşa, münşeat, münşi"
+       ],
+       "w": [
+        "Tezkire, münşi, divan",
+        "Münşeat, inşa, münşi",
+        "İnşa, mahlas, hamse"
+       ],
+       "q": "Divan edebiyatında nesre, nesir yazarına ve nesir derlemesine sırasıyla ne denir?"
       },
       {
        "id": "ed-divan-54",
        "f": "Divan nesrinin üç tarzı nedir?",
-       "b": "Sade nesir, orta nesir ve süslü (sanatlı) nesir."
+       "b": "Sade nesir, orta nesir ve süslü (sanatlı) nesir.",
+       "l": "Nesrin üç tarzı",
+       "k": "Halka sade, okura orta, saraya süslü.",
+       "a": "Sade, orta, süslü",
+       "o": [
+        "Sade, manzum, süslü",
+        "Dinî, tarihî, edebî",
+        "Kısa, orta, uzun"
+       ],
+       "w": [
+        "Halk, saray, tekke",
+        "Sade, orta, manzum",
+        "Ağır, hafif, karma"
+       ]
       },
       {
        "id": "ed-divan-55",
        "f": "Divan nesrinde süslü nesrin ilk örneği hangisidir?",
-       "b": "Sinan Paşa'nın Tazarruname'si (15. yy)."
+       "b": "Sinan Paşa'nın Tazarruname'si (15. yy).",
+       "l": "Süslü nesrin ilki",
+       "k": "Tazarru = yalvarma: Sinan Paşa süsleyerek yakarır.",
+       "a": "Tazarruname, Sinan Paşa",
+       "o": [
+        "Kabusname, Sinan Paşa",
+        "Tazarruname, Veysi",
+        "Şikâyetname, Fuzuli"
+       ],
+       "w": [
+        "Kabusname, Mercimek Ahmed",
+        "Habname, Sinan Paşa",
+        "Seyahatname, Evliya Çelebi"
+       ],
+       "q": "Süslü nesrin ilk örneği hangi eserdir ve kim yazmıştır?"
       },
       {
        "id": "ed-divan-56",
        "f": "Mercimek Ahmed'in Kabusname'si hangi nesir tarzındadır?",
-       "b": "Sade nesir (Kabusname çevirisi)."
+       "b": "Sade nesir (Kabusname çevirisi).",
+       "l": "Kabusname",
+       "k": "Mercimek kadar sade: Mercimek Ahmed.",
+       "a": "Sade nesir, çeviri",
+       "o": [
+        "Süslü nesir, çeviri",
+        "Sade nesir, özgün eser",
+        "Süslü nesir, özgün eser"
+       ],
+       "w": [
+        "Orta nesir, çeviri",
+        "Orta nesir, özgün eser"
+       ],
+       "q": "Mercimek Ahmed'in Kabusname'si hangi nesir tarzındadır ve nasıl bir eserdir?"
       },
       {
        "id": "ed-divan-57",
        "f": "Evliya Çelebi'nin eseri hangisidir ve hangi yüzyıldadır?",
-       "b": "Seyahatname; 17. yüzyıl, sade nesir."
+       "b": "Seyahatname; 17. yüzyıl, sade nesir.",
+       "l": "Evliya Çelebi",
+       "k": "Şefaat diyecekken seyahat der, 17. yüzyılı gezer.",
+       "a": "Seyahatname, 17. yüzyıl",
+       "o": [
+        "Seyahatname, 16. yüzyıl",
+        "Cihannüma, 17. yüzyıl",
+        "Mir'atü'l-Memalik, 16. yüzyıl"
+       ],
+       "w": [
+        "Seyahatname, 18. yüzyıl",
+        "Kitab-ı Bahriye, 16. yüzyıl",
+        "Seyahatname, 15. yüzyıl"
+       ]
       },
       {
        "id": "ed-divan-58",
        "f": "Katip Çelebi'nin eserleri nelerdir?",
-       "b": "Keşfü'z-Zünun (bibliyografya) ve Cihannüma (coğrafya); 17. yy, sade nesri tercih eder."
+       "b": "Keşfü'z-Zünun (bibliyografya) ve Cihannüma (coğrafya); 17. yy, sade nesri tercih eder.",
+       "l": "Katip Çelebi",
+       "k": "Kitapları listeler, cihanı gösterir.",
+       "a": "Keşfü'z-Zünun, Cihannüma",
+       "o": [
+        "Keşfü'z-Zünun, Seyahatname",
+        "Cihannüma, Kitab-ı Bahriye",
+        "Tazarruname, Cihannüma"
+       ],
+       "w": [
+        "Seyahatname, Cihannüma",
+        "Keşfü'z-Zünun, Heşt Behişt",
+        "Mir'atü'l-Memalik, Cihannüma"
+       ]
       },
       {
        "id": "ed-divan-59",
        "f": "Naima hangi alanda eser vermiştir?",
-       "b": "Tarih; Naima Tarihi (Naima, 1655-1716)."
+       "b": "Tarih; Naima Tarihi (Naima, 1655-1716).",
+       "l": "Naima",
+       "k": "Naima Tarihi: adı üstünde.",
+       "a": "Tarih",
+       "o": [
+        "Gezi",
+        "Coğrafya",
+        "Biyografi"
+       ],
+       "w": [
+        "Mektup",
+        "Sözlük",
+        "Bibliyografya"
+       ]
       },
       {
        "id": "ed-divan-60",
        "f": "Aşıkpaşazade hangi alanda eser vermiştir?",
-       "b": "Tarih; Tevarih-i Âl-i Osman (15. yy, sade anlatım)."
+       "b": "Tarih; Tevarih-i Âl-i Osman (15. yy, sade anlatım).",
+       "l": "Aşıkpaşazade",
+       "k": "Osmanlı'nın kuruluşunu 15. yüzyılda anlatır.",
+       "a": "Tevarih-i Âl-i Osman, 15. yüzyıl",
+       "o": [
+        "Tevarih-i Âl-i Osman, 17. yüzyıl",
+        "Naima Tarihi, 15. yüzyıl",
+        "Garipname, 14. yüzyıl"
+       ],
+       "w": [
+        "Heşt Behişt, 15. yüzyıl",
+        "Peçevi Tarihi, 17. yüzyıl",
+        "Tevarih-i Âl-i Osman, 18. yüzyıl"
+       ],
+       "q": "Aşıkpaşazade'nin tarih eseri hangisidir ve hangi yüzyılda yazılmıştır?"
       },
       {
        "id": "ed-divan-61",
        "f": "Piri Reis ve Seydi Ali Reis'in eserleri nelerdir?",
-       "b": "Piri Reis: Kitab-ı Bahriye. Seydi Ali Reis: Mir'atü'l-Memalik (seyahatname). Her ikisi de 16. yüzyıl."
+       "b": "Piri Reis: Kitab-ı Bahriye. Seydi Ali Reis: Mir'atü'l-Memalik (seyahatname). Her ikisi de 16. yüzyıl.",
+       "l": "İki denizci",
+       "k": "Piri denizi çizer, Seydi Ali ülkeleri gezer.",
+       "a": "Piri Reis ve Seydi Ali Reis",
+       "o": [
+        "Seydi Ali Reis ve Piri Reis",
+        "Piri Reis ve Evliya Çelebi",
+        "Katip Çelebi ve Seydi Ali Reis"
+       ],
+       "w": [
+        "Evliya Çelebi ve Piri Reis",
+        "Katip Çelebi ve Evliya Çelebi",
+        "Seydi Ali Reis ve Katip Çelebi"
+       ],
+       "q": "Kitab-ı Bahriye ile Mir'atü'l-Memalik sırasıyla kimlerin eseridir?"
       },
       {
        "id": "ed-divan-62",
        "f": "Yirmisekiz Çelebi Mehmet Efendi'nin eseri nedir?",
-       "b": "Fransa Sefaretnamesi (elçilik raporu türü)."
+       "b": "Fransa Sefaretnamesi (elçilik raporu türü).",
+       "l": "Yirmisekiz Çelebi",
+       "k": "Paris'e elçi gider, gördüğünü rapor eder.",
+       "a": "Fransa Sefaretnamesi",
+       "o": [
+        "Viyana Sefaretnamesi",
+        "Prusya Sefaretnamesi",
+        "Tuhfetü'l-Haremeyn"
+       ],
+       "w": [
+        "Mir'atü'l-Memalik",
+        "Rusya Sefaretnamesi",
+        "İran Sefaretnamesi"
+       ]
       },
       {
        "id": "ed-divan-63",
        "f": "Veysi'nin Habname'si hangi türdedir?",
-       "b": "Rüya (habname) türünde süslü nesir örneğidir; 17. yy."
+       "b": "Rüya (habname) türünde süslü nesir örneğidir; 17. yy.",
+       "l": "Habname",
+       "k": "Hab = uyku, rüya: Veysi süslü bir rüya görür.",
+       "a": "Rüya türü, süslü nesir",
+       "o": [
+        "Rüya türü, sade nesir",
+        "Gezi türü, süslü nesir",
+        "Mektup türü, süslü nesir"
+       ],
+       "w": [
+        "Tarih türü, süslü nesir",
+        "Gezi türü, sade nesir",
+        "Öğüt türü, sade nesir"
+       ],
+       "q": "Veysi'nin Habname'si hangi türdedir ve hangi nesir tarzıyla yazılmıştır?"
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Divan Şiirinin Temelleri",
+       "cards": [
+        "ed-divan-01",
+        "ed-divan-02",
+        "ed-divan-03",
+        "ed-divan-04",
+        "ed-divan-05",
+        "ed-divan-06"
+       ]
+      },
+      {
+       "title": "Gazel, Kaside ve Mesnevi",
+       "cards": [
+        "ed-divan-07",
+        "ed-divan-08",
+        "ed-divan-09",
+        "ed-divan-10",
+        "ed-divan-11",
+        "ed-divan-12"
+       ]
+      },
+      {
+       "title": "Tek Beyitten Dörtlüğe",
+       "cards": [
+        "ed-divan-49",
+        "ed-divan-50",
+        "ed-divan-51",
+        "ed-divan-14",
+        "ed-divan-15"
+       ]
+      },
+      {
+       "title": "Bentler, Şarkı ve Türler",
+       "cards": [
+        "ed-divan-52",
+        "ed-divan-13",
+        "ed-divan-18",
+        "ed-divan-16",
+        "ed-divan-17"
+       ]
+      },
+      {
+       "title": "14. ve 15. Yüzyıl Şairleri",
+       "cards": [
+        "ed-divan-19",
+        "ed-divan-42",
+        "ed-divan-20",
+        "ed-divan-21",
+        "ed-divan-43",
+        "ed-divan-28"
+       ]
+      },
+      {
+       "title": "Fuzuli ve Zirve Yüzyıl",
+       "cards": [
+        "ed-divan-22",
+        "ed-divan-23",
+        "ed-divan-24",
+        "ed-divan-25"
+       ]
+      },
+      {
+       "title": "Bâkî ve Çağdaşları",
+       "cards": [
+        "ed-divan-26",
+        "ed-divan-27",
+        "ed-divan-44",
+        "ed-divan-45"
+       ]
+      },
+      {
+       "title": "17. Yüzyıl Şairleri",
+       "cards": [
+        "ed-divan-29",
+        "ed-divan-30",
+        "ed-divan-31",
+        "ed-divan-32",
+        "ed-divan-46",
+        "ed-divan-33"
+       ]
+      },
+      {
+       "title": "18. Yüzyıl Şairleri",
+       "cards": [
+        "ed-divan-34",
+        "ed-divan-35",
+        "ed-divan-36",
+        "ed-divan-37",
+        "ed-divan-47",
+        "ed-divan-48"
+       ]
+      },
+      {
+       "title": "Tezkire, Surname ve Kadın Şairler",
+       "cards": [
+        "ed-divan-39",
+        "ed-divan-40",
+        "ed-divan-38",
+        "ed-divan-41"
+       ]
+      },
+      {
+       "title": "Divan Nesri",
+       "cards": [
+        "ed-divan-53",
+        "ed-divan-54",
+        "ed-divan-55",
+        "ed-divan-56",
+        "ed-divan-63"
+       ]
+      },
+      {
+       "title": "Tarih, Gezi ve Bilim",
+       "cards": [
+        "ed-divan-57",
+        "ed-divan-58",
+        "ed-divan-59",
+        "ed-divan-60",
+        "ed-divan-61",
+        "ed-divan-62"
+       ]
       }
      ]
     },
