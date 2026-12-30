@@ -661,3 +661,14 @@ Tür: Yeni özellik · Commit: `948f1b3`
 - Her kartın kaçıncı denemede bilindiği sayılıyor ve kartın kaydında kalıyor
 - Sayaç duruyorsa kart çalışınca başlıyor, süre kartın dersine yazılıyor
 - Çalışılan ve zorlanılan kartlar günlük özette görünüyor
+
+## 3.16.0 · 30.12.2026 23:36
+
+**Geçiş Dönemi kartları ve her seferinde değişen şıklar eklendi**
+
+Tür: Yeni özellik · Commit: `ca248ef`
+
+- Geçiş Dönemi'nin 39 kartı 7 bloğa ayrıldı, kanca ve şıkları yazıldı
+- Şıklı kontrolde yanlış şıklar her gösterimde yeniden seçiliyor, en az ikisi bir öncekinden farklı oluyor
+- Yanlış şıklar kartın kendi döneminden ya da en yakın dönemden geliyor
+- Atabetü'l-Hakayık kartındaki nazım biçimi bilgisi düzeltildi
