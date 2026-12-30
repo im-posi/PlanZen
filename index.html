@@ -474,6 +474,19 @@ body[data-accent="cosmic"]{--accent:#f39a5c;--pbtn:#dc6a1f}body.light[data-accen
 .fc-tag{position:absolute;top:12px;left:14px;font-size:10px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);font-weight:700}
 .fc-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .fc-actions .btn{min-width:140px;padding:13px 18px;font-size:15px}
+.fc-hook{margin-top:12px;font-size:14px;font-weight:500;line-height:1.45;color:var(--muted)}
+.fc-hist{position:absolute;left:14px;right:14px;bottom:12px;font-size:11px;font-weight:600;color:var(--muted)}
+.cd-tally{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.cd-tally div{padding:11px 6px;border-radius:14px;border:1px solid var(--line);background:color-mix(in srgb,var(--text) 5%,transparent)}
+.cd-tally b{display:block;font-size:22px}.cd-tally span{font-size:11px;color:var(--muted)}
+.cd-hard{display:flex;justify-content:space-between;gap:12px;text-align:left;font-size:13px;padding:9px 2px;border-bottom:1px solid var(--line)}.cd-hard span:last-child{flex:none;color:var(--muted)}
+.cq-q{font-size:19px;font-weight:700;line-height:1.45;margin:18px 2px 14px}
+.cq-o{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:9px 0;padding:13px 14px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--text) 5%,transparent);color:var(--text);font:inherit;font-size:15px;font-weight:600;line-height:1.4;cursor:pointer;transition:background .2s,border-color .2s}
+.cq-o b{flex:none;width:26px;height:26px;display:grid;place-items:center;border-radius:9px;font-size:12px;background:color-mix(in srgb,var(--text) 9%,transparent)}
+.cq-o:disabled{cursor:default}
+.cq-o.ok{border-color:var(--green);background:color-mix(in srgb,var(--green) 18%,transparent)}
+.cq-o.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 18%,transparent)}
+.cq-fb{margin:14px 2px;font-size:14px;line-height:1.5}.cq-fb strong{display:block;margin-bottom:3px}
 .cd-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .cd-row .info{flex:1;min-width:0}.cd-row strong{display:block;font-size:14px}
 .cd-row .progress{margin-top:6px}
@@ -781,10 +794,10 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
 
   <section class="section" id="cards">
     <div id="cdHome">
-      <div class="card"><div class="card-head"><div><h2>Hafıza Kartları</h2><div class="card-sub">Kartlar 15'erli setler hâlinde gelir, her kartı 3 kez bilince set biter.</div></div><span class="tag" id="cdDue">–</span></div><div id="cdDecks"></div></div>
+      <div class="card"><div class="card-head"><div><h2>Hafıza Kartları</h2><div class="card-sub">Önce öğren, sonra kendini sına. Zamanı gelen kartlar tekrar için geri gelir.</div></div><span class="tag" id="cdDue">–</span></div><div id="cdDecks"></div></div>
     </div>
     <div id="cdDeck" hidden>
-      <div class="card"><div class="card-head"><div><h2 id="cdDeckTitle"></h2><div class="card-sub">Bir bölüme basıp çalış ya da hepsini karışık çalış.</div></div><button class="btn" id="cdBack">← Geri</button></div>
+      <div class="card"><div class="card-head"><div><h2 id="cdDeckTitle"></h2><div class="card-sub" id="cdDeckSub"></div></div><button class="btn" id="cdBack">← Geri</button></div>
         <button class="btn primary" id="cdAll" style="margin-bottom:6px">Hepsini karışık çalış</button>
         <div id="cdPeriods"></div></div>
     </div>
@@ -794,6 +807,7 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
         <div class="fc" id="fc" role="button" tabindex="0" aria-label="Kartı çevir"><div class="fc-inner"><div class="fc-face fc-front" id="fcFront"></div><div class="fc-face fc-back" id="fcBack"></div></div></div>
         <div class="small" id="fcHint" style="text-align:center;margin-bottom:10px">Çevirmek için karta dokun</div>
         <div class="fc-actions" id="fcActions" hidden><button class="btn" id="fcNo">Bilemedim</button><button class="btn primary" id="fcYes">Bildim</button></div>
+        <div id="cdQuiz" hidden></div>
         <div id="cdDone" hidden style="text-align:center"></div>
       </div>
     </div>
@@ -1066,7 +1080,7 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
       </div>
     </div>
   </section>
-  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 30 Aralık 2026 · 00:10</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.14.1</div></footer>
+  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 30 Aralık 2026 · 16:10</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.15.0</div></footer>
 </main>
 </div>
 
@@ -1420,7 +1434,8 @@ function applySection(id){
   if(id==="settings"){$("setEmail").textContent=$("pz-user-email").textContent||"–";if(window.planZenPush)window.planZenPush()}
   if(id==="announcements"&&window.planZenAnn)window.planZenAnn();
   if(id==="admin"&&window.planZenAdmin)window.planZenAdmin();
-  if(id==="cards")cardsOpen();
+  if(id!=="cards")cardTimeEnd();
+  if(id==="cards"){cardTimeEnd();cardsOpen()}
   if(id==="work")cardsTeaser();
   updateTimerChip();
   pzStagger($(id));pzReveal($(id));
@@ -1664,9 +1679,9 @@ const pad2=n=>String(n).padStart(2,"0");
 const hmOf=ms=>{const d=new Date(ms);return pad2(d.getHours())+":"+pad2(d.getMinutes())};
 const r3=v=>Math.round(v*1000)/1000;
 const sid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
-function swCommit(){
+function swCommit(until){
   const t=state.timer;if(!t||!t.startedAt)return;
-  let a=t.startedAt;const end=Date.now();
+  let a=t.startedAt;const end=Math.max(a,until||Date.now());
   state.sessions=state.sessions||[];
   while(true){
     const d=new Date(a),nx=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1).getTime(),stop=Math.min(end,nx),k=dayKey(d);
@@ -1675,7 +1690,7 @@ function swCommit(){
     if(mm>=0.05){state.sessions.push({id:sid(),date:k,s:hmOf(a),e:stop===nx?"23:59":hmOf(stop),subject:sn,min:r3(mm)});if(state.dayEdit&&state.dayEdit[k])state.dayEdit[k]=Date.now()}
     if(stop>=end)break;a=stop;
   }
-  t.startedAt=null;
+  t.startedAt=null;t.auto=false;
 }
 function swDraw(){
   const sec=Math.floor(todayMin()*60),p=n=>String(n).padStart(2,"0");
@@ -1759,8 +1774,9 @@ $("swBtn").addEventListener("click",()=>{
     swBypass=false;$("swWarn").hidden=true;
     state.timer.startedAt=Date.now();state.timer.subject=$("swSubject").value;haptic(1);
   }
-  persist();swDraw();renderGoal();renderChart();renderLoyalty();renderSubjectStats();renderWeeklyReport();renderDay();
+  swRefresh();
 });
+function swRefresh(){persist();swDraw();renderGoal();renderChart();renderLoyalty();renderSubjectStats();renderWeeklyReport();renderDay()}
 function swGuard(){const run=!!(state.timer&&state.timer.startedAt);$("swHap").hidden=!!navigator.vibrate||run||!!$("swSubject").value||swBypass}
 $("swHap").addEventListener("change",()=>{$("swBtn").click()});
 $("swAnyway").addEventListener("click",()=>{swBypass=true;$("swBtn").click()});
@@ -2119,6 +2135,7 @@ function mergeStates(L,R){
   M.bestStreak=Math.max(L.bestStreak||0,R.bestStreak||0);
   {const a=L.msuHide,b=R.msuHide;if(a||b)M.msuHide=(a&&(!b||(a.t||0)>=(b.t||0)))?a:b}
   M.badgeN={...(R.badgeN||{})};Object.keys(L.badgeN||{}).forEach(k=>{M.badgeN[k]=Math.max(M.badgeN[k]||0,L.badgeN[k]||0)});
+  M.cardLog={};[R.cardLog,L.cardLog].forEach(g=>Object.keys(g||{}).forEach(k=>{const o=M.cardLog[k]=M.cardLog[k]||{};Object.keys(g[k]).forEach(id=>{if(!o[id]||g[k][id].x>=o[id].x)o[id]=g[k][id]})}));
   M.cards={...(R.cards||{})};Object.keys(L.cards||{}).forEach(k=>{const a=L.cards[k],b=M.cards[k];if(!b||(a.u||0)>=(b.u||0))M.cards[k]=a});
   // elle düzeltilen günler: en son düzelten cihazın o günkü kaydı aynen alınır
   const de={...(R.dayEdit||{})};Object.keys(L.dayEdit||{}).forEach(k=>{de[k]=Math.max(de[k]||0,L.dayEdit[k])});
@@ -2376,7 +2393,7 @@ $("wkShare").addEventListener("click",shareWeekly);
 })();
 // ---- Hafıza kartları ----
 const BOX_DAYS=[0,0,1,3,7,16],CD_SET=15,CD_TURS=3; // set başına kart, her kart kaç kez bilinmeli
-let DECKS=null,cdSess=null,cdDeckId=null;
+let DECKS=null,cdSess=null,cdDeckId=null,cdBlkPeriod=null;
 async function loadDecks(){
   if(DECKS)return DECKS;
   try{const r=await fetch("kartlar.json",{cache:"no-cache"});DECKS=r.ok?await r.json():{decks:[]}}catch(_){DECKS={decks:[]}}
@@ -2408,25 +2425,66 @@ async function cardsOpen(){
   $("cdDue").textContent=due+" tekrar";
 }
 function openDeck(id){
-  const d=DECKS.decks.find(x=>x.id===id);if(!d)return;cdDeckId=id;
+  const d=DECKS.decks.find(x=>x.id===id);if(!d)return;cdDeckId=id;cdBlkPeriod=null;$("cdAll").hidden=false;$("cdDeckSub").textContent="Bir bölüme basıp çalış ya da hepsini karışık çalış.";
   $("cdHome").hidden=true;$("cdStudy").hidden=true;$("cdDeck").hidden=false;$("cdDeckTitle").textContent=d.title;
   $("cdPeriods").innerHTML=d.periods.map(p=>{
     const s=cardStats(p.cards);
-    return `<div class="cd-row"><div class="info"><strong>${safeText(p.title)}</strong><div class="small">${s.total?s.total+" kart · "+s.due+" tekrar · "+s.fresh+" yeni · %"+Math.round(s.learned/s.total*100)+" öğrenildi":"Kartlar yakında"}</div><div class="progress"><span style="width:${s.total?s.learned/s.total*100:0}%;background:var(--accent)"></span></div></div><button class="btn primary" data-period="${safeText(p.id)}" ${s.total?"":"disabled"}>Çalış</button></div>`;
+    return `<div class="cd-row"><div class="info"><strong>${safeText(p.title)}</strong><div class="small">${s.total?s.total+" kart · "+s.due+" tekrar · "+s.fresh+" yeni · %"+Math.round(s.learned/s.total*100)+" öğrenildi":"Kartlar yakında"}</div><div class="progress"><span style="width:${s.total?s.learned/s.total*100:0}%;background:var(--accent)"></span></div></div><button class="btn primary" data-period="${safeText(p.id)}" ${s.total?"":"disabled"}>${p.blocks?"Bloklar":"Çalış"}</button></div>`;
   }).join("");
 }
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cardTurs=c=>c.o?1:CD_TURS; // blokta öğrenilen kart tekrarda bir kez sorulur
 function startStudy(periodId){
   const d=DECKS.decks.find(x=>x.id===cdDeckId);if(!d)return;
   const periods=periodId?d.periods.filter(p=>p.id===periodId):d.periods;
   const today=dayKey(new Date()),cs=state.cards||{},cards=periods.flatMap(p=>p.cards);
-  const due=shuffle(cards.filter(c=>cs[c.id]&&cs[c.id].d<=today)),fresh=shuffle(cards.filter(c=>!cs[c.id]));
+  const due=shuffle(cards.filter(c=>cs[c.id]&&cs[c.id].d<=today)),fresh=shuffle(cards.filter(c=>!cs[c.id]&&!c.o)); // bloklu bölümün yeni kartı önce blokta öğrenilir
   const queue=shuffle(due.concat(fresh).slice(0,CD_SET)); // önce zamanı gelen tekrarlar, kalan yere yeni kart
   $("cdDeck").hidden=true;$("cdStudy").hidden=false;$("cdDone").hidden=true;
   $("cdStudyTitle").textContent=periodId?periods[0].title:d.title;
-  cdSess={queue,next:[],tur:1,total:queue.length,yes:0,no:0,missed:new Set(),cur:null,periodId:periodId||null};
+  cdSess={queue,next:[],tur:1,total:queue.length,yes:0,no:0,missed:new Set(),cur:null,periodId:periodId||null,need:queue.reduce((n,c)=>n+cardTurs(c),0),fails:{},cards:queue.slice()};
+  $("cdQuiz").hidden=true;
   if(!queue.length){$("fc").hidden=true;$("fcHint").hidden=true;$("fcActions").hidden=true;$("cdDone").hidden=false;$("cdDone").innerHTML='<p style="font-size:18px;font-weight:700">Bugünlük tekrar edilecek kart yok 🎉</p><p class="small">Yeni kartlar ya da zamanı gelen tekrarlar olunca burada görünür.</p>';$("cdStudyInfo").textContent="";$("cdBar").style.width="100%";return}
-  $("fc").hidden=false;$("fcHint").hidden=false;nextCard();
+  $("fc").hidden=false;$("fcHint").hidden=false;cardTime();nextCard();
+}
+// ---- Kart sayaçları: her "Bilemedim" ve yanlış şık sayılır. Kartın kaydında x = toplam takılma, h = son 10 çalışmada kaçıncı denemede bilindiği ----
+const cdSubject=()=>{const d=DECKS&&DECKS.decks.find(x=>x.id===cdDeckId);return d&&d.subject||"Diğer"};
+function cardDay(c){
+  const g=state.cardLog=state.cardLog||{},k=dayKey(new Date());
+  if(!g[k]){g[k]={};Object.keys(g).sort().slice(0,-45).forEach(x=>delete g[x])} // son 45 çalışma günü saklanır
+  return g[k][c.id]=g[k][c.id]||{x:0,s:cdSubject(),t:String(c.l||c.f).slice(0,90)};
+}
+function cardMiss(c){const F=cdSess.fails;F[c.id]=(F[c.id]||0)+1;cardDay(c).x++}
+function cardLogDone(c,st){const x=cdSess.fails[c.id]||0;cardDay(c);st.x=(st.x||0)+x;st.h=(st.h||[]).concat(x+1).slice(-10)}
+const tryTxt=n=>n===1?"tek seferde":n+". denemede";
+function cardHist(c){const st=(state.cards||{})[c.id];return st&&st.h&&st.h.length?"Geçen sefer "+tryTxt(st.h[st.h.length-1])+" bildin"+(st.x?" · toplam "+st.x+" takılma":""):""}
+function tallyHtml(cards){
+  const F=cdSess.fails,n=k=>cards.filter(c=>k(F[c.id]||0)).length,hard=cards.filter(c=>F[c.id]).sort((a,b)=>F[b.id]-F[a.id]);
+  const one=n(x=>!x),r=cards.length?one/cards.length:1;
+  return {title:r===1?"Hepsi tek seferde! 🎉":r>=.7?"İyi gidiyor":r>=.4?"Oturmayan kartlar var":"Bu set seni zorladı, tekrar ister",
+    html:'<div class="cd-tally"><div><b style="color:var(--green)">'+one+'</b><span>tek seferde</span></div><div><b style="color:var(--orange)">'+n(x=>x===1)+'</b><span>2. denemede</span></div><div><b style="color:var(--danger)">'+n(x=>x>1)+'</b><span>3 ve üstü</span></div></div>'+hard.map(c=>'<div class="cd-hard"><span>'+safeText(c.l||c.f)+'</span><span>'+tryTxt(F[c.id]+1)+'</span></div>').join("")};
+}
+// ---- Kart süresi: sayaç duruyorsa kartla başlar, bitince o dersin süresine yazılır. Elle başlatılan sayaca dokunmaz ----
+const CD_IDLE=180000,cdLastKey=()=>storeKey+"_kartson";
+const cdLast=()=>{try{return Number(localStorage.getItem(cdLastKey()))||0}catch(_){return 0}};
+function cardTime(){
+  const t=state.timer=state.timer||{startedAt:null};cardIdle();
+  if(!t.startedAt){t.startedAt=Date.now();t.subject=cdSubject();t.auto=true;persist();swDraw()}
+  if(t.auto)try{localStorage.setItem(cdLastKey(),String(Date.now()))}catch(_){}
+}
+function cardTimeEnd(until){
+  const t=state.timer;if(!t||!t.startedAt||!t.auto||!cdLast())return;
+  const m=(Math.max(t.startedAt,until||Date.now())-t.startedAt)/60000;swCommit(until);
+  try{localStorage.removeItem(cdLastKey())}catch(_){}
+  if(cdSess)cdSess.mins=(cdSess.mins||0)+m;swRefresh();
+}
+function cardIdle(){const l=cdLast();if(l&&Date.now()-l>CD_IDLE)cardTimeEnd(l+60000)} // 3 dakika dokunulmazsa süre son karttan 1 dk sonrasında kesilir
+setInterval(cardIdle,15000);
+function timeTxt(){const S=cdSess;return S.mins?'<p class="small">⏱ '+(S.mins<1?Math.max(1,Math.round(S.mins*60))+" sn":fmtMin(S.mins).replace(/^0 sa /,""))+' '+safeText(cdSubject())+' süresine yazıldı.</p>':""}
+function cardFaces(c,hook){
+  const face=(el,t,tag,h)=>{el.innerHTML='<span class="fc-tag">'+tag+(c.demo?" · örnek kart":"")+'</span><div>'+cardText(t)+(h?'<div class="fc-hook">💡 '+cardText(h)+'</div>':'')+'</div>';el.classList.toggle("long",String(t).length>150)};
+  face($("fcFront"),c.f,"Soru");face($("fcBack"),c.b,"Cevap",hook?c.k:"");
+  const hi=cardHist(c);if(hi)$("fcFront").insertAdjacentHTML("beforeend",'<div class="fc-hist">'+safeText(hi)+'</div>');
 }
 function nextCard(){
   const S=cdSess;
@@ -2437,45 +2495,127 @@ function nextCard(){
   if(!S.queue.length){finishStudy();return}
   const c=S.cur=S.queue[0];
   $("fc").classList.remove("flipped");$("fcActions").hidden=true;$("fcHint").hidden=false;
-  const face=(el,t,tag)=>{el.innerHTML='<span class="fc-tag">'+tag+(c.demo?" · örnek kart":"")+'</span><div>'+cardText(t)+'</div>';el.classList.toggle("long",String(t).length>150)};
-  face($("fcFront"),c.f,"Soru");face($("fcBack"),c.b,"Cevap");
-  $("cdStudyInfo").textContent=S.tur+". tur / "+CD_TURS+" · bu turda kalan "+S.queue.length+" kart";
-  $("cdBar").style.width=(S.total?S.yes/(S.total*CD_TURS)*100:0)+"%";
+  cardFaces(c);
+  $("cdStudyInfo").textContent=(S.need>S.total?S.tur+". tur / "+CD_TURS+" · bu turda kalan ":"Tekrar · kalan ")+S.queue.length+" kart";
+  $("cdBar").style.width=(S.need?S.yes/S.need*100:0)+"%";
 }
 function flipCard(){
   if(!cdSess||!cdSess.cur||$("cdStudy").hidden)return;
-  const f=$("fc").classList.toggle("flipped");$("fcActions").hidden=!f;$("fcHint").hidden=f;
+  cardTime();const f=$("fc").classList.toggle("flipped");$("fcActions").hidden=!f;$("fcHint").hidden=f;
+}
+function cardPass(st,missed){
+  st.b=missed?2:Math.min(5,Math.max(2,(st.b||0)+1)); // takıldığın kart yarın yine gelir
+  const nd=new Date();nd.setDate(nd.getDate()+BOX_DAYS[st.b]);st.d=dayKey(nd);
 }
 function answerCard(ok){
-  const S=cdSess;if(!S||!S.cur||!$("fc").classList.contains("flipped"))return;
+  const S=cdSess;if(!S||!S.cur||$("fc").hidden||!$("fc").classList.contains("flipped"))return;
+  cardTime();if(S.block){blockAnswer(ok);return}
   const c=S.cur,cs=state.cards=state.cards||{},st=cs[c.id]||{b:0,d:"",n:0},today=dayKey(new Date());
   S.queue.shift();
   if(ok){
     S.yes++;
-    if(S.tur<CD_TURS){S.next.push(c);nextCard();return} // 3 kez bilinmeden kart öğrenilmiş sayılmaz
-    st.b=S.missed.has(c.id)?2:Math.min(5,Math.max(2,(st.b||0)+1)); // takıldığın kart yarın yine gelir
-    const nd=new Date();nd.setDate(nd.getDate()+BOX_DAYS[st.b]);st.d=dayKey(nd);
-  }else{st.b=1;st.d=today;S.no++;S.missed.add(c.id);S.queue.push(c)} // bilemediğin kart turun sonuna
+    if(S.tur<cardTurs(c)){S.next.push(c);nextCard();return} // 3 kez bilinmeden kart öğrenilmiş sayılmaz
+    cardPass(st,S.missed.has(c.id));cardLogDone(c,st);
+  }else{cardMiss(c);st.b=1;st.d=today;S.no++;S.missed.add(c.id);c.o?S.queue.splice(Math.min(3,S.queue.length),0,c):S.queue.push(c)} // bilemediğin kart turun sonuna, bloklu kart 3 kart sonraya
   st.n=(st.n||0)+1;st.u=Date.now();cs[c.id]=st;persist();nextCard();
 }
 function finishStudy(){
-  const S=cdSess;$("fc").hidden=true;$("fcHint").hidden=true;$("fcActions").hidden=true;$("cdBar").style.width="100%";
+  const S=cdSess;cardTimeEnd();const T=tallyHtml(S.cards);S.cur=null;$("fc").hidden=true;$("fcHint").hidden=true;$("fcActions").hidden=true;$("cdBar").style.width="100%";
   $("cdStudyInfo").textContent="Tamamlandı";$("cdDone").hidden=false;
-  const d=DECKS.decks.find(x=>x.id===cdDeckId),left=cardStats((S.periodId?d.periods.filter(p=>p.id===S.periodId):d.periods).flatMap(p=>p.cards)),more=Math.min(CD_SET,left.due+left.fresh);
-  $("cdDone").innerHTML='<p style="font-size:20px;font-weight:800;margin:6px 0">Hepsini kavradın! 🎉</p><p class="small">'+S.total+' kartın her birini '+CD_TURS+' kez bildin'+(S.missed.size?' · '+S.missed.size+' kartta takıldın, yarın yine gelecek':' · hiç takılmadın')+'</p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px">'+(more?'<button class="btn primary" id="cdAgain">Sıradaki '+more+' kart</button>':'')+'<button class="btn" id="cdToDeck">Bölümlere dön</button></div>';
+  const d=DECKS.decks.find(x=>x.id===cdDeckId),pool=(S.periodId?d.periods.filter(p=>p.id===S.periodId):d.periods).flatMap(p=>p.cards),more=Math.min(CD_SET,cardStats(pool).due+cardStats(pool.filter(c=>!c.o)).fresh);
+  $("cdDone").innerHTML='<p style="font-size:20px;font-weight:800;margin:14px 0 6px">'+T.title+'</p>'+T.html+(S.missed.size?'<p class="small">Takıldıkların yarın yine gelecek.</p>':'')+timeTxt()+'<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px">'+(more?'<button class="btn primary" id="cdAgain">Sıradaki '+more+' kart</button>':'')+'<button class="btn" id="cdToDeck">Bölümlere dön</button></div>';
 }
+// ---- Blok sistemi: Öğren → Kontrol (şıklı) → Hatırla (şıksız). Blok, üçü de bitmeden kapanmaz. ----
+const BLK_PH=["Öğren","Kontrol","Hatırla"],blkKey=()=>storeKey+"_blok"; // anahtar hesaba göre değişir
+const blkCards=(p,i)=>p.blocks[i].cards.map(id=>p.cards.find(c=>c.id===id)).filter(Boolean);
+const curPeriod=()=>{const d=DECKS&&DECKS.decks.find(x=>x.id===cdDeckId);return d&&d.periods.find(p=>p.id===cdBlkPeriod)};
+function blkSaved(){try{const v=JSON.parse(localStorage.getItem(blkKey())||"null");return v&&v.day===dayKey(new Date())?v:null}catch(_){return null}}
+function blkSave(){
+  const S=cdSess;if(!S||!S.block)return;const now=Date.now();S.ms+=Math.min(now-S.t,120000);S.t=now; // ara verilen süre sayılmaz
+  try{localStorage.setItem(blkKey(),JSON.stringify({day:dayKey(new Date()),p:S.period.id,i:S.i,ph:S.ph,q:S.queue.map(c=>c.id),done:S.done,ms:S.ms,wrong:[...S.wrong],miss:[...S.miss],f:S.fails}))}catch(_){}
+}
+const blkClear=()=>{try{localStorage.removeItem(blkKey())}catch(_){}};
+function openBlocks(pid){
+  cdBlkPeriod=pid;const p=curPeriod();if(!p)return;
+  $("cdHome").hidden=true;$("cdStudy").hidden=true;$("cdDeck").hidden=false;$("cdAll").hidden=true;
+  $("cdDeckTitle").textContent=p.title;$("cdDeckSub").textContent="Her blokta önce öğren, sonra şıklı kontrol, en son şıksız hatırla.";
+  const cs=state.cards||{},due=cardStats(p.cards).due,sv=blkSaved();let next=true;
+  $("cdPeriods").innerHTML=(due?`<div class="cd-row"><div class="info"><strong>Günün tekrarı</strong><div class="small">${due} kartın zamanı geldi</div></div><button class="btn primary" data-review="1">Tekrar et</button></div>`:"")+p.blocks.map((b,i)=>{
+    const cards=blkCards(p,i),n=cards.filter(c=>cs[c.id]).length,closed=n===cards.length,half=sv&&sv.p===pid&&sv.i===i,main=half||(!closed&&next);
+    if(!closed)next=false;
+    return `<div class="cd-row"><div class="info"><strong>${i+1}. ${safeText(b.title)}</strong><div class="small">${cards.length} kart · ${half?"yarım kaldı, "+BLK_PH[sv.ph]+" aşaması":closed?"tamamlandı ✓":"yeni"}</div></div><button class="btn ${main?"primary":""}" data-block="${i}">${half?"Devam et":closed?"Yeniden çalış":"Başla"}</button></div>`;
+  }).join("");
+}
+function startBlock(i){
+  const p=curPeriod();if(!p||!p.blocks[i])return;
+  const cards=blkCards(p,i),sv=blkSaved(),S=cdSess={block:true,period:p,i,cards,ph:0,queue:cards.slice(),done:0,ms:0,t:Date.now(),wrong:new Set(),miss:new Set(),fails:{},cur:null};
+  if(sv&&sv.p===p.id&&sv.i===i){
+    const q=sv.q.map(id=>cards.find(c=>c.id===id)).filter(Boolean);
+    if(q.length+sv.done===cards.length)Object.assign(S,{ph:sv.ph,queue:q,done:sv.done,ms:sv.ms,wrong:new Set(sv.wrong),miss:new Set(sv.miss),fails:sv.f||{}});
+  }
+  $("cdDeck").hidden=true;$("cdStudy").hidden=false;$("cdDone").hidden=true;$("cdStudyTitle").textContent=p.blocks[i].title;
+  cardTime();blockShow();
+}
+function blockShow(){
+  const S=cdSess;
+  if(!S.queue.length){
+    if(S.ph===2){blkSave();blockFinish();return}
+    const last=S.cur;S.ph++;S.done=0;S.queue=shuffle(S.cards.slice());
+    if(S.queue.length>1&&S.queue[0]===last)S.queue.push(S.queue.shift());
+  }
+  blkSave();
+  const c=S.cur=S.queue[0],n=S.cards.length,quiz=S.ph===1;
+  $("cdStudyInfo").textContent=(S.ph+1)+". aşama: "+BLK_PH[S.ph]+" · "+S.done+"/"+n;
+  $("cdBar").style.width=(S.ph*n+S.done)/(n*3)*100+"%";
+  $("fc").hidden=quiz;$("fcHint").hidden=quiz;$("fcActions").hidden=true;$("cdQuiz").hidden=!quiz;
+  if(!quiz){$("fc").classList.remove("flipped");cardFaces(c,S.ph===0);return}
+  S.pick=null;S.opts=shuffle([c.a,...c.o]);
+  $("cdQuiz").innerHTML='<div class="cq-q">'+cardText(c.q||c.f)+'</div>'+S.opts.map((o,k)=>'<button class="cq-o" data-opt="'+k+'"><b>'+"ABCD"[k]+'</b><span>'+safeText(o)+'</span></button>').join("")+'<div class="cq-fb" id="cqFb" aria-live="polite"></div><div class="fc-actions"><button class="btn primary" id="cqNext" hidden>Devam</button></div>';
+}
+function blockRequeue(gap){const S=cdSess,c=S.queue.shift();S.queue.splice(Math.min(gap,S.queue.length),0,c)}
+function blockAnswer(ok){ // Öğren ve Hatırla aşamaları
+  const S=cdSess,c=S.cur;
+  if(ok){
+    S.queue.shift();S.done++;
+    if(S.ph===2){
+      const cs=state.cards=state.cards||{},st=cs[c.id]||{b:0,d:"",n:0},missed=!!S.fails[c.id];
+      if(missed||!st.d||st.d<=dayKey(new Date()))cardPass(st,missed); // günü gelmemiş kartı yeniden çalışmak aralığı uzatmaz
+      cardLogDone(c,st);st.n=(st.n||0)+1;st.u=Date.now();cs[c.id]=st;persist();
+    }
+  }else{cardMiss(c);persist();if(S.ph===2)S.miss.add(c.id);blockRequeue(S.ph===2?3:2)}
+  blockShow();
+}
+function blockPick(k){
+  const S=cdSess;if(!S||!S.block||S.ph!==1||S.pick!==null||!S.opts[k])return;
+  cardTime();const c=S.cur,ok=S.opts[k]===c.a;S.pick=k;
+  $("cdQuiz").querySelectorAll(".cq-o").forEach((b,j)=>{b.disabled=true;if(S.opts[j]===c.a)b.classList.add("ok");else if(j===k)b.classList.add("no")});
+  $("cqFb").innerHTML=ok?'<strong style="color:var(--green)">Doğru</strong>':'<strong style="color:var(--danger)">Yanlış, bu soru birazdan yine gelecek</strong>💡 '+cardText(c.k);
+  if(ok){S.queue.shift();S.done++}else{cardMiss(c);persist();S.wrong.add(c.id);blockRequeue(2)}
+  blkSave();$("cqNext").hidden=false;
+}
+function blockFinish(){
+  const S=cdSess,n=S.cards.length,p=S.period,sec=Math.round(S.ms/1000);cardTimeEnd();const T=tallyHtml(S.cards),bad=Object.keys(S.fails).length;
+  S.over=true;blkClear();["fc","fcHint","fcActions","cdQuiz"].forEach(x=>{$(x).hidden=true});$("cdBar").style.width="100%";$("cdStudyInfo").textContent="Blok kapandı";$("cdDone").hidden=false;
+  const more=S.i<p.blocks.length-1;
+  $("cdDone").innerHTML='<p style="font-size:20px;font-weight:800;margin:14px 0 6px">'+T.title+'</p>'+T.html+'<p class="small">İlk denemede: kontrol '+(n-S.wrong.size)+'/'+n+' · hatırlama '+(n-S.miss.size)+'/'+n+' · süre '+(sec>=60?Math.floor(sec/60)+' dk ':'')+sec%60+' sn</p>'+(bad?'<p class="small">Takıldıkların yarın yine gelecek.</p>':'')+timeTxt()+'<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px">'+(more?'<button class="btn primary" id="cdNextBlk">Sonraki blok</button>':'')+'<button class="btn" id="cdToDeck">Bloklara dön</button></div>';
+}
+function leaveStudy(){cardTimeEnd();cdSess=null;cdBlkPeriod?openBlocks(cdBlkPeriod):openDeck(cdDeckId)}
+$("cdQuiz").addEventListener("click",e=>{const o=e.target.closest("[data-opt]");if(o)blockPick(+o.dataset.opt);else if(e.target.closest("#cqNext"))blockShow()});
 $("cdDecks").addEventListener("click",async e=>{const b=e.target.closest("[data-deck]");if(!b)return;await loadDecks();openDeck(b.dataset.deck)});
-$("cdPeriods").addEventListener("click",e=>{const b=e.target.closest("[data-period]");if(b&&!b.disabled)startStudy(b.dataset.period)});
+$("cdPeriods").addEventListener("click",e=>{const b=e.target.closest("[data-period]");if(b&&!b.disabled){const d=DECKS.decks.find(x=>x.id===cdDeckId),p=d&&d.periods.find(x=>x.id===b.dataset.period);p&&p.blocks?openBlocks(p.id):startStudy(b.dataset.period);return}
+  const k=e.target.closest("[data-block]");if(k)startBlock(+k.dataset.block);else if(e.target.closest("[data-review]"))startStudy(cdBlkPeriod)});
 $("cdAll").addEventListener("click",()=>startStudy(null));
-$("cdBack").addEventListener("click",()=>cardsOpen());
-$("cdExit").addEventListener("click",()=>{cdSess=null;openDeck(cdDeckId)});
-$("cdDone").addEventListener("click",e=>{if(e.target.closest("#cdAgain"))startStudy(cdSess&&cdSess.periodId||null);if(e.target.closest("#cdToDeck")){cdSess=null;openDeck(cdDeckId)}});
+$("cdBack").addEventListener("click",()=>cdBlkPeriod?openDeck(cdDeckId):cardsOpen());
+$("cdExit").addEventListener("click",leaveStudy);
+$("cdDone").addEventListener("click",e=>{if(e.target.closest("#cdAgain"))startStudy(cdSess&&cdSess.periodId||null);if(e.target.closest("#cdNextBlk"))startBlock(cdSess.i+1);if(e.target.closest("#cdToDeck"))leaveStudy()});
 $("fc").addEventListener("click",flipCard);
 $("fcYes").addEventListener("click",()=>answerCard(true));
 $("fcNo").addEventListener("click",()=>answerCard(false));
 document.addEventListener("keydown",e=>{
   const a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return;
   const sec=document.querySelector(".section.active");if(!sec||sec.id!=="cards"||$("cdStudy").hidden)return;
+  if(!$("cdQuiz").hidden){const k="1234".indexOf(e.key);if(k>=0)blockPick(k);else if((e.key==="Enter"||e.key===" ")&&cdSess&&cdSess.pick!==null){e.preventDefault();blockShow()}return}
+  if($("fc").hidden)return;
   if(e.key===" "||e.key==="Enter"){e.preventDefault();flipCard()}
   else if(e.key==="1")answerCard(false);else if(e.key==="2")answerCard(true);
 });
@@ -3813,11 +3953,18 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   }
 
   // ---------- spec: tek kaynak, iki çizici (HTML + tuval) ----------
-  function spec(p) {
+  // Kartlar: o gün çalışılanlar ve en az 2 kez takılınanlar (cihazdaki kart kaydından)
+  function cardPart(day) {
+    const v = Object.values((state.cardLog || {})[day] || {}); if (!v.length) return null;
+    const by = {}; v.forEach(c => { const o = by[c.s] = by[c.s] || { n: 0, a: 0, b: 0, c: 0 }; o.n++; c.x > 1 ? o.c++ : c.x ? o.b++ : o.a++; });
+    return { subs: Object.entries(by).map(([s, o]) => ({ a: s + " · " + o.n + " kart", b: "tek seferde " + o.a + " · 2. denemede " + o.b + " · 3 ve üstü " + o.c })), hard: v.filter(c => c.x > 1).sort((a, b) => b.x - a.x) };
+  }
+  function spec(p, day) {
     const t = tone(), notes = (p.comments && (p.comments[t] || p.comments.resmi)) || { good: "", bad: "", general: "" };
     const S = { kind: p.kind, title: KIND[p.kind], sub: p.label, tag: TAG[p.kind], notes, kpis: [], panels: [] };
     const goalTxt = m => fm(m).replace(/ 0 dk$/, "");
     if (p.kind === "day") {
+      S.cards = cardPart(day);
       S.kpis = [
         { l: "Çalışma süresi", v: fm(p.minutes), s: "hedef " + goalTxt(p.goalMin) + " · %" + p.pct, c: lvl(p.pct) },
         { l: "Program", v: p.blocks.total ? p.blocks.done + " / " + p.blocks.total + " blok" : "–", s: p.blocks.total ? "%" + p.blocks.pct + " yapıldı" : "plan yoktu", c: p.blocks.total ? lvl(p.blocks.pct) : "" },
@@ -3872,7 +4019,8 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   const CL = { good: "var(--sm-green)", bad: "var(--sm-coral)", mid: "var(--sm-amber)", "": "var(--sm-text)" };
   function html(S) {
     const kp = S.kpis.map(k => `<div class="sm-kpi"><div class="sm-l">${esc(k.l)}</div><div class="sm-v" style="color:${CL[k.c || ""]}">${esc(k.v)}</div><div class="sm-s">${esc(k.s)}</div></div>`).join("");
-    const panels = S.panels.map(pn => {
+    const K = S.cards, list2 = K ? S.panels.concat({ type: "lists", title: "Hafıza kartları", groups: [{ h: "Dersler", items: K.subs }, { h: "Zorlandığın kartlar", items: K.hard.length ? K.hard.slice(0, 8).map(c => ({ a: c.t, b: c.s + " · " + c.x + " kez takıldın" })).concat(K.hard.length > 8 ? [{ a: "+" + (K.hard.length - 8) + " kart daha", b: "" }] : []) : [{ a: "Yok, hiçbir kartta 2 kez takılmadın", b: "" }] }] }) : S.panels;
+    const panels = list2.map(pn => {
       let b = "";
       if (pn.type === "ring") {
         b = `<div class="sm-ring-row"><div class="sm-ring" style="--p:${Math.min(100, pn.pct)}"><span>${esc(pn.big)}</span></div><div>${pn.side.map(s => `<div class="${s.big ? "sm-side-big" : "sm-side"}" style="color:${CL[s.c || ""]}">${esc(s.t)}</div>`).join("")}</div></div>`
@@ -3897,7 +4045,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   const C = { bg: "#0b1020", card: "#141c36", line: "#232e52", text: "#f2f5ff", muted: "#8f9bbd", coral: "#ff7f70", green: "#45d9a2", amber: "#f5c04a", blue: "#8ba5ff", track: "#232e5a", bar: "#33426b" };
   const cc = k => ({ good: C.green, bad: C.coral, mid: C.amber, "": C.text }[k || ""]);
   function canvas(S) {
-    const W = 1920, H = 1080, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+    const W = 1920, H = S.cards ? 1220 : 1080, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
     const x = cv.getContext("2d"), F = (getComputedStyle(document.body).fontFamily || "system-ui, sans-serif");
     const font = (w, s) => { x.font = w + " " + s + "px " + F; };
     const T = (s, px, py, o) => { o = o || {}; font(o.w || 400, o.s || 22); x.fillStyle = o.c || C.text; x.textAlign = o.a || "left"; x.textBaseline = o.b || "alphabetic"; x.fillText(s, px, py); };
@@ -3986,6 +4134,12 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
       const nx = 84 + i * (nw + 10); T(n[0], nx, NY + 50, { w: 700, s: 28, c: n[2] });
       wrap(n[1], nx, NY + 92, nw - 24, 34, { s: 23 }, 4);
     });
+    if (S.cards) {
+      const cy = 1052, K = S.cards; rr(48, cy, W - 96, 126, 22, C.card, C.line);
+      T("Hafıza kartları", 84, cy + 48, { w: 700, s: 26 });
+      wrap(K.subs.map(o => o.a + " (" + o.b + ")").join("   "), 330, cy + 48, W - 96 - 330, 32, { s: 22, c: C.muted }, 1);
+      wrap(K.hard.length ? "Zorlandıkların: " + K.hard.map(c => c.t + " (" + c.x + ")").join(", ") : "2 kez takıldığın kart yok.", 84, cy + 88, W - 170, 30, { s: 22, c: K.hard.length ? C.coral : C.green }, 1);
+    }
     return cv;
   }
 
@@ -4019,7 +4173,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   }
   function openView(id) {
     const s = list.find(x => x.id === id); if (!s) return;
-    cur = s; const S = spec(s.payload || {});
+    cur = s; const S = spec(s.payload || {}, s.period_start);
     $("sumBody").innerHTML = html(S); $("sumModal").hidden = false; $("sumListModal").hidden = true;
     if (unread(s)) markRead([s.id]);
   }
@@ -4028,7 +4182,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
     if (!cur) return;
     const msg = $("sumMsg"); msg.textContent = "Görsel hazırlanıyor…";
     try {
-      const cv = canvas(spec(cur.payload || {}));
+      const cv = canvas(spec(cur.payload || {}, cur.period_start));
       const blob = await new Promise(r => cv.toBlob(r, "image/png"));
       const name = "planzen-" + ({ day: "gunluk", week: "haftalik", month: "aylik" }[cur.kind]) + "-ozet-" + cur.period_start + ".png";
       const file = new File([blob], name, { type: "image/png" });
@@ -4048,7 +4202,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   $("sumClose").addEventListener("click", closeView);
   $("sumPng").addEventListener("click", savePng);
   document.querySelectorAll('input[name="sumTone"]').forEach(r => r.addEventListener("change", () => {
-    if (!r.checked) return; state.summaryTone = r.value; persist(); paint(); if (cur && !$("sumModal").hidden) $("sumBody").innerHTML = html(spec(cur.payload || {}));
+    if (!r.checked) return; state.summaryTone = r.value; persist(); paint(); if (cur && !$("sumModal").hidden) $("sumBody").innerHTML = html(spec(cur.payload || {}, cur.period_start));
   }));
   function syncToneUi() { const t = tone(); document.querySelectorAll('input[name="sumTone"]').forEach(r => { r.checked = r.value === t; }); }
   window.planZenSummaryUi = syncToneUi;

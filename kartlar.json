@@ -3,6 +3,7 @@
   {
    "id": "edebiyat",
    "title": "Türk Dili ve Edebiyatı Hafıza Kartları",
+   "subject": "Edebiyat",
    "icon": "📚",
    "periods": [
     {
@@ -12,132 +13,395 @@
       {
        "id": "ed-islam-oncesi-01",
        "f": "İslamiyet öncesi Türk edebiyatı hangi iki döneme ayrılır?",
-       "b": "Sözlü dönem (Orhun Yazıtları'ndan önce) ve yazılı dönem (Orhun Yazıtları ile başlar)."
+       "b": "Sözlü dönem (Orhun Yazıtları'ndan önce) ve yazılı dönem (Orhun Yazıtları ile başlar).",
+       "l": "İki dönem",
+       "k": "Sınır taşı Orhun: ondan önce söz, ondan sonra yazı.",
+       "a": "Sözlü ve yazılı dönem",
+       "o": [
+        "Göktürk ve Uygur dönemi",
+        "Destan ve hikâye dönemi",
+        "Hece ve aruz dönemi"
+       ]
       },
       {
        "id": "ed-islam-oncesi-02",
        "f": "Sözlü dönemde ölen kişi için söylenen ağıt türüne ne ad verilir?",
-       "b": "Sagu"
+       "b": "Sagu",
+       "l": "Sagu",
+       "k": "Ölenin ardından: önce sagu, halk şiirinde ağıt, divanda mersiye.",
+       "a": "Sagu",
+       "o": [
+        "Koşuk",
+        "Sav",
+        "Destan"
+       ]
       },
       {
        "id": "ed-islam-oncesi-03",
        "f": "Sözlü dönemde atasözlerine ne denir?",
-       "b": "Sav"
+       "b": "Sav",
+       "l": "Sav",
+       "k": "Sav savunur: kısa söz, büyük iddia.",
+       "a": "Sav",
+       "o": [
+        "Sagu",
+        "Koşuk",
+        "Destan"
+       ]
       },
       {
        "id": "ed-islam-oncesi-04",
        "f": "Sözlü dönemde doğa, aşk, savaş gibi konuları işleyen lirik şiirlere ne denir?",
-       "b": "Koşuk"
+       "b": "Koşuk",
+       "l": "Koşuk",
+       "k": "Koşuk, halk şiirindeki koşmanın atasıdır; divandaki karşılığı gazeldir.",
+       "a": "Koşuk",
+       "o": [
+        "Sagu",
+        "Sav",
+        "Destan"
+       ]
       },
       {
        "id": "ed-islam-oncesi-05",
        "f": "Sözlü dönemde kopuz eşliğinde şiir söyleyen şaire ne denir?",
-       "b": "Ozan (kopuz çalar). Dinî törenleri yöneten kişi ise kam (şaman)."
+       "b": "Ozan (kopuz çalar). Dinî törenleri yöneten kişi ise kam (şaman).",
+       "l": "Ozan",
+       "k": "Ozan kopuzla, âşık sazla.",
+       "a": "Ozan",
+       "o": [
+        "Âşık",
+        "Meddah",
+        "Kıssahan"
+       ]
       },
       {
        "id": "ed-islam-oncesi-06",
        "f": "Sözlü dönem şiirinin ölçü, uyak ve nazım birimi nedir?",
-       "b": "Ölçü: hece. Uyak: yarım uyak. Nazım birimi: dörtlük. Ahenk ayrıca ses tekrarlarıyla (aliterasyon) sağlanır."
+       "b": "Ölçü: hece. Uyak: yarım uyak. Nazım birimi: dörtlük. Ahenk ayrıca ses tekrarlarıyla (aliterasyon) sağlanır.",
+       "l": "Ölçü, uyak, birim",
+       "k": "Hece, yarım, dört. Aruz ile beyit İslamiyet'le gelir.",
+       "a": "Hece, yarım uyak, dörtlük",
+       "o": [
+        "Aruz, tam uyak, beyit",
+        "Hece, zengin uyak, beyit",
+        "Aruz, yarım uyak, dörtlük"
+       ]
       },
       {
        "id": "ed-islam-oncesi-07",
        "f": "Alp Er Tunga ve Şu destanları hangi Türk topluluğuna aittir?",
-       "b": "Saka (İskit) destanları"
+       "b": "Saka (İskit) destanları",
+       "l": "Saka destanları",
+       "k": "Alp Er Tunga da Şu da birer Saka hükümdarı.",
+       "a": "Saka",
+       "o": [
+        "Hun",
+        "Göktürk",
+        "Uygur"
+       ]
       },
       {
        "id": "ed-islam-oncesi-08",
        "f": "Oğuz Kağan Destanı hangi Türk topluluğuna aittir?",
-       "b": "Hun"
+       "b": "Hun",
+       "l": "Oğuz Kağan",
+       "k": "Oğuz Kağan, Mete Han'la özdeşleştirilir; Mete de Hun'dur.",
+       "a": "Hun",
+       "o": [
+        "Saka",
+        "Göktürk",
+        "Kırgız"
+       ]
       },
       {
        "id": "ed-islam-oncesi-09",
        "f": "Bozkurt ve Ergenekon destanları hangi topluluğa aittir?",
-       "b": "Göktürk"
+       "b": "Göktürk",
+       "l": "Bozkurt, Ergenekon",
+       "k": "Kurt yol gösterir, demir dağ erir, Göktürk çıkar.",
+       "a": "Göktürk",
+       "o": [
+        "Uygur",
+        "Hun",
+        "Saka"
+       ]
       },
       {
        "id": "ed-islam-oncesi-10",
        "f": "Türeyiş ve Göç destanları hangi topluluğa aittir?",
-       "b": "Uygur"
+       "b": "Uygur",
+       "l": "Türeyiş, Göç",
+       "k": "Önce türediler, sonra göçtüler: ikisi de Uygur.",
+       "a": "Uygur",
+       "o": [
+        "Göktürk",
+        "Kırgız",
+        "Hun"
+       ]
       },
       {
        "id": "ed-islam-oncesi-11",
        "f": "Manas Destanı hangi Türk topluluğuna aittir?",
-       "b": "Kırgız"
+       "b": "Kırgız",
+       "l": "Manas",
+       "k": "Manas deyince Kırgızistan: Bişkek'in havalimanının adı bile Manas.",
+       "a": "Kırgız",
+       "o": [
+        "Kazak",
+        "Uygur",
+        "Saka"
+       ]
       },
       {
        "id": "ed-islam-oncesi-12",
        "f": "Yazılı dönemin ilk ürünleri nelerdir?",
-       "b": "Orhun (Göktürk) Yazıtları: Kül Tigin, Bilge Kağan ve Tonyukuk yazıtları."
+       "b": "Orhun (Göktürk) Yazıtları: Kül Tigin, Bilge Kağan ve Tonyukuk yazıtları.",
+       "l": "İlk yazılı ürünler",
+       "k": "Yazılı edebiyat taşla başlar: Kül Tigin, Bilge Kağan, Tonyukuk.",
+       "a": "Orhun Yazıtları",
+       "o": [
+        "Uygur metinleri",
+        "Kutadgu Bilig",
+        "Divanü Lügati't-Türk"
+       ]
       },
       {
        "id": "ed-islam-oncesi-13",
        "f": "Orhun Yazıtları'nın önemi nedir?",
-       "b": "Türk adının geçtiği ilk yazılı belgelerdir; Göktürk (Orhun) alfabesiyle ve Eski Türkçe ile yazılmıştır."
+       "b": "Türk adının geçtiği ilk yazılı belgelerdir; Göktürk (Orhun) alfabesiyle ve Eski Türkçe ile yazılmıştır.",
+       "l": "Orhun'un önemi",
+       "k": "\"Türk\" adı ilk kez taşa kazındı.",
+       "a": "Türk adının geçtiği ilk yazılı belgelerdir",
+       "o": [
+        "Uygur alfabesiyle yazılmış ilk belgelerdir",
+        "İslamiyet'i anlatan ilk Türkçe metinlerdir",
+        "Aruzla yazılmış ilk Türkçe şiirlerdir"
+       ]
       },
       {
        "id": "ed-islam-oncesi-14",
        "f": "Kül Tigin ve Bilge Kağan yazıtlarının dikildiği yıllar nelerdir?",
-       "b": "Kül Tigin: 732, Bilge Kağan: 735"
+       "b": "Kül Tigin: 732, Bilge Kağan: 735",
+       "l": "732 ve 735",
+       "k": "Önce küçük kardeş, üç yıl sonra ağabey.",
+       "a": "Kül Tigin 732, Bilge Kağan 735",
+       "o": [
+        "Kül Tigin 735, Bilge Kağan 732",
+        "Kül Tigin 716, Bilge Kağan 732",
+        "Kül Tigin 735, Bilge Kağan 745"
+       ]
       },
       {
        "id": "ed-islam-oncesi-15",
        "f": "Kül Tigin ve Bilge Kağan yazıtlarını kim yazmıştır?",
-       "b": "Yollug Tigin"
+       "b": "Yollug Tigin",
+       "l": "Yollug Tigin",
+       "k": "İki kardeşin taşını Yollug yazdı, Tonyukuk kendi taşını kendi yazdırdı.",
+       "a": "Yollug Tigin",
+       "o": [
+        "Bilge Tonyukuk",
+        "İlteriş Kağan",
+        "Vilhelm Thomsen"
+       ]
       },
       {
        "id": "ed-islam-oncesi-16",
        "f": "Orhun Yazıtları'nı kim bulmuş, kim çözmüştür?",
-       "b": "1889'da Rus bilim insanı Yadrintsev buldu; Danimarkalı Vilhelm Thomsen 1893'te çözdü."
+       "b": "1889'da Rus bilim insanı Yadrintsev buldu; Danimarkalı Vilhelm Thomsen 1893'te çözdü.",
+       "l": "Bulan ve çözen",
+       "k": "Rus buldu, Danimarkalı çözdü.",
+       "a": "Yadrintsev buldu, Thomsen çözdü",
+       "o": [
+        "Thomsen buldu, Yadrintsev çözdü",
+        "Radloff buldu, Thomsen çözdü",
+        "Yadrintsev buldu, Radloff çözdü"
+       ]
       },
       {
        "id": "ed-islam-oncesi-17",
        "f": "Orhun Yazıtları nerededir?",
-       "b": "Moğolistan'da, Orhun Nehri kıyısındadır."
+       "b": "Moğolistan'da, Orhun Nehri kıyısındadır.",
+       "l": "Orhun'un yeri",
+       "k": "Orhun bir ırmak, ırmak Moğolistan'da.",
+       "a": "Moğolistan",
+       "o": [
+        "Kazakistan",
+        "Kırgızistan",
+        "Doğu Türkistan"
+       ]
       },
       {
        "id": "ed-islam-oncesi-18",
        "f": "Tonyukuk Yazıtı'nın özelliği nedir?",
-       "b": "Göktürk devlet adamı Bilge Tonyukuk'un kendi yaşamını ve devlet işlerini anlattığı yazıttır; yazıtı kendisi yazdırmıştır."
+       "b": "Göktürk devlet adamı Bilge Tonyukuk'un kendi yaşamını ve devlet işlerini anlattığı yazıttır; yazıtı kendisi yazdırmıştır.",
+       "l": "Tonyukuk Yazıtı",
+       "k": "Anı gibi: kendi hayatı, kendi ağzından.",
+       "a": "Tonyukuk'un kendi yaşamını anlatması",
+       "o": [
+        "Kül Tigin'in ölümünü anlatması",
+        "Yollug Tigin tarafından yazılmış olması",
+        "Bilge Kağan'ın halka seslenişini aktarması"
+       ]
       },
       {
        "id": "ed-islam-oncesi-19",
        "f": "Bilge Kağan ile Kül Tigin arasındaki akrabalık nedir?",
-       "b": "Kardeştirler; Bilge Kağan ağabeydir."
+       "b": "Kardeştirler; Bilge Kağan ağabeydir.",
+       "l": "Kardeşlik",
+       "k": "Bilge büyük, Kül küçük.",
+       "a": "Kardeştirler, Bilge Kağan ağabeydir",
+       "o": [
+        "Kardeştirler, Kül Tigin ağabeydir",
+        "Baba oğuldurlar, Bilge Kağan babadır",
+        "Amca yeğendirler, Kül Tigin amcadır"
+       ]
       },
       {
        "id": "ed-islam-oncesi-20",
        "f": "Yenisey Yazıtları'nın özelliği nedir?",
-       "b": "Çoğu mezar taşı olan, Göktürk alfabesiyle yazılmış kısa yazıtlardır; Yenisey Irmağı çevresindedir."
+       "b": "Çoğu mezar taşı olan, Göktürk alfabesiyle yazılmış kısa yazıtlardır; Yenisey Irmağı çevresindedir.",
+       "l": "Yenisey Yazıtları",
+       "k": "Yenisey'de kısa mezar taşları, Orhun'da uzun sesleniş.",
+       "a": "Çoğu mezar taşı olan kısa yazıtlardır",
+       "o": [
+        "Kağanın halka seslendiği uzun yazıtlardır",
+        "Uygur alfabesiyle yazılmış yazıtlardır",
+        "Budizm'i öğreten dinî yazıtlardır"
+       ]
       },
       {
        "id": "ed-islam-oncesi-21",
        "f": "Uygurların kullandığı alfabe hangisidir?",
-       "b": "Uygur alfabesi (Sogd kökenli). Maniheizm ve Budizm'i benimsediler."
+       "b": "Uygur alfabesi (Sogd kökenli). Maniheizm ve Budizm'i benimsediler.",
+       "l": "Uygur alfabesi",
+       "k": "Göktürk yazısı taşta, Sogd kökenli Uygur yazısı kâğıtta.",
+       "a": "Sogd",
+       "o": [
+        "Göktürk",
+        "Arap",
+        "Çin"
+       ],
+       "q": "Uygur alfabesi hangi yazıdan geliştirilmiştir?"
       },
       {
        "id": "ed-islam-oncesi-22",
        "f": "Altun Yaruk (Altın Işık) hangi dönemin eseridir ve türü nedir?",
-       "b": "Uygur dönemi; Budist dinî eser."
+       "b": "Uygur dönemi; Budist dinî eser.",
+       "l": "Altun Yaruk",
+       "k": "Altun Yaruk Budist Uygurların; Ziya Gökalp'in Altın Işık'ıyla karıştırma.",
+       "a": "Uygur dönemi, Budist eser",
+       "o": [
+        "Göktürk dönemi, fal kitabı",
+        "Uygur dönemi, destan",
+        "Karahanlı dönemi, öğüt kitabı"
+       ]
       },
       {
        "id": "ed-islam-oncesi-23",
        "f": "Sekiz Yükmek hangi dönemin eseridir?",
-       "b": "Uygur dönemi; Budist dinî eser."
+       "b": "Uygur dönemi; Budist dinî eser.",
+       "l": "Sekiz Yükmek",
+       "k": "Altun Yaruk'un yol arkadaşı: Budist metin, yani Uygur.",
+       "a": "Uygur dönemi",
+       "o": [
+        "Göktürk dönemi",
+        "Karahanlı dönemi",
+        "Hun dönemi"
+       ]
       },
       {
        "id": "ed-islam-oncesi-24",
        "f": "Irk Bitig nedir?",
-       "b": "Göktürk alfabesiyle yazılmış bir fal kitabıdır."
+       "b": "Göktürk alfabesiyle yazılmış bir fal kitabıdır.",
+       "l": "Irk Bitig",
+       "k": "Irk = fal, bitig = kitap.",
+       "a": "Fal kitabı",
+       "o": [
+        "Atasözü kitabı",
+        "Öğüt kitabı",
+        "Destan metni"
+       ]
       },
       {
        "id": "ed-islam-oncesi-25",
        "f": "Maytrisimit nedir?",
-       "b": "Uygur dönemine ait, Maitreya'nın (gelecekteki Buda) gelişini anlatan Budist eserdir; bazı kaynaklarca ilk Türk tiyatro metni sayılır."
+       "b": "Uygur dönemine ait, Maitreya'nın (gelecekteki Buda) gelişini anlatan Budist eserdir; bazı kaynaklarca ilk Türk tiyatro metni sayılır.",
+       "l": "Maytrisimit",
+       "k": "Maytri = Maitreya, gelecekteki Buda. Sahnede onun gelişi var.",
+       "a": "İlk tiyatro metni sayılan Budist eser",
+       "o": [
+        "Göktürk harfleriyle yazılmış fal kitabı",
+        "Uygurların göçünü anlatan destan",
+        "Maniheizm'i öğreten dua kitabı"
+       ]
       },
       {
        "id": "ed-islam-oncesi-26",
        "f": "Çinli gezgin Hüen-Tsang'ın yaşamını ve gezisini anlatan, Uygurcaya çevrilen eser hangisidir?",
-       "b": "Hüen-Tsang Seyahatnamesi (Uygur dönemi, Budist çeviri eser)."
+       "b": "Hüen-Tsang Seyahatnamesi (Uygur dönemi, Budist çeviri eser).",
+       "l": "Hüen-Tsang",
+       "k": "Seyahatname = gezi: gezen Çinli, çeviren Uygur.",
+       "a": "Çinli bir gezginin yaşamını ve gezisini",
+       "o": [
+        "Bir Uygur kağanının savaşlarını ve göçünü",
+        "Gelecekteki Buda'nın dünyaya gelişini",
+        "Göktürklerin Çin'e karşı mücadelesini"
+       ],
+       "q": "Uygurcaya çevrilen Hüen-Tsang Seyahatnamesi neyi anlatır?"
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Sözlü Dönem Şiiri",
+       "cards": [
+        "ed-islam-oncesi-01",
+        "ed-islam-oncesi-02",
+        "ed-islam-oncesi-03",
+        "ed-islam-oncesi-04",
+        "ed-islam-oncesi-05",
+        "ed-islam-oncesi-06"
+       ]
+      },
+      {
+       "title": "Destanlar",
+       "cards": [
+        "ed-islam-oncesi-07",
+        "ed-islam-oncesi-08",
+        "ed-islam-oncesi-09",
+        "ed-islam-oncesi-10",
+        "ed-islam-oncesi-11"
+       ]
+      },
+      {
+       "title": "Orhun ve Yenisey Yazıtları",
+       "cards": [
+        "ed-islam-oncesi-12",
+        "ed-islam-oncesi-13",
+        "ed-islam-oncesi-17",
+        "ed-islam-oncesi-16",
+        "ed-islam-oncesi-20"
+       ]
+      },
+      {
+       "title": "Yazıtlardaki Kişiler",
+       "cards": [
+        "ed-islam-oncesi-14",
+        "ed-islam-oncesi-15",
+        "ed-islam-oncesi-19",
+        "ed-islam-oncesi-18"
+       ]
+      },
+      {
+       "title": "Uygur Dönemi Eserleri",
+       "cards": [
+        "ed-islam-oncesi-21",
+        "ed-islam-oncesi-22",
+        "ed-islam-oncesi-23",
+        "ed-islam-oncesi-24",
+        "ed-islam-oncesi-25",
+        "ed-islam-oncesi-26"
+       ]
       }
      ]
     },
@@ -1748,6 +2012,7 @@
   {
    "id": "tarih",
    "title": "Tarih Hafıza Kartları",
+   "subject": "Tarih",
    "icon": "🏛️",
    "periods": [
     {
@@ -5369,6 +5634,7 @@
   {
    "id": "cografya",
    "title": "Coğrafya Hafıza Kartları",
+   "subject": "Coğrafya",
    "icon": "🧭",
    "periods": [
     {
