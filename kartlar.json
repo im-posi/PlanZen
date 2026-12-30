@@ -5,6 +5,85 @@
    "title": "Türk Dili ve Edebiyatı Hafıza Kartları",
    "subject": "Edebiyat",
    "icon": "📚",
+   "pools": {
+    "tur": {
+     "islam-oncesi": [
+      "Sagu",
+      "Koşuk",
+      "Sav",
+      "Destan"
+     ],
+     "halk": [
+      "Koşma",
+      "Semai",
+      "Mani"
+     ],
+     "divan": [
+      "Gazel",
+      "Kaside",
+      "Mersiye",
+      "Mesnevi"
+     ]
+    },
+    "topluluk": {
+     "islam-oncesi": [
+      "Saka",
+      "Hun",
+      "Göktürk",
+      "Uygur",
+      "Kırgız"
+     ],
+     "gecis": [
+      "Kazak",
+      "Karahanlı",
+      "Oğuz"
+     ]
+    },
+    "eser": {
+     "islam-oncesi": [
+      "Orhun Yazıtları",
+      "Altun Yaruk",
+      "Sekiz Yükmek",
+      "Irk Bitig",
+      "Maytrisimit"
+     ],
+     "gecis": [
+      "Kutadgu Bilig",
+      "Divanü Lügati't-Türk",
+      "Atabetü'l-Hakayık",
+      "Divan-ı Hikmet",
+      "Kısasü'l-Enbiya",
+      "Muhabbetname",
+      "Hüsrev ü Şirin",
+      "Muhakemetü'l-Lügateyn",
+      "Mecalisü'n-Nefais",
+      "Garipname",
+      "Mantıku't-Tayr",
+      "Çarhname"
+     ]
+    },
+    "yazar": {
+     "gecis": [
+      "Yusuf Has Hacib",
+      "Kaşgarlı Mahmut",
+      "Edip Ahmet Yükneki",
+      "Ahmet Yesevi",
+      "Rabguzi",
+      "Harezmi",
+      "Kutb",
+      "Ali Şir Nevai",
+      "Âşık Paşa",
+      "Gülşehri",
+      "Şeyyad Hamza",
+      "Hoca Dehhani",
+      "Sultan Veled",
+      "Kadı Burhaneddin",
+      "Nesimi",
+      "Ahmed Fakih",
+      "Kul Mesut"
+     ]
+    }
+   },
    "periods": [
     {
      "id": "islam-oncesi",
@@ -21,6 +100,12 @@
         "Göktürk ve Uygur dönemi",
         "Destan ve hikâye dönemi",
         "Hece ve aruz dönemi"
+       ],
+       "w": [
+        "Hun ve Göktürk dönemi",
+        "Şiir ve nesir dönemi",
+        "Orhun ve Yenisey dönemi",
+        "Saka ve Hun dönemi"
        ]
       },
       {
@@ -34,6 +119,10 @@
         "Koşuk",
         "Sav",
         "Destan"
+       ],
+       "p": "tur",
+       "x": [
+        "Mersiye"
        ]
       },
       {
@@ -47,7 +136,8 @@
         "Sagu",
         "Koşuk",
         "Destan"
-       ]
+       ],
+       "p": "tur"
       },
       {
        "id": "ed-islam-oncesi-04",
@@ -60,6 +150,12 @@
         "Sagu",
         "Sav",
         "Destan"
+       ],
+       "p": "tur",
+       "x": [
+        "Koşma",
+        "Semai",
+        "Mani"
        ]
       },
       {
@@ -73,6 +169,12 @@
         "Âşık",
         "Meddah",
         "Kıssahan"
+       ],
+       "w": [
+        "Divan şairi",
+        "Mutasavvıf",
+        "Mesnevihan",
+        "Hafız"
        ]
       },
       {
@@ -86,6 +188,12 @@
         "Aruz, tam uyak, beyit",
         "Hece, zengin uyak, beyit",
         "Aruz, yarım uyak, dörtlük"
+       ],
+       "w": [
+        "Aruz, tam uyak, dörtlük",
+        "Hece, yarım uyak, beyit",
+        "Hece, tam uyak, dörtlük",
+        "Aruz, zengin uyak, beyit"
        ]
       },
       {
@@ -99,6 +207,10 @@
         "Hun",
         "Göktürk",
         "Uygur"
+       ],
+       "p": "topluluk",
+       "x": [
+        "Karahanlı"
        ]
       },
       {
@@ -112,6 +224,10 @@
         "Saka",
         "Göktürk",
         "Kırgız"
+       ],
+       "p": "topluluk",
+       "x": [
+        "Oğuz"
        ]
       },
       {
@@ -125,7 +241,8 @@
         "Uygur",
         "Hun",
         "Saka"
-       ]
+       ],
+       "p": "topluluk"
       },
       {
        "id": "ed-islam-oncesi-10",
@@ -138,7 +255,8 @@
         "Göktürk",
         "Kırgız",
         "Hun"
-       ]
+       ],
+       "p": "topluluk"
       },
       {
        "id": "ed-islam-oncesi-11",
@@ -151,7 +269,8 @@
         "Kazak",
         "Uygur",
         "Saka"
-       ]
+       ],
+       "p": "topluluk"
       },
       {
        "id": "ed-islam-oncesi-12",
@@ -164,7 +283,8 @@
         "Uygur metinleri",
         "Kutadgu Bilig",
         "Divanü Lügati't-Türk"
-       ]
+       ],
+       "p": "eser"
       },
       {
        "id": "ed-islam-oncesi-13",
@@ -177,6 +297,12 @@
         "Uygur alfabesiyle yazılmış ilk belgelerdir",
         "İslamiyet'i anlatan ilk Türkçe metinlerdir",
         "Aruzla yazılmış ilk Türkçe şiirlerdir"
+       ],
+       "w": [
+        "Kâğıda yazılmış ilk Türkçe metinlerdir",
+        "Budizm'i öğreten ilk Türkçe metinlerdir",
+        "Türkçenin ilk sözlüğü sayılan belgelerdir",
+        "İlk Türkçe mesnevi sayılan metinlerdir"
        ]
       },
       {
@@ -190,6 +316,12 @@
         "Kül Tigin 735, Bilge Kağan 732",
         "Kül Tigin 716, Bilge Kağan 732",
         "Kül Tigin 735, Bilge Kağan 745"
+       ],
+       "w": [
+        "Kül Tigin 716, Bilge Kağan 720",
+        "Kül Tigin 720, Bilge Kağan 735",
+        "Kül Tigin 732, Bilge Kağan 745",
+        "Kül Tigin 745, Bilge Kağan 732"
        ]
       },
       {
@@ -203,6 +335,12 @@
         "Bilge Tonyukuk",
         "İlteriş Kağan",
         "Vilhelm Thomsen"
+       ],
+       "w": [
+        "Kapgan Kağan",
+        "Bumin Kağan",
+        "Yusuf Has Hacib",
+        "Kaşgarlı Mahmut"
        ]
       },
       {
@@ -216,6 +354,10 @@
         "Thomsen buldu, Yadrintsev çözdü",
         "Radloff buldu, Thomsen çözdü",
         "Yadrintsev buldu, Radloff çözdü"
+       ],
+       "w": [
+        "Radloff buldu, Yadrintsev çözdü",
+        "Thomsen buldu, Radloff çözdü"
        ]
       },
       {
@@ -229,6 +371,12 @@
         "Kazakistan",
         "Kırgızistan",
         "Doğu Türkistan"
+       ],
+       "w": [
+        "Özbekistan",
+        "Türkmenistan",
+        "Hakasya",
+        "Tacikistan"
        ]
       },
       {
@@ -242,6 +390,12 @@
         "Kül Tigin'in ölümünü anlatması",
         "Yollug Tigin tarafından yazılmış olması",
         "Bilge Kağan'ın halka seslenişini aktarması"
+       ],
+       "w": [
+        "Uygur alfabesiyle yazılmış olması",
+        "Kısa mezar taşlarından biri olması",
+        "Bilge Kağan'ın ölümü üzerine dikilmesi",
+        "Budizm'i öğreten dinî bir metin olması"
        ]
       },
       {
@@ -255,6 +409,12 @@
         "Kardeştirler, Kül Tigin ağabeydir",
         "Baba oğuldurlar, Bilge Kağan babadır",
         "Amca yeğendirler, Kül Tigin amcadır"
+       ],
+       "w": [
+        "Kuzendirler, Bilge Kağan büyüktür",
+        "Baba oğuldurlar, Kül Tigin babadır",
+        "Amca yeğendirler, Bilge Kağan amcadır",
+        "Kayınbaba damattırlar, Kül Tigin damattır"
        ]
       },
       {
@@ -268,6 +428,12 @@
         "Kağanın halka seslendiği uzun yazıtlardır",
         "Uygur alfabesiyle yazılmış yazıtlardır",
         "Budizm'i öğreten dinî yazıtlardır"
+       ],
+       "w": [
+        "Yollug Tigin'in yazdığı uzun yazıtlardır",
+        "Arap harfli kısa mezar taşlarıdır",
+        "Türk adının ilk geçtiği yazıtlardır",
+        "Göktürk kağanlarını öven uzun yazıtlardır"
        ]
       },
       {
@@ -282,7 +448,13 @@
         "Arap",
         "Çin"
        ],
-       "q": "Uygur alfabesi hangi yazıdan geliştirilmiştir?"
+       "q": "Uygur alfabesi hangi yazıdan geliştirilmiştir?",
+       "w": [
+        "Kiril",
+        "Latin",
+        "Tibet",
+        "Yunan"
+       ]
       },
       {
        "id": "ed-islam-oncesi-22",
@@ -295,6 +467,12 @@
         "Göktürk dönemi, fal kitabı",
         "Uygur dönemi, destan",
         "Karahanlı dönemi, öğüt kitabı"
+       ],
+       "w": [
+        "Uygur dönemi, fal kitabı",
+        "Göktürk dönemi, yazıt",
+        "Karahanlı dönemi, sözlük",
+        "Uygur dönemi, atasözü kitabı"
        ]
       },
       {
@@ -308,6 +486,12 @@
         "Göktürk dönemi",
         "Karahanlı dönemi",
         "Hun dönemi"
+       ],
+       "w": [
+        "Saka dönemi",
+        "Selçuklu dönemi",
+        "Harezm dönemi",
+        "Çağatay dönemi"
        ]
       },
       {
@@ -321,6 +505,12 @@
         "Atasözü kitabı",
         "Öğüt kitabı",
         "Destan metni"
+       ],
+       "w": [
+        "Dua kitabı",
+        "Sözlük",
+        "Gezi kitabı",
+        "Yasa kitabı"
        ]
       },
       {
@@ -334,6 +524,12 @@
         "Göktürk harfleriyle yazılmış fal kitabı",
         "Uygurların göçünü anlatan destan",
         "Maniheizm'i öğreten dua kitabı"
+       ],
+       "w": [
+        "Göktürk kağanlarını öven uzun yazıt",
+        "Türkçe atasözlerini toplayan sözlük",
+        "Bir gezginin yolculuğunu anlatan eser",
+        "Hükümdara öğüt veren ilk mesnevi"
        ]
       },
       {
@@ -348,7 +544,13 @@
         "Gelecekteki Buda'nın dünyaya gelişini",
         "Göktürklerin Çin'e karşı mücadelesini"
        ],
-       "q": "Uygurcaya çevrilen Hüen-Tsang Seyahatnamesi neyi anlatır?"
+       "q": "Uygurcaya çevrilen Hüen-Tsang Seyahatnamesi neyi anlatır?",
+       "w": [
+        "Kırgız kahramanı Manas'ın savaşlarını",
+        "Fal bakmanın yollarını ve yorumlarını",
+        "Bir hükümdara verilen öğütleri",
+        "Türklerin demir dağı eritip çıkışını"
+       ]
       }
      ],
      "blocks": [
@@ -412,197 +614,768 @@
       {
        "id": "ed-gecis-01",
        "f": "İlk Müslüman Türk devleti hangisidir?",
-       "b": "Karahanlılar"
+       "b": "Karahanlılar",
+       "l": "Karahanlılar",
+       "k": "Kara Han kapıyı açtı: İslamiyet'e geçen ilk Türk devleti.",
+       "a": "Karahanlılar",
+       "o": [
+        "Gazneliler",
+        "Büyük Selçuklular",
+        "Uygurlar"
+       ],
+       "w": [
+        "Göktürkler",
+        "Harezmşahlar",
+        "Anadolu Selçukluları",
+        "Hunlar"
+       ]
       },
       {
        "id": "ed-gecis-02",
        "f": "Karahanlı döneminde kullanılan yazı dili hangisidir?",
-       "b": "Hakaniye Türkçesi (Karahanlı Türkçesi)"
+       "b": "Hakaniye Türkçesi (Karahanlı Türkçesi)",
+       "l": "Hakaniye Türkçesi",
+       "k": "Hakan'ın dili: Hakaniye.",
+       "a": "Hakaniye Türkçesi",
+       "o": [
+        "Harezm Türkçesi",
+        "Çağatay Türkçesi",
+        "Eski Anadolu Türkçesi"
+       ],
+       "w": [
+        "Kıpçak Türkçesi",
+        "Göktürk Türkçesi",
+        "Uygur Türkçesi",
+        "Azeri Türkçesi"
+       ]
       },
       {
        "id": "ed-gecis-03",
        "f": "Kutadgu Bilig'in yazarı kimdir?",
-       "b": "Balasagunlu Yusuf Has Hacib"
+       "b": "Balasagunlu Yusuf Has Hacib",
+       "l": "Kutadgu Bilig'in yazarı",
+       "k": "Has Hacib saray görevlisidir, kitabı da saraya yazar.",
+       "a": "Yusuf Has Hacib",
+       "o": [
+        "Kaşgarlı Mahmut",
+        "Edip Ahmet Yükneki",
+        "Ahmet Yesevi"
+       ],
+       "p": "yazar"
       },
       {
        "id": "ed-gecis-04",
        "f": "Kutadgu Bilig ne zaman yazılmıştır ve kime sunulmuştur?",
-       "b": "1069-1070'te yazılmış; Karahanlı hükümdarı Tavgaç Buğra Han'a sunulmuştur."
+       "b": "1069-1070'te yazılmış; Karahanlı hükümdarı Tavgaç Buğra Han'a sunulmuştur.",
+       "l": "Tarih ve sunulan kişi",
+       "k": "Hükümdara öğüt kitabı hükümdara sunulur: Tavgaç Buğra Han.",
+       "a": "1069-1070, Tavgaç Buğra Han",
+       "o": [
+        "1069-1070, Muktedi Biemrillah",
+        "1072-1074, Tavgaç Buğra Han",
+        "1072-1074, Muktedi Biemrillah"
+       ],
+       "w": [
+        "1069-1070, Satuk Buğra Han",
+        "1072-1074, Satuk Buğra Han",
+        "1277, Tavgaç Buğra Han",
+        "1069-1070, Gazneli Mahmut"
+       ]
       },
       {
        "id": "ed-gecis-05",
        "f": "Kutadgu Bilig ne anlama gelir?",
-       "b": "Mutluluk veren bilgi"
+       "b": "Mutluluk veren bilgi",
+       "l": "Adının anlamı",
+       "k": "Kut = mutluluk, bilig = bilgi.",
+       "a": "Mutluluk veren bilgi",
+       "o": [
+        "Hakikatlerin eşiği",
+        "Türk dilleri sözlüğü",
+        "Hikmetler kitabı"
+       ],
+       "w": [
+        "Peygamberlerin kıssaları",
+        "İki dilin karşılaştırılması",
+        "Kuşların dili",
+        "Adaletli hükümdarın öğüdü"
+       ]
       },
       {
        "id": "ed-gecis-06",
        "f": "Kutadgu Bilig'in nazım biçimi ve ölçüsü nedir?",
-       "b": "Mesnevi nazım biçimi, aruz ölçüsü"
+       "b": "Mesnevi nazım biçimi, aruz ölçüsü",
+       "l": "Biçim ve ölçü",
+       "k": "Uzun öğüt mesneviye sığar, mesnevi de aruz ister.",
+       "a": "Mesnevi, aruz ölçüsü",
+       "o": [
+        "Dörtlük, hece ölçüsü",
+        "Kaside, aruz ölçüsü",
+        "Mesnevi, hece ölçüsü"
+       ],
+       "w": [
+        "Gazel, aruz ölçüsü",
+        "Kaside, hece ölçüsü",
+        "Koşuk, hece ölçüsü",
+        "Tuyuğ, aruz ölçüsü"
+       ]
       },
       {
        "id": "ed-gecis-07",
        "f": "Kutadgu Bilig'in türü nedir?",
-       "b": "Didaktik (öğretici) siyasetname; Türk-İslam edebiyatının ilk büyük eseridir."
+       "b": "Didaktik (öğretici) siyasetname; Türk-İslam edebiyatının ilk büyük eseridir.",
+       "l": "Kutadgu Bilig'in türü",
+       "k": "Devlet nasıl yönetilir, onu öğretir: siyasetname.",
+       "a": "Didaktik siyasetname",
+       "o": [
+        "Didaktik gezi kitabı",
+        "Tasavvufi hikmet kitabı",
+        "Lirik aşk mesnevisi"
+       ],
+       "w": [
+        "Manzum destan",
+        "Manzum peygamberler tarihi",
+        "Şairler tezkiresi",
+        "Manzum seyahatname"
+       ]
       },
       {
        "id": "ed-gecis-08",
        "f": "Kutadgu Bilig'in dört kişisi ve temsil ettikleri kavramlar nelerdir?",
-       "b": "Kün-Toğdı (hükümdar): adalet. Ay-Toldı (vezir): devlet/mutluluk. Ögdülmiş (vezirin oğlu): akıl. Odgurmuş (zahit): akıbet."
+       "b": "Kün-Toğdı (hükümdar): adalet. Ay-Toldı (vezir): devlet/mutluluk. Ögdülmiş (vezirin oğlu): akıl. Odgurmuş (zahit): akıbet.",
+       "l": "Dört kişi, dört kavram",
+       "k": "Gün adalet dağıtır, Ay mutluluk getirir, Ögdülmiş aklı, Odgurmuş sonu düşünür.",
+       "a": "Adalet, mutluluk, akıl, akıbet",
+       "o": [
+        "Mutluluk, adalet, akıl, akıbet",
+        "Adalet, akıl, mutluluk, akıbet",
+        "Akıl, mutluluk, adalet, akıbet"
+       ],
+       "w": [
+        "Adalet, mutluluk, akıbet, akıl",
+        "Mutluluk, adalet, akıbet, akıl",
+        "Akıbet, mutluluk, akıl, adalet",
+        "Adalet, akıbet, akıl, mutluluk"
+       ],
+       "q": "Kutadgu Bilig'de Kün-Toğdı, Ay-Toldı, Ögdülmiş ve Odgurmuş sırasıyla neyi temsil eder?"
       },
       {
        "id": "ed-gecis-09",
        "f": "Divanü Lügat-it-Türk'ün yazarı kimdir?",
-       "b": "Kaşgarlı Mahmut"
+       "b": "Kaşgarlı Mahmut",
+       "l": "Divanü Lügat'in yazarı",
+       "k": "Lügat Kaşgar'dan: Kaşgarlı Mahmut.",
+       "a": "Kaşgarlı Mahmut",
+       "o": [
+        "Yusuf Has Hacib",
+        "Edip Ahmet Yükneki",
+        "Ali Şir Nevai"
+       ],
+       "p": "yazar"
       },
       {
        "id": "ed-gecis-10",
        "f": "Divanü Lügat-it-Türk hangi dilde yazılmıştır ve amacı nedir?",
-       "b": "Arapça yazılmıştır; Araplara Türkçeyi öğretmek amacıyla hazırlanmıştır."
+       "b": "Arapça yazılmıştır; Araplara Türkçeyi öğretmek amacıyla hazırlanmıştır.",
+       "l": "Dili ve amacı",
+       "k": "Öğrenecek olan Arap, o yüzden anlatım Arapça.",
+       "a": "Arapça, Araplara Türkçe öğretmek",
+       "o": [
+        "Türkçe, Türklere Arapça öğretmek",
+        "Farsça, İranlılara Türkçe öğretmek",
+        "Arapça, Araplara İslam'ı anlatmak"
+       ],
+       "w": [
+        "Türkçe, hükümdara öğüt vermek",
+        "Arapça, Türklere Arapça öğretmek",
+        "Türkçe, Araplara Türkçe öğretmek",
+        "Farsça, Türklere Farsça öğretmek"
+       ]
       },
       {
        "id": "ed-gecis-11",
        "f": "Divanü Lügat-it-Türk hangi halifeye sunulmuştur?",
-       "b": "Abbasi Halifesi Muktedi Biemrillah'a"
+       "b": "Abbasi Halifesi Muktedi Biemrillah'a",
+       "l": "Sunulan halife",
+       "k": "Kitap Araplar için, sunulan da Bağdat'taki halife: Muktedi.",
+       "a": "Muktedi Biemrillah",
+       "o": [
+        "Harun Reşid",
+        "Kaim Biemrillah",
+        "Mutasım Billah"
+       ],
+       "w": [
+        "Halife Memun",
+        "Halife Mansur",
+        "Mütevekkil Alallah",
+        "Nasır Lidinillah"
+       ]
       },
       {
        "id": "ed-gecis-12",
        "f": "Divanü Lügat-it-Türk'ün yazılış yılları nelerdir?",
-       "b": "1072-1074"
+       "b": "1072-1074",
+       "l": "Yazılış yılları",
+       "k": "Kutadgu Bilig 1069-70'te biter, Divan iki yıl sonra başlar.",
+       "a": "1072-1074",
+       "o": [
+        "1069-1070",
+        "1062-1064",
+        "1082-1084"
+       ],
+       "w": [
+        "1066-1068",
+        "1092-1094",
+        "1172-1174",
+        "1042-1044"
+       ]
       },
       {
        "id": "ed-gecis-13",
        "f": "Divanü Lügat-it-Türk'ün Türk dili ve edebiyatı bakımından önemi nedir?",
-       "b": "Türkçenin ilk sözlüğü ve ilk dil bilgisi çalışmasıdır; sagu, koşuk, sav gibi sözlü edebiyat örneklerini içerir; ilk Türk dünyası haritasını barındırır."
+       "b": "Türkçenin ilk sözlüğü ve ilk dil bilgisi çalışmasıdır; sagu, koşuk, sav gibi sözlü edebiyat örneklerini içerir; ilk Türk dünyası haritasını barındırır.",
+       "l": "Eserin önemi",
+       "k": "Hem sözlük hem dil bilgisi hem harita: Türkçenin ilk ansiklopedisi gibi.",
+       "a": "Türkçenin ilk sözlüğü ve dil bilgisi çalışması olması",
+       "o": [
+        "Türk edebiyatının ilk mesnevisi ve siyasetnamesi olması",
+        "Türk şairlerini tanıtan ilk tezkire olması",
+        "Hece ölçüsüyle yazılan ilk tasavvuf eseri olması"
+       ],
+       "w": [
+        "Türk adının geçtiği ilk yazılı belge olması",
+        "Aruz ölçüsüyle yazılan ilk Türkçe eser olması",
+        "Türkçeyi Farsçadan üstün gösteren ilk eser olması",
+        "Uygur alfabesiyle yazılan ilk dinî eser olması"
+       ]
       },
       {
        "id": "ed-gecis-14",
        "f": "Atabetü'l-Hakayık'ın yazarı kimdir?",
-       "b": "Edip Ahmet Yükneki"
+       "b": "Edip Ahmet Yükneki",
+       "l": "Atabetü'l-Hakayık'ın yazarı",
+       "k": "Edip = edepli: ahlak öğüdü Edip Ahmet'ten.",
+       "a": "Edip Ahmet Yükneki",
+       "o": [
+        "Yusuf Has Hacib",
+        "Kaşgarlı Mahmut",
+        "Ahmet Yesevi"
+       ],
+       "p": "yazar"
       },
       {
        "id": "ed-gecis-15",
        "f": "Atabetü'l-Hakayık ne anlama gelir ve türü nedir?",
-       "b": "Hakikatlerin eşiği. Didaktik (ahlaki öğütler); mesnevi biçiminde, aruz ölçüsüyle yazılmıştır."
+       "b": "Hakikatlerin eşiği. Didaktik (ahlaki öğütler); beyit ve dörtlüklerle, aruz ölçüsüyle yazılmıştır.",
+       "l": "Anlamı ve türü",
+       "k": "Atabe = eşik, hakayık = hakikatler. Eşikten öğütle girilir.",
+       "a": "Hakikatlerin eşiği, öğüt kitabı",
+       "o": [
+        "Mutluluk veren bilgi, siyasetname",
+        "Hakikatlerin eşiği, sözlük",
+        "Hikmetler kitabı, öğüt kitabı"
+       ],
+       "w": [
+        "Hakikatlerin eşiği, tezkire",
+        "Kuşların dili, alegorik mesnevi",
+        "Mutluluk veren bilgi, öğüt kitabı",
+        "Hakikatlerin eşiği, gezi kitabı"
+       ]
       },
       {
        "id": "ed-gecis-16",
        "f": "Divan-ı Hikmet'in yazarı kimdir?",
-       "b": "Ahmet Yesevi"
+       "b": "Ahmet Yesevi",
+       "l": "Divan-ı Hikmet'in yazarı",
+       "k": "Hikmet deyince Yesevi, Pir-i Türkistan.",
+       "a": "Ahmet Yesevi",
+       "o": [
+        "Edip Ahmet Yükneki",
+        "Yusuf Has Hacib",
+        "Sultan Veled"
+       ],
+       "p": "yazar"
       },
       {
        "id": "ed-gecis-17",
        "f": "Divan-ı Hikmet'in nazım biçimi ve ölçüsü nedir?",
-       "b": "Hikmet adı verilen dörtlüklerden oluşur; hece ölçüsüyle yazılmıştır."
+       "b": "Hikmet adı verilen dörtlüklerden oluşur; hece ölçüsüyle yazılmıştır.",
+       "l": "Biçim ve ölçü",
+       "k": "Adı divan ama içi halk şiiri: dörtlük ve hece.",
+       "a": "Dörtlük, hece ölçüsü",
+       "o": [
+        "Mesnevi, aruz ölçüsü",
+        "Beyit, hece ölçüsü",
+        "Kaside, aruz ölçüsü"
+       ],
+       "w": [
+        "Mesnevi, hece ölçüsü",
+        "Tuyuğ, aruz ölçüsü",
+        "Terkibibent, aruz ölçüsü"
+       ]
       },
       {
        "id": "ed-gecis-18",
        "f": "Ahmet Yesevi ve Divan-ı Hikmet hangi edebiyat geleneğinin başlangıcı sayılır?",
-       "b": "Tasavvufi-dinî halk edebiyatı (tekke edebiyatı) geleneğinin"
+       "b": "Tasavvufi-dinî halk edebiyatı (tekke edebiyatı) geleneğinin",
+       "l": "Başlattığı gelenek",
+       "k": "Yesevi tohumu eker, Yunus Emre Anadolu'da biçer.",
+       "a": "Tasavvufi halk edebiyatı",
+       "o": [
+        "Divan edebiyatı",
+        "Saz şairleri (âşık) edebiyatı",
+        "Anonim halk edebiyatı"
+       ],
+       "w": [
+        "Çağatay edebiyatı",
+        "Sözlü dönem destan edebiyatı",
+        "Halk hikâyeciliği"
+       ]
       },
       {
        "id": "ed-gecis-19",
        "f": "Kısasü'l-Enbiya'nın yazarı kimdir ve hangi dönemin eseridir?",
-       "b": "Nasırüddin Rabguzi; Harezm Türkçesi (14. yy), peygamber kıssalarını anlatır."
+       "b": "Nasırüddin Rabguzi; Harezm Türkçesi (14. yy), peygamber kıssalarını anlatır.",
+       "l": "Kısasü'l-Enbiya",
+       "k": "Kısas = kıssalar, enbiya = peygamberler; anlatan Rabguzi.",
+       "a": "Rabguzi",
+       "o": [
+        "Harezmi",
+        "Kutb",
+        "Ali Şir Nevai"
+       ],
+       "p": "yazar",
+       "q": "Harezm Türkçesiyle yazılan Kısasü'l-Enbiya'nın yazarı kimdir?"
       },
       {
        "id": "ed-gecis-20",
        "f": "Muhabbetname'nin yazarı kimdir?",
-       "b": "Harezmi (Harezm Türkçesi, 14. yy)"
+       "b": "Harezmi (Harezm Türkçesi, 14. yy)",
+       "l": "Muhabbetname",
+       "k": "Harezm'de muhabbeti Harezmi yazar.",
+       "a": "Harezmi",
+       "o": [
+        "Rabguzi",
+        "Kutb",
+        "Ali Şir Nevai"
+       ],
+       "p": "yazar"
       },
       {
        "id": "ed-gecis-21",
        "f": "Kutb'un Hüsrev ü Şirin mesnevisi hangi dönemin eseridir?",
-       "b": "Harezm Türkçesi dönemi (14. yy); Nizami'den çevirisidir."
+       "b": "Harezm Türkçesi dönemi (14. yy); Nizami'den çevirisidir.",
+       "l": "Kutb'un Hüsrev ü Şirin'i",
+       "k": "Kutb, Rabguzi, Harezmi: üçü de Harezm.",
+       "a": "Harezm Türkçesi dönemi",
+       "o": [
+        "Karahanlı Türkçesi dönemi",
+        "Çağatay Türkçesi dönemi",
+        "Eski Anadolu Türkçesi dönemi"
+       ],
+       "w": [
+        "Uygur Türkçesi dönemi",
+        "Göktürk Türkçesi dönemi",
+        "Azeri Türkçesi dönemi"
+       ]
       },
       {
        "id": "ed-gecis-22",
        "f": "Çağatay Türkçesinin en büyük sanatçısı kimdir?",
-       "b": "Ali Şir Nevai (15. yy)"
+       "b": "Ali Şir Nevai (15. yy)",
+       "l": "Çağatay'ın zirvesi",
+       "k": "Çağatay = Nevai, 15. yüzyıl.",
+       "a": "Ali Şir Nevai",
+       "o": [
+        "Rabguzi",
+        "Harezmi",
+        "Kutb"
+       ],
+       "p": "yazar"
       },
       {
        "id": "ed-gecis-23",
        "f": "Ali Şir Nevai'nin Türkçeyi Farsçayla karşılaştırıp üstün gösterdiği eser hangisidir?",
-       "b": "Muhakemetü'l-Lügateyn"
+       "b": "Muhakemetü'l-Lügateyn",
+       "l": "Türkçe ile Farsça",
+       "k": "Muhakeme = yargılama, lügateyn = iki dil. Davayı Türkçe kazanır.",
+       "a": "Muhakemetü'l-Lügateyn",
+       "o": [
+        "Mecalisü'n-Nefais",
+        "Divanü Lügati't-Türk",
+        "Garipname"
+       ],
+       "p": "eser"
       },
       {
        "id": "ed-gecis-24",
        "f": "Ali Şir Nevai'nin Çağatay tezkiresi hangisidir?",
-       "b": "Mecalisü'n-Nefais"
+       "b": "Mecalisü'n-Nefais",
+       "l": "Nevai'nin tezkiresi",
+       "k": "Mecalis = meclisler: şairler meclis meclis anlatılır.",
+       "a": "Mecalisü'n-Nefais",
+       "o": [
+        "Muhakemetü'l-Lügateyn",
+        "Muhabbetname",
+        "Kısasü'l-Enbiya"
+       ],
+       "p": "eser"
       },
       {
        "id": "ed-gecis-25",
        "f": "Ali Şir Nevai'nin beş mesnevilik eserine ne denir?",
-       "b": "Hamse"
+       "b": "Hamse",
+       "l": "Beş mesnevi",
+       "k": "Hamse = beş.",
+       "a": "Hamse",
+       "o": [
+        "Divan",
+        "Tezkire",
+        "Külliyat"
+       ],
+       "w": [
+        "Siyasetname",
+        "Seyahatname",
+        "Münşeat",
+        "Surname"
+       ]
       },
       {
        "id": "ed-gecis-26",
        "f": "Kutadgu Bilig kaç beyitten oluşur?",
-       "b": "Yaklaşık 6645 beyit."
+       "b": "Yaklaşık 6645 beyit.",
+       "l": "Beyit sayısı",
+       "k": "66 ile başlar, 45 ile biter: 6645.",
+       "a": "6645",
+       "o": [
+        "10.613",
+        "4431",
+        "8240"
+       ],
+       "w": [
+        "5312",
+        "2875",
+        "7520",
+        "9108"
+       ],
+       "q": "Kutadgu Bilig yaklaşık kaç beyitten oluşur?"
       },
       {
        "id": "ed-gecis-27",
        "f": "Kutadgu Bilig'in nüshaları hangileridir?",
-       "b": "Viyana (Herat) nüshası Uygur harfli, Fergana ve Kahire (Mısır) nüshaları Arap harflidir."
+       "b": "Viyana (Herat) nüshası Uygur harfli, Fergana ve Kahire (Mısır) nüshaları Arap harflidir.",
+       "l": "Üç nüsha",
+       "k": "Batıya giden Viyana Uygur harfli, öbür ikisi Arap harfli.",
+       "a": "Viyana Uygur, Fergana ve Kahire Arap harfli",
+       "o": [
+        "Fergana Uygur, Viyana ve Kahire Arap harfli",
+        "Kahire Uygur, Viyana ve Fergana Arap harfli",
+        "Viyana Arap, Fergana ve Kahire Uygur harfli"
+       ],
+       "w": [
+        "Fergana Arap, Viyana ve Kahire Uygur harfli",
+        "Kahire Arap, Viyana ve Fergana Uygur harfli"
+       ],
+       "q": "Kutadgu Bilig'in nüshaları hangi harflerle yazılmıştır?"
       },
       {
        "id": "ed-gecis-28",
        "f": "Anadolu'da Türkçeyi resmî dil ilan eden beylik hangisidir ve ne zaman?",
-       "b": "Karamanoğulları; Karamanoğlu Mehmet Bey, 1277."
+       "b": "Karamanoğulları; Karamanoğlu Mehmet Bey, 1277.",
+       "l": "Türkçe resmî dil",
+       "k": "Karamanoğlu Mehmet Bey, 1277: \"Bugünden sonra Türkçe.\"",
+       "a": "Karamanoğulları, 1277",
+       "o": [
+        "Germiyanoğulları, 1277",
+        "Karamanoğulları, 1299",
+        "Osmanoğulları, 1299"
+       ],
+       "w": [
+        "Aydınoğulları, 1277",
+        "Karamanoğulları, 1243",
+        "Candaroğulları, 1299",
+        "Karamanoğulları, 1327"
+       ]
       },
       {
        "id": "ed-gecis-29",
        "f": "13. yüzyılda Türk yazı dili hangi iki kola ayrılmıştır?",
-       "b": "Batı Türkçesi (temeli Eski Anadolu Türkçesi) ve Kuzey-Doğu Türkçesi (Çağatay)."
+       "b": "Batı Türkçesi (temeli Eski Anadolu Türkçesi) ve Kuzey-Doğu Türkçesi (Çağatay).",
+       "l": "İki kol",
+       "k": "Batı kolu Anadolu'ya, Kuzey-Doğu kolu Çağatay'a gider.",
+       "a": "Batı ve Kuzey-Doğu Türkçesi",
+       "o": [
+        "Göktürk ve Uygur Türkçesi",
+        "Batı ve Güney Türkçesi",
+        "Karahanlı ve Harezm Türkçesi"
+       ],
+       "w": [
+        "Azeri ve Osmanlı Türkçesi",
+        "Kuzey ve Güney Türkçesi",
+        "Anadolu ve Rumeli Türkçesi",
+        "Karahanlı ve Uygur Türkçesi"
+       ]
       },
       {
        "id": "ed-gecis-30",
        "f": "Türkçeyi bilinçli olarak savunan Âşık Paşa'nın ünlü eseri hangisidir?",
-       "b": "Garipname (yaklaşık 10.613 beyit; öğretici, tasavvufi mesnevi). Âşık Paşa Kırşehir'de yaşamıştır, sade dil kullanır."
+       "b": "Garipname (yaklaşık 10.613 beyit; öğretici, tasavvufi mesnevi). Âşık Paşa Kırşehir'de yaşamıştır, sade dil kullanır.",
+       "l": "Âşık Paşa",
+       "k": "Türkçe garip kalmıştı, Âşık Paşa Garipname'yle sahip çıktı.",
+       "a": "Garipname",
+       "o": [
+        "Mantıku't-Tayr",
+        "Çarhname",
+        "Muhakemetü'l-Lügateyn"
+       ],
+       "p": "eser"
       },
       {
        "id": "ed-gecis-31",
        "f": "Gülşehri'nin Mantıku't-Tayr'ı nedir?",
-       "b": "Attar'ın aynı adlı eserinin Türkçe çevirisi sayılan, alegorik (sembolik) tasavvufi mesnevidir. Gülşehri'nin Feleknâme adlı eseri de vardır."
+       "b": "Attar'ın aynı adlı eserinin Türkçe çevirisi sayılan, alegorik (sembolik) tasavvufi mesnevidir. Gülşehri'nin Feleknâme adlı eseri de vardır.",
+       "l": "Gülşehri'nin Mantıku't-Tayr'ı",
+       "k": "Kuşlar Simurg'u arar, aslında insan Allah'ı arar.",
+       "a": "Attar'dan çevrilen alegorik tasavvuf mesnevisi",
+       "o": [
+        "Nizami'den çevrilen iki kahramanlı aşk mesnevisi",
+        "Kelile ve Dimne'den çevrilen hayvan masalları",
+        "Dünyanın geçiciliğini anlatan dinî kaside"
+       ],
+       "w": [
+        "Mevlâna'nın oğlunun yazdığı Farsça mesnevi",
+        "Peygamber kıssalarını anlatan mensur eser",
+        "Hükümdara öğüt veren manzum siyasetname",
+        "Çağatay şairlerini tanıtan tezkire"
+       ]
       },
       {
        "id": "ed-gecis-32",
        "f": "Şeyyad Hamza'nın başlıca eserleri nelerdir?",
-       "b": "Yusuf u Züleyha ve Dastan-ı Sultan Mahmud. Hem hece hem aruz ölçüsüyle yazmıştır (13. yy)."
+       "b": "Yusuf u Züleyha ve Dastan-ı Sultan Mahmud. Hem hece hem aruz ölçüsüyle yazmıştır (13. yy).",
+       "l": "Şeyyad Hamza",
+       "k": "Bir aşk (Yusuf u Züleyha), bir sultan (Mahmud).",
+       "a": "Yusuf u Züleyha, Dastan-ı Sultan Mahmud",
+       "o": [
+        "Mantıku't-Tayr, Feleknâme",
+        "İbtidaname, Rebabname",
+        "Garipname, Çarhname"
+       ],
+       "w": [
+        "Muhabbetname, Hüsrev ü Şirin",
+        "Muhakemetü'l-Lügateyn, Mecalisü'n-Nefais",
+        "Kelile ve Dimne, Battalname",
+        "Kısasü'l-Enbiya, Atabetü'l-Hakayık"
+       ]
       },
       {
        "id": "ed-gecis-33",
        "f": "Hoca Dehhani'nin edebiyat tarihindeki yeri nedir?",
-       "b": "13. yüzyıl şairidir; dinî olmayan, aşk temalı şiirler yazmıştır ve Anadolu'da divan tarzı şiirin ilk temsilcilerinden sayılır."
+       "b": "13. yüzyıl şairidir; dinî olmayan, aşk temalı şiirler yazmıştır ve Anadolu'da divan tarzı şiirin ilk temsilcilerinden sayılır.",
+       "l": "Hoca Dehhani",
+       "k": "Herkes tasavvuf yazarken Dehhani aşk ve bahar yazar.",
+       "a": "Din dışı divan şiirinin Anadolu'daki öncüsü olması",
+       "o": [
+        "Babasının ardından Mevlevilik tarikatını kurması",
+        "Sivas'ta kendi devletini kuran bir hükümdar şair olması",
+        "Hurufilik inancını Azeri ağzıyla işlemesi"
+       ],
+       "w": [
+        "Kelile ve Dimne'yi sade nesirle çevirmesi",
+        "Türkçeyi bilinçle savunan Garipname'yi yazması",
+        "Çağatay Türkçesinin en büyük şairi olması",
+        "Attar'ın Mantıku't-Tayr'ını çevirmesi"
+       ]
       },
       {
        "id": "ed-gecis-34",
        "f": "Sultan Veled kimdir ve eserleri nelerdir?",
-       "b": "Mevlâna'nın oğludur; Mevlevilik tarikatını kuran odur. İbtidaname, Rebabname, İntihaname eserleridir; şiirlerinin çoğu Farsçadır."
+       "b": "Mevlâna'nın oğludur; Mevlevilik tarikatını kuran odur. İbtidaname, Rebabname, İntihaname eserleridir; şiirlerinin çoğu Farsçadır.",
+       "l": "Sultan Veled",
+       "k": "Veled = oğul: Mevlâna'nın oğlu, Mevleviliğin kurucusu.",
+       "a": "Mevlâna'nın oğlu; İbtidaname, Rebabname",
+       "o": [
+        "Mevlâna'nın oğlu; Garipname, Çarhname",
+        "Âşık Paşa'nın oğlu; İbtidaname, Rebabname",
+        "Mevlâna'nın hocası; İbtidaname, Rebabname"
+       ],
+       "w": [
+        "Mevlâna'nın torunu; Mantıku't-Tayr, Feleknâme",
+        "Yesevi'nin öğrencisi; İbtidaname, Rebabname",
+        "Mevlâna'nın oğlu; Yusuf u Züleyha, Muhabbetname",
+        "Mevlâna'nın hocası; Garipname, Çarhname"
+       ]
       },
       {
        "id": "ed-gecis-35",
        "f": "Kadı Burhaneddin'in edebiyat ve tarihteki özelliği nedir?",
-       "b": "Sivas'ta devlet kuran hükümdar-şairdir (14. yy); tuyuğ ve gazelleriyle tanınır, divanı vardır."
+       "b": "Sivas'ta devlet kuran hükümdar-şairdir (14. yy); tuyuğ ve gazelleriyle tanınır, divanı vardır.",
+       "l": "Kadı Burhaneddin",
+       "k": "Kadıydı, Sivas'ta tahta çıktı; elinde hem kılıç hem tuyuğ.",
+       "a": "Sivas'ta devlet kuran şair olması",
+       "o": [
+        "Karaman'da Türkçeyi resmî dil ilan etmesi",
+        "Konya'da Mevlevilik tarikatını kurması",
+        "Hurufiliği yayan gezgin şair olması"
+       ],
+       "w": [
+        "Kelile ve Dimne'yi sade nesirle çevirmesi",
+        "Kırşehir'de Garipname'yi yazması",
+        "Çağatay Türkçesinin en büyük şairi olması",
+        "Attar'ın Mantıku't-Tayr'ını çevirmesi"
+       ]
       },
       {
        "id": "ed-gecis-36",
        "f": "Nesimi'nin şiir özellikleri ve ölümü nasıldır?",
-       "b": "Azeri ağzıyla gazel ve tuyuğ yazmıştır; Hurufiliğin etkisindedir. Halep'te derisi yüzülerek öldürülmüştür."
+       "b": "Azeri ağzıyla gazel ve tuyuğ yazmıştır; Hurufiliğin etkisindedir. Halep'te derisi yüzülerek öldürülmüştür.",
+       "l": "Nesimi",
+       "k": "Hurufi inancı canına mal oldu: Halep.",
+       "a": "Hurufi şair, Halep'te derisi yüzülerek öldürüldü",
+       "o": [
+        "Hurufi şair, Bağdat'ta asılarak öldürüldü",
+        "Hükümdar şair, Sivas'ta savaşta öldürüldü",
+        "Mevlevi şair, Halep'te zindanda öldü"
+       ],
+       "w": [
+        "Yesevi dervişi, Halep'te derisi yüzülerek öldürüldü",
+        "Hurufi şair, Tebriz'de sürgünde öldü",
+        "Mevlevi şair, Konya'da derisi yüzülerek öldürüldü",
+        "Hükümdar şair, Halep'te savaşta öldürüldü"
+       ]
       },
       {
        "id": "ed-gecis-37",
        "f": "Ahmed Fakih'in Çarhname'sinin konusu nedir?",
-       "b": "Dünyanın geçiciliğini ve günahtan sakınmayı anlatan, 100 beyitlik dinî-ahlaki bir kasidedir."
+       "b": "Dünyanın geçiciliğini ve günahtan sakınmayı anlatan, 100 beyitlik dinî-ahlaki bir kasidedir.",
+       "l": "Çarhname",
+       "k": "Çarh = felek: dönen dünya geçici, günahtan sakın.",
+       "a": "Dünyanın geçiciliği ve günahtan sakınma",
+       "o": [
+        "Hükümdara verilen adaletli yönetim öğütleri",
+        "Kuşların Simurg'u arayış yolculuğu",
+        "Peygamberlerin hayatı ve kıssaları"
+       ],
+       "w": [
+        "Yusuf ile Züleyha'nın aşk hikâyesi",
+        "Battal Gazi'nin kahramanlıkları",
+        "Türkçenin Farsçadan üstün yönleri",
+        "Mevlevilik yolunun kuralları"
+       ]
       },
       {
        "id": "ed-gecis-38",
        "f": "Battalname, Danişmendname ve Saltukname nedir?",
-       "b": "13-14. yüzyıl Anadolu'sunun, çoğu anonim kahramanlık hikâyeleridir."
+       "b": "13-14. yüzyıl Anadolu'sunun, çoğu anonim kahramanlık hikâyeleridir.",
+       "l": "Battal, Danişmend, Saltuk",
+       "k": "Üç gazi, üç kitap: hepsi kahramanlık.",
+       "a": "Anadolu'nun kahramanlık hikâyeleri",
+       "o": [
+        "Tasavvufi öğüt veren mesneviler",
+        "Çağatay şairlerini tanıtan tezkireler",
+        "Peygamber kıssalarını anlatan eserler"
+       ],
+       "w": [
+        "Hükümdara sunulan siyasetnameler",
+        "Farsçadan çevrilen aşk mesnevileri",
+        "Hayvanların konuştuğu masallar",
+        "İslamiyet öncesi Türk destanları"
+       ]
       },
       {
        "id": "ed-gecis-39",
        "f": "Kul Mesut'un Kelile ve Dimne çevirisi hangi bakımdan önemlidir?",
-       "b": "14. yüzyılda sade nesrin bir örneğidir."
+       "b": "14. yüzyılda sade nesrin bir örneğidir.",
+       "l": "Kelile ve Dimne çevirisi",
+       "k": "Hayvanlar bile sade Türkçe konuşur.",
+       "a": "14. yüzyıl sade nesrinin örneği olması",
+       "o": [
+        "Süslü nesrin Anadolu'daki ilk örneği olması",
+        "Anadolu'daki ilk tasavvufi mesnevi olması",
+        "Hece ölçüsüyle yazılan ilk çeviri olması"
+       ],
+       "w": [
+        "Çağatay Türkçesine yapılan ilk çeviri olması",
+        "Türkçenin ilk sözlüğü sayılması",
+        "Aruzla yazılan ilk siyasetname olması",
+        "Anadolu'da yazılan ilk tezkire olması"
+       ]
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Karahanlılar ve Kutadgu Bilig",
+       "cards": [
+        "ed-gecis-01",
+        "ed-gecis-02",
+        "ed-gecis-03",
+        "ed-gecis-05",
+        "ed-gecis-06",
+        "ed-gecis-07"
+       ]
+      },
+      {
+       "title": "Kutadgu Bilig'in Ayrıntıları",
+       "cards": [
+        "ed-gecis-04",
+        "ed-gecis-08",
+        "ed-gecis-26",
+        "ed-gecis-27"
+       ]
+      },
+      {
+       "title": "Divanü Lügati't-Türk",
+       "cards": [
+        "ed-gecis-09",
+        "ed-gecis-10",
+        "ed-gecis-11",
+        "ed-gecis-12",
+        "ed-gecis-13"
+       ]
+      },
+      {
+       "title": "Atabetü'l-Hakayık ve Divan-ı Hikmet",
+       "cards": [
+        "ed-gecis-14",
+        "ed-gecis-15",
+        "ed-gecis-16",
+        "ed-gecis-17",
+        "ed-gecis-18"
+       ]
+      },
+      {
+       "title": "Harezm ve Çağatay Türkçesi",
+       "cards": [
+        "ed-gecis-19",
+        "ed-gecis-20",
+        "ed-gecis-21",
+        "ed-gecis-22",
+        "ed-gecis-23",
+        "ed-gecis-24",
+        "ed-gecis-25"
+       ]
+      },
+      {
+       "title": "Anadolu'da Türkçe ve Tasavvuf",
+       "cards": [
+        "ed-gecis-28",
+        "ed-gecis-29",
+        "ed-gecis-30",
+        "ed-gecis-31",
+        "ed-gecis-34",
+        "ed-gecis-37"
+       ]
+      },
+      {
+       "title": "Anadolu Şairleri ve Nesir",
+       "cards": [
+        "ed-gecis-33",
+        "ed-gecis-32",
+        "ed-gecis-35",
+        "ed-gecis-36",
+        "ed-gecis-38",
+        "ed-gecis-39"
+       ]
       }
      ]
     },

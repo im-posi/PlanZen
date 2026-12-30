@@ -1080,7 +1080,7 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
       </div>
     </div>
   </section>
-  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 30 Aralık 2026 · 16:10</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.15.0</div></footer>
+  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 30 Aralık 2026 · 23:35</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.16.0</div></footer>
 </main>
 </div>
 
@@ -2556,6 +2556,24 @@ function startBlock(i){
   $("cdDeck").hidden=true;$("cdStudy").hidden=false;$("cdDone").hidden=true;$("cdStudyTitle").textContent=p.blocks[i].title;
   cardTime();blockShow();
 }
+// ---- Yanlış şıklar her gösterimde yeniden seçilir. o = temel 3 yanlış, w = kartın ek yanlışları, p = destenin isim havuzu, x = havuzdan çıkarılacak isim ya da dönem (doğru sayılabilecekler) ----
+let optSeen=null;
+function optPool(c){
+  const d=DECKS.decks.find(x=>x.id===cdDeckId),pool=d&&c.p&&d.pools&&d.pools[c.p],ban=new Set([c.a,...(c.x||[])]),out=new Set([...c.o,...(c.w||[])].filter(n=>!ban.has(n)));
+  if(pool){ // önce kartın kendi dönemi; aday 6'yı bulmazsa sırayla en yakın dönemler
+    const at=id=>d.periods.findIndex(p=>p.id===id),me=d.periods.findIndex(p=>p.cards.includes(c));
+    Object.keys(pool).filter(k=>!ban.has(k)).map(k=>[Math.abs(at(k)-me),pool[k]]).sort((a,b)=>a[0]-b[0]).forEach(([,names])=>{if(out.size<6)names.forEach(n=>{if(!ban.has(n))out.add(n)})});
+  }
+  return [...out];
+}
+function pickOpts(c){ // en az 2 yanlış şık, kartın bir önceki gösteriminde olmayanlardan gelir
+  const key=storeKey+"_sik";
+  if(!optSeen||optSeen.key!==key){let m={};try{m=JSON.parse(localStorage.getItem(key))||{}}catch(_){}optSeen={key,m}}
+  const old=optSeen.m[c.id]||[],all=shuffle(optPool(c)),pick=all.filter(n=>!old.includes(n)).slice(0,2);
+  for(const n of all)if(pick.length<3&&!pick.includes(n))pick.push(n);
+  optSeen.m[c.id]=pick;try{localStorage.setItem(key,JSON.stringify(optSeen.m))}catch(_){}
+  return shuffle([c.a,...pick]);
+}
 function blockShow(){
   const S=cdSess;
   if(!S.queue.length){
@@ -2569,7 +2587,7 @@ function blockShow(){
   $("cdBar").style.width=(S.ph*n+S.done)/(n*3)*100+"%";
   $("fc").hidden=quiz;$("fcHint").hidden=quiz;$("fcActions").hidden=true;$("cdQuiz").hidden=!quiz;
   if(!quiz){$("fc").classList.remove("flipped");cardFaces(c,S.ph===0);return}
-  S.pick=null;S.opts=shuffle([c.a,...c.o]);
+  S.pick=null;S.opts=pickOpts(c);
   $("cdQuiz").innerHTML='<div class="cq-q">'+cardText(c.q||c.f)+'</div>'+S.opts.map((o,k)=>'<button class="cq-o" data-opt="'+k+'"><b>'+"ABCD"[k]+'</b><span>'+safeText(o)+'</span></button>').join("")+'<div class="cq-fb" id="cqFb" aria-live="polite"></div><div class="fc-actions"><button class="btn primary" id="cqNext" hidden>Devam</button></div>';
 }
 function blockRequeue(gap){const S=cdSess,c=S.queue.shift();S.queue.splice(Math.min(gap,S.queue.length),0,c)}
