@@ -672,3 +672,15 @@ Tür: Yeni özellik · Commit: `ca248ef`
 - Şıklı kontrolde yanlış şıklar her gösterimde yeniden seçiliyor, en az ikisi bir öncekinden farklı oluyor
 - Yanlış şıklar kartın kendi döneminden ya da en yakın dönemden geliyor
 - Atabetü'l-Hakayık kartındaki nazım biçimi bilgisi düzeltildi
+
+## 3.17.0 · 30.12.2026 23:59
+
+**Halk Edebiyatı kartları ve şık animasyonu eklendi**
+
+Tür: Yeni özellik · Commit: `e636836`
+
+- Halk Edebiyatı'nın 42 kartı 8 bloğa ayrıldı, kanca ve şıkları yazıldı
+- Şıkka basınca renk dokunulan yerden yayılıyor, harfin yerine tik ya da çarpı çiziliyor
+- Açıklama ve Devam tuşu yumuşak geçişle açılıyor
+- Uzun sorularda sayfa kayıyor, Devam tuşu alttaki menünün arkasında kalmıyor
+- Dadaloğlu'nun dizesi ve 16. yüzyıl halk şairleri kartlarındaki bilgi düzeltildi
