@@ -684,3 +684,16 @@ Tür: Yeni özellik · Commit: `e636836`
 - Açıklama ve Devam tuşu yumuşak geçişle açılıyor
 - Uzun sorularda sayfa kayıyor, Devam tuşu alttaki menünün arkasında kalmıyor
 - Dadaloğlu'nun dizesi ve 16. yüzyıl halk şairleri kartlarındaki bilgi düzeltildi
+
+## 3.18.0 · 31.12.2026 00:23
+
+**Divan Edebiyatı kartları eklendi, çevrimdışı mod düzeltildi**
+
+Tür: Yeni özellik · Commit: `0fbab2a`
+
+- Divan Edebiyatı'nın 63 kartı 12 bloğa ayrıldı, kanca ve şıkları yazıldı
+- Sünbülzade Vehbi, Surname ve ilk tezkire kartlarındaki bilgiler düzeltildi
+- İnternet yokken uygulama boş sayfayla değil, cihazdaki son hesapla açılıyor
+- İnternetsiz yapılan her değişiklik anında işaretleniyor, bağlantı gelince bulutla birleşiyor
+- Gönderim sırasında yapılan değişiklikler de kaybolmuyor
+- Hafıza kartları önceden indiriliyor, internetsiz de açılıyor
