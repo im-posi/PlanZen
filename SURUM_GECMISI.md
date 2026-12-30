@@ -649,3 +649,15 @@ Tür: Düzeltme / küçük · Commit: `9f862ad`
 
 - Anahtar yavaşça sürüklenirken güneş ayın arkasında kalıyor, ortada tam tutulma oluyor, sonra hilal beliriyor
 - Yazılar ve anahtarın rengi de parmağı izliyor
+
+## 3.15.0 · 30.12.2026 16:11
+
+**Hafıza kartlarına öğrenme sistemi eklendi**
+
+Tür: Yeni özellik · Commit: `948f1b3`
+
+- Kartlar konu bloklarına ayrılıyor, her blok Öğren, şıklı Kontrol ve şıksız Hatırla aşamalarıyla ilerliyor
+- İlk olarak İslamiyet Öncesi Türk Edebiyatı'nın 26 kartına kanca ve şıklar yazıldı, diğer konular sırayla eklenecek
+- Her kartın kaçıncı denemede bilindiği sayılıyor ve kartın kaydında kalıyor
+- Sayaç duruyorsa kart çalışınca başlıyor, süre kartın dersine yazılıyor
+- Çalışılan ve zorlanılan kartlar günlük özette görünüyor
