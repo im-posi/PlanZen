@@ -60,6 +60,17 @@
       "Garipname",
       "Mantıku't-Tayr",
       "Çarhname"
+     ],
+     "halk": [
+      "Risaletü'n-Nushiyye",
+      "Makalat",
+      "Budalaname",
+      "Mevlid",
+      "Müzekki'n-Nüfus",
+      "Dehname",
+      "Mesnevi",
+      "Fihi Ma Fih",
+      "Divan-ı Kebir"
      ]
     },
     "yazar": {
@@ -81,6 +92,39 @@
       "Nesimi",
       "Ahmed Fakih",
       "Kul Mesut"
+     ],
+     "halk": [
+      "Karacaoğlan",
+      "Pir Sultan Abdal",
+      "Köroğlu",
+      "Dadaloğlu",
+      "Âşık Veysel",
+      "Dertli",
+      "Seyrani",
+      "Gevheri",
+      "Âşık Ömer",
+      "Yunus Emre",
+      "Kaygusuz Abdal",
+      "Hacı Bektaş-ı Veli",
+      "Hatayi",
+      "Eşrefoğlu Rumi",
+      "Niyazi Mısri",
+      "Süleyman Çelebi"
+     ]
+    },
+    "halktur": {
+     "halk": [
+      "İlahi",
+      "Nefes",
+      "Nutuk",
+      "Devriye",
+      "Şathiye",
+      "Koşma",
+      "Semai",
+      "Varsağı",
+      "Mani",
+      "Türkü",
+      "Ninni"
      ]
     }
    },
@@ -1386,212 +1430,882 @@
       {
        "id": "ed-halk-01",
        "f": "Halk edebiyatı hangi üç koldan oluşur?",
-       "b": "Âşık (saz şairleri) edebiyatı, tekke (tasavvuf) edebiyatı ve anonim halk edebiyatı."
+       "b": "Âşık (saz şairleri) edebiyatı, tekke (tasavvuf) edebiyatı ve anonim halk edebiyatı.",
+       "l": "Üç kol",
+       "k": "Saz çalan âşık, dergâhtaki derviş, adı unutulan halk.",
+       "a": "Âşık, tekke ve anonim",
+       "o": [
+        "Âşık, divan ve anonim",
+        "Tekke, divan ve âşık",
+        "Anonim, tekke ve divan"
+       ],
+       "w": [
+        "Sözlü, yazılı ve tekke",
+        "Âşık, saray ve tekke",
+        "Anonim, saray ve âşık",
+        "Destan, masal ve fıkra"
+       ]
       },
       {
        "id": "ed-halk-02",
        "f": "Halk şiirinin ölçüsü ve nazım birimi nedir?",
-       "b": "Hece ölçüsü; nazım birimi dörtlüktür."
+       "b": "Hece ölçüsü; nazım birimi dörtlüktür.",
+       "l": "Ölçü ve birim",
+       "k": "Halk parmakla sayar: hece. Dört dize bir nefes: dörtlük.",
+       "a": "Hece ölçüsü, dörtlük",
+       "o": [
+        "Aruz ölçüsü, beyit",
+        "Hece ölçüsü, beyit",
+        "Aruz ölçüsü, dörtlük"
+       ],
+       "w": [
+        "Serbest ölçü, dörtlük",
+        "Aruz ölçüsü, bent",
+        "Hece ölçüsü, bent",
+        "Serbest ölçü, beyit"
+       ]
       },
       {
        "id": "ed-halk-03",
        "f": "Anonim halk şiiri türleri nelerdir?",
-       "b": "Mani, türkü, ninni, ağıt, bilmece, tekerleme, atasözü ve deyim."
+       "b": "Mani, türkü, ninni, ağıt, bilmece, tekerleme, atasözü ve deyim.",
+       "l": "Anonim türler",
+       "k": "Beşikte ninni, düğünde türkü, ölümde ağıt: söyleyeni belli değil.",
+       "a": "Mani, türkü, ninni, ağıt",
+       "o": [
+        "Koşma, semai, varsağı, destan",
+        "İlahi, nefes, nutuk, devriye",
+        "Gazel, kaside, rubai, şarkı"
+       ],
+       "w": [
+        "Mani, koşma, gazel, ninni",
+        "Türkü, nefes, kaside, ağıt",
+        "Güzelleme, koçaklama, taşlama",
+        "Tuyuğ, şarkı, murabba, gazel"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca anonim halk şiiri türleri vardır?"
       },
       {
        "id": "ed-halk-04",
        "f": "Mani nedir?",
-       "b": "Yedi heceli, dört dizeli, genellikle aaba uyaklı anonim halk şiiri türüdür."
+       "b": "Yedi heceli, dört dizeli, genellikle aaba uyaklı anonim halk şiiri türüdür.",
+       "l": "Mani",
+       "k": "Yedi hece, dört dize; üçüncü dize boşta: aaba.",
+       "a": "7 heceli, dört dizeli, aaba uyaklı şiir",
+       "o": [
+        "11 heceli, dörtlüklü, abab uyaklı şiir",
+        "8 heceli, dört dizeli, aaba uyaklı şiir",
+        "7 heceli, beyitli, aa uyaklı şiir"
+       ],
+       "w": [
+        "8 heceli, dörtlüklü, abab uyaklı şiir",
+        "11 heceli, dört dizeli, aaba uyaklı şiir",
+        "8 heceli, beyitli, aa uyaklı şiir"
+       ]
       },
       {
        "id": "ed-halk-05",
        "f": "Koşma ölçüsü ve uyak düzeni nedir?",
-       "b": "Genellikle 11'li hece; abab, cccb, dddb uyak düzeni."
+       "b": "Genellikle 11'li hece; abab, cccb, dddb uyak düzeni.",
+       "l": "Koşma",
+       "k": "Koşma uzun koşar: 11 hece. Her dörtlük ilkinin uyağına döner.",
+       "a": "11'li hece; abab, cccb, dddb",
+       "o": [
+        "8'li hece; abab, cccb, dddb",
+        "7'li hece; aaba, ccdc, eefe",
+        "11'li hece; aa, ba, ca, da"
+       ],
+       "w": [
+        "Aruz ölçüsü; aa, ba, ca, da",
+        "11'li hece; aabb, ccdd, eeff",
+        "8'li hece; aa, ba, ca, da",
+        "7'li hece; abab, cccb, dddb"
+       ]
       },
       {
        "id": "ed-halk-06",
        "f": "Semai'nin özelliği nedir?",
-       "b": "8'li hece ölçüsüyle yazılır; uyak düzeni koşmadaki gibidir."
+       "b": "8'li hece ölçüsüyle yazılır; uyak düzeni koşmadaki gibidir.",
+       "l": "Semai",
+       "k": "Semai, koşmanın kısa boylu kardeşi: 11 değil 8.",
+       "a": "8'li hece, koşma gibi uyaklanması",
+       "o": [
+        "11'li hece, koşma gibi uyaklanması",
+        "7'li hece, mani gibi uyaklanması",
+        "8'li hece, mani gibi uyaklanması"
+       ],
+       "w": [
+        "11'li hece, mani gibi uyaklanması",
+        "7'li hece, koşma gibi uyaklanması",
+        "8'li hece, gazel gibi uyaklanması",
+        "14'lü hece, koşma gibi uyaklanması"
+       ]
       },
       {
        "id": "ed-halk-07",
        "f": "Varsağı'nın özelliği nedir?",
-       "b": "Yörük ve Türkmen ağzıyla söylenen, 8'li hece ölçülü, coşkulu şiirdir."
+       "b": "Yörük ve Türkmen ağzıyla söylenen, 8'li hece ölçülü, coşkulu şiirdir.",
+       "l": "Varsağı",
+       "k": "Toroslardan bir \"Bre hey!\": Varsak Türkmenlerinin sesi.",
+       "a": "8'li hece, Yörük ağzı, coşkulu söyleyiş",
+       "o": [
+        "11'li hece, Yörük ağzı, hüzünlü söyleyiş",
+        "8'li hece, Bektaşi tekkesi, dinî söyleyiş",
+        "7'li hece, İstanbul ağzı, neşeli söyleyiş"
+       ],
+       "w": [
+        "8'li hece, İstanbul ağzı, alaycı söyleyiş",
+        "11'li hece, Bektaşi tekkesi, coşkulu söyleyiş",
+        "7'li hece, Yörük ağzı, öğütlü söyleyiş",
+        "Aruz ölçüsü, saray dili, ağır söyleyiş"
+       ]
       },
       {
        "id": "ed-halk-08",
        "f": "Koşmanın konularına göre türleri nelerdir?",
-       "b": "Güzelleme (aşk, doğa), koçaklama (yiğitlik, savaş), taşlama (yergi) ve ağıt (ölüm)."
+       "b": "Güzelleme (aşk, doğa), koçaklama (yiğitlik, savaş), taşlama (yergi) ve ağıt (ölüm).",
+       "l": "Koşmanın türleri",
+       "k": "Güzeli öv, koçağı coştur, kötüyü taşla, ölene ağla.",
+       "a": "Güzelleme, koçaklama, taşlama, ağıt",
+       "o": [
+        "Semai, varsağı, destan, mani",
+        "İlahi, nefes, nutuk, devriye",
+        "Türkü, ninni, bilmece, tekerleme"
+       ],
+       "w": [
+        "Güzelleme, mersiye, hicviye, methiye",
+        "Koçaklama, semai, nefes, mani",
+        "Taşlama, kaside, ilahi, türkü",
+        "Ağıt, varsağı, destan, şathiye"
+       ]
       },
       {
        "id": "ed-halk-09",
        "f": "Âşık edebiyatında ustalık dereceleri nelerdir?",
-       "b": "Çırak, kalfa, usta"
+       "b": "Çırak, kalfa, usta",
+       "l": "Ustalık dereceleri",
+       "k": "Zanaat gibi: çırak girer, usta çıkar.",
+       "a": "Çırak, kalfa, usta",
+       "o": [
+        "Derviş, mürit, şeyh",
+        "Acemi, çırak, usta",
+        "Ozan, âşık, pir"
+       ],
+       "w": [
+        "Çırak, usta, pir",
+        "Talip, derviş, dede",
+        "Kalfa, ozan, usta",
+        "Çırak, âşık, şeyh"
+       ]
       },
       {
        "id": "ed-halk-10",
        "f": "Âşık edebiyatında iki âşığın karşılıklı doğaçlama şiir söyleyerek yarışmasına ne denir?",
-       "b": "Atışma (karşılaşma)"
+       "b": "Atışma (karşılaşma)",
+       "l": "Atışma",
+       "k": "İki âşık sazla söz atar, susan kaybeder.",
+       "a": "Atışma",
+       "o": [
+        "Taşlama",
+        "Koçaklama",
+        "Muhavere"
+       ],
+       "w": [
+        "Muamma",
+        "Tekerleme",
+        "Fasıl",
+        "Mukaddime"
+       ]
       },
       {
        "id": "ed-halk-11",
        "f": "Karacaoğlan hangi yüzyılda yaşamış bir halk şairidir ve şiirlerinin teması nedir?",
-       "b": "17. yüzyıl; aşk ve doğa. Toros Yörüklerindendir; dili sadedir."
+       "b": "17. yüzyıl; aşk ve doğa. Toros Yörüklerindendir; dili sadedir.",
+       "l": "Karacaoğlan",
+       "k": "Toroslarda gezer, güzele de dağa da türkü yakar.",
+       "a": "17. yüzyıl, aşk ve doğa",
+       "o": [
+        "16. yüzyıl, aşk ve doğa",
+        "17. yüzyıl, yiğitlik ve savaş",
+        "19. yüzyıl, toplumsal yergi"
+       ],
+       "w": [
+        "16. yüzyıl, Alevi-Bektaşi inancı",
+        "19. yüzyıl, aşk ve doğa",
+        "17. yüzyıl, tasavvuf ve öğüt",
+        "13. yüzyıl, insan sevgisi"
+       ]
       },
       {
        "id": "ed-halk-12",
        "f": "Pir Sultan Abdal hangi yüzyılda yaşamıştır ve nasıl ölmüştür?",
-       "b": "16. yüzyıl; Alevi-Bektaşi halk şairidir, Sivas Valisi Hızır Paşa tarafından idam edilmiştir."
+       "b": "16. yüzyıl; Alevi-Bektaşi halk şairidir, Sivas Valisi Hızır Paşa tarafından idam edilmiştir.",
+       "l": "Pir Sultan Abdal",
+       "k": "Sivas'ta darağacı: Hızır Paşa'nın emri, 16. yüzyıl.",
+       "a": "16. yüzyıl, Hızır Paşa idam ettirdi",
+       "o": [
+        "17. yüzyıl, Hızır Paşa idam ettirdi",
+        "16. yüzyıl, Halep'te derisi yüzüldü",
+        "14. yüzyıl, Halep'te derisi yüzüldü"
+       ],
+       "w": [
+        "16. yüzyıl, Çaldıran'da savaşta öldü",
+        "19. yüzyıl, sürgünde hastalıktan öldü",
+        "17. yüzyıl, sürgünde hastalıktan öldü",
+        "13. yüzyıl, dergâhında eceliyle öldü"
+       ]
       },
       {
        "id": "ed-halk-13",
        "f": "Köroğlu'nun şiirlerinde öne çıkan tür nedir?",
-       "b": "Koçaklama"
+       "b": "Koçaklama",
+       "l": "Köroğlu",
+       "k": "Bolu Beyi'ne kafa tutan yiğit, yiğitlik şiiri söyler.",
+       "a": "Koçaklama",
+       "o": [
+        "Güzelleme",
+        "Taşlama",
+        "Ağıt"
+       ],
+       "w": [
+        "Ninni",
+        "İlahi",
+        "Nefes",
+        "Mani"
+       ]
       },
       {
        "id": "ed-halk-14",
        "f": "Dadaloğlu'nun ünlü dizesi nedir ve hangi boydandır?",
-       "b": "\"Kalktı göç eylendi Avşar elinden\"; Avşar boyundandır (19. yy)."
+       "b": "\"Kalktı göç eyledi Avşar elleri\"; Avşar boyundandır (19. yy).",
+       "l": "Dadaloğlu",
+       "k": "Göçen Avşar, anlatan Dadaloğlu.",
+       "a": "Dadaloğlu",
+       "o": [
+        "Karacaoğlan",
+        "Köroğlu",
+        "Seyrani"
+       ],
+       "p": "yazar",
+       "q": "\"Kalktı göç eyledi Avşar elleri\" dizesi hangi şaire aittir?"
       },
       {
        "id": "ed-halk-15",
        "f": "19. yüzyıl âşık edebiyatının önemli şairleri kimlerdir?",
-       "b": "Dertli, Ruhsati, Bayburtlu Zihni, Erzurumlu Emrah, Seyrani, Dadaloğlu"
+       "b": "Dertli, Ruhsati, Bayburtlu Zihni, Erzurumlu Emrah, Seyrani, Dadaloğlu",
+       "l": "19. yüzyıl âşıkları",
+       "k": "Dertli yüzyıl: Dertli, Seyrani, Emrah, Ruhsati, Zihni.",
+       "a": "Dertli, Seyrani, Erzurumlu Emrah",
+       "o": [
+        "Karacaoğlan, Âşık Ömer, Gevheri",
+        "Köroğlu, Pir Sultan Abdal, Kul Himmet",
+        "Yunus Emre, Kaygusuz Abdal, Hatayi"
+       ],
+       "w": [
+        "Karacaoğlan, Dertli, Gevheri",
+        "Köroğlu, Seyrani, Âşık Ömer",
+        "Kul Himmet, Ruhsati, Gevheri",
+        "Pir Sultan Abdal, Emrah, Karacaoğlan"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca 19. yüzyıl âşıkları vardır?"
       },
       {
        "id": "ed-halk-16",
        "f": "Âşık Veysel nerelidir ve eserlerinden bazıları nelerdir?",
-       "b": "Sivas Şarkışla (Sivrialan köyü); gözleri görmeyen bir âşıktır. Uzun İnce Bir Yoldayım, Kara Toprak, Dostlar Beni Hatırlasın şiirleri ünlüdür."
+       "b": "Sivas Şarkışla (Sivrialan köyü); gözleri görmeyen bir âşıktır. Uzun İnce Bir Yoldayım, Kara Toprak, Dostlar Beni Hatırlasın şiirleri ünlüdür.",
+       "l": "Âşık Veysel",
+       "k": "Gözü görmez, sadık yâri kara toprak: Sivas Şarkışla.",
+       "a": "Sivas Şarkışla, Kara Toprak",
+       "o": [
+        "Sivas Şarkışla, Kalktı Göç Eyledi",
+        "Kayseri Develi, Kara Toprak",
+        "Toroslar, Uzun İnce Bir Yoldayım"
+       ],
+       "w": [
+        "Kars, Dostlar Beni Hatırlasın",
+        "Erzurum, Uzun İnce Bir Yoldayım",
+        "Bayburt, Kara Toprak",
+        "Sivas Şarkışla, İncecikten Bir Kar"
+       ],
+       "q": "Âşık Veysel'in memleketi ve bir şiiri hangisinde doğru verilmiştir?"
       },
       {
        "id": "ed-halk-17",
        "f": "Dede Korkut Hikâyeleri hangi topluluğun sözlü geleneğine dayanır ve kaç boydan oluşur?",
-       "b": "Oğuz Türkleri; Dresden nüshasında 12 boy ve bir önsöz bulunur."
+       "b": "Oğuz Türkleri; Dresden nüshasında 12 boy ve bir önsöz bulunur.",
+       "l": "Dede Korkut",
+       "k": "Oğuz'un dedesi, Dresden'de 12 boy anlatır.",
+       "a": "Oğuz Türkleri, 12 boy",
+       "o": [
+        "Oğuz Türkleri, 6 boy",
+        "Kırgız Türkleri, 12 boy",
+        "Uygur Türkleri, 6 boy"
+       ],
+       "w": [
+        "Kıpçak Türkleri, 12 boy",
+        "Oğuz Türkleri, 24 boy",
+        "Uygur Türkleri, 12 boy",
+        "Kırgız Türkleri, 24 boy"
+       ],
+       "q": "Dede Korkut Hikâyeleri hangi topluluğa dayanır ve Dresden nüshasında kaç boy vardır?"
       },
       {
        "id": "ed-halk-18",
        "f": "Dede Korkut Hikâyeleri'nde hangi kahraman Tepegöz'ü öldürür?",
-       "b": "Basat"
+       "b": "Basat",
+       "l": "Tepegöz'ü öldüren",
+       "k": "Basat, Tepegöz'ün gözüne basar.",
+       "a": "Basat",
+       "o": [
+        "Bamsı Beyrek",
+        "Deli Dumrul",
+        "Boğaç Han"
+       ],
+       "w": [
+        "Salur Kazan",
+        "Uruz",
+        "Kan Turalı",
+        "Segrek"
+       ]
       },
       {
        "id": "ed-halk-19",
        "f": "Halk hikâyelerine örnek veriniz.",
-       "b": "Kerem ile Aslı, Âşık Garip, Köroğlu, Tahir ile Zühre, Emrah ile Selvihan, Ferhat ile Şirin."
+       "b": "Kerem ile Aslı, Âşık Garip, Köroğlu, Tahir ile Zühre, Emrah ile Selvihan, Ferhat ile Şirin.",
+       "l": "Halk hikâyeleri",
+       "k": "Adında \"ile\" varsa çoğu kez iki âşık, bir halk hikâyesi.",
+       "a": "Kerem ile Aslı, Âşık Garip",
+       "o": [
+        "Alp Er Tunga, Ergenekon",
+        "Garipname, Mantıku't-Tayr",
+        "Risaletü'n-Nushiyye, Makalat"
+       ],
+       "w": [
+        "Kutadgu Bilig, Divan-ı Hikmet",
+        "Türeyiş, Göç",
+        "Altun Yaruk, Sekiz Yükmek",
+        "Mesnevi, Divan-ı Kebir"
+       ],
+       "q": "Aşağıdakilerin hangisinde halk hikâyeleri verilmiştir?"
       },
       {
        "id": "ed-halk-20",
        "f": "Halk hikâyeleri hangi biçimde anlatılır?",
-       "b": "Nazım ve nesir karışıktır; anlatıcı saz eşliğinde şiirleri okur, olayları düz yazıyla anlatır."
+       "b": "Nazım ve nesir karışıktır; anlatıcı saz eşliğinde şiirleri okur, olayları düz yazıyla anlatır.",
+       "l": "Anlatım biçimi",
+       "k": "Olayı düz anlatır, duyguyu sazla söyler.",
+       "a": "Nazım ve nesir karışık, saz eşliğinde",
+       "o": [
+        "Yalnız nazımla, saz eşliğinde",
+        "Yalnız nesirle, taklitler yaparak",
+        "Nazım ve nesir karışık, perde arkasından"
+       ],
+       "w": [
+        "Yalnız nazımla, aruz ölçüsüyle",
+        "Yalnız nesirle, sahnede karşılıklı",
+        "Nazım ve nesir karışık, aruz ölçüsüyle",
+        "Yalnız nesirle, ney eşliğinde"
+       ]
       },
       {
        "id": "ed-halk-21",
        "f": "Masalların başlangıcındaki kalıplaşmış sözlere ne denir?",
-       "b": "Tekerleme (Bir varmış, bir yokmuş...)"
+       "b": "Tekerleme (Bir varmış, bir yokmuş...)",
+       "l": "Masal başı",
+       "k": "\"Bir varmış bir yokmuş\" yuvarlanır gider: tekerleme.",
+       "a": "Tekerleme",
+       "o": [
+        "Mukaddime",
+        "Muhavere",
+        "Bilmece"
+       ],
+       "w": [
+        "Mani",
+        "Ninni",
+        "Atasözü",
+        "Fasıl"
+       ]
       },
       {
        "id": "ed-halk-22",
        "f": "Nasreddin Hoca fıkraları hangi edebiyat kolunun ürünüdür?",
-       "b": "Anonim halk edebiyatının fıkra türü"
+       "b": "Anonim halk edebiyatının fıkra türü",
+       "l": "Nasreddin Hoca",
+       "k": "Fıkranın Hocası var, yazarı yok: anonim.",
+       "a": "Anonim halk edebiyatı, fıkra",
+       "o": [
+        "Âşık edebiyatı, taşlama",
+        "Tekke edebiyatı, şathiye",
+        "Anonim halk edebiyatı, masal"
+       ],
+       "w": [
+        "Divan edebiyatı, hicviye",
+        "Tekke edebiyatı, fıkra",
+        "Âşık edebiyatı, fıkra",
+        "Anonim halk edebiyatı, efsane"
+       ],
+       "q": "Nasreddin Hoca fıkraları hangi kolun ve türün ürünüdür?"
       },
       {
        "id": "ed-halk-23",
        "f": "Tekke edebiyatında Allah'ı övmek için yazılan, hece ölçülü dinî şiire ne denir?",
-       "b": "İlahi"
+       "b": "İlahi",
+       "l": "İlahi",
+       "k": "İlah'a söylenen: ilahi.",
+       "a": "İlahi",
+       "o": [
+        "Nutuk",
+        "Devriye",
+        "Şathiye"
+       ],
+       "p": "halktur",
+       "x": [
+        "Nefes"
+       ]
       },
       {
        "id": "ed-halk-24",
        "f": "Bektaşi tekkelerinde söylenen tasavvufi şiire ne denir?",
-       "b": "Nefes"
+       "b": "Nefes",
+       "l": "Nefes",
+       "k": "Her tekke ilahi okur, Bektaşi nefes verir.",
+       "a": "Nefes",
+       "o": [
+        "Nutuk",
+        "Semai",
+        "Varsağı"
+       ],
+       "p": "halktur",
+       "x": [
+        "İlahi",
+        "Devriye",
+        "Şathiye"
+       ]
       },
       {
        "id": "ed-halk-25",
        "f": "Yunus Emre kime bağlı bir dervişti?",
-       "b": "Tapduk Emre"
+       "b": "Tapduk Emre",
+       "l": "Yunus'un şeyhi",
+       "k": "Yunus, Tapduk'un kapısına eğri odun getirmez.",
+       "a": "Tapduk Emre",
+       "o": [
+        "Ahmet Yesevi",
+        "Kaygusuz Abdal",
+        "Süleyman Çelebi"
+       ],
+       "p": "yazar",
+       "x": [
+        "Yunus Emre",
+        "Hacı Bektaş-ı Veli"
+       ]
       },
       {
        "id": "ed-halk-26",
        "f": "Yunus Emre'nin iki ana eseri hangileridir?",
-       "b": "Divan ve Risaletü'n-Nushiyye (mesnevi)"
+       "b": "Divan ve Risaletü'n-Nushiyye (mesnevi)",
+       "l": "Yunus'un eserleri",
+       "k": "Bir divan, bir öğüt kitabı: Nushiyye = nasihat.",
+       "a": "Divan ve Risaletü'n-Nushiyye",
+       "o": [
+        "Divan ve Makalat",
+        "Mesnevi ve Divan-ı Kebir",
+        "Divan-ı Hikmet ve Risaletü'n-Nushiyye"
+       ],
+       "w": [
+        "Divan ve Müzekki'n-Nüfus",
+        "Mevlid ve Risaletü'n-Nushiyye",
+        "Budalaname ve Dehname",
+        "Garipname ve Divan"
+       ]
       },
       {
        "id": "ed-halk-27",
        "f": "Yunus Emre şiirlerinin temel özellikleri nelerdir?",
-       "b": "Sade Türkçe, hece ölçüsü, Tanrı ve insan sevgisi, hoşgörü. \"Yaratılanı hoş gör Yaratan'dan ötürü\""
+       "b": "Sade Türkçe, hece ölçüsü, Tanrı ve insan sevgisi, hoşgörü. \"Yaratılanı hoş gör Yaratan'dan ötürü\"",
+       "l": "Yunus'un şiiri",
+       "k": "Köylü de anlar: sade dil, hece, sevgi.",
+       "a": "Sade Türkçe, hece, insan sevgisi",
+       "o": [
+        "Ağır Farsça, aruz, saray övgüsü",
+        "Sade Türkçe, hece, savaş ve yiğitlik",
+        "Ağır Türkçe, aruz, padişah övgüsü"
+       ],
+       "w": [
+        "Sade Türkçe, aruz, toplumsal yergi",
+        "Arapça, hece, peygamber kıssaları",
+        "Farsça, aruz, insan sevgisi",
+        "Ağır Türkçe, hece, savaş ve yiğitlik"
+       ]
       },
       {
        "id": "ed-halk-28",
        "f": "Hacı Bektaş-ı Veli hangi tarikatın kurucusudur ve ünlü eseri nedir?",
-       "b": "Bektaşiliğin kurucusudur; ünlü eseri Makalat'tır."
+       "b": "Bektaşiliğin kurucusudur; ünlü eseri Makalat'tır.",
+       "l": "Hacı Bektaş-ı Veli",
+       "k": "Adı tarikatında, sözü (makale) Makalat'ta.",
+       "a": "Bektaşilik, Makalat",
+       "o": [
+        "Mevlevilik, Makalat",
+        "Bektaşilik, Budalaname",
+        "Yesevilik, Divan-ı Hikmet"
+       ],
+       "w": [
+        "Mevlevilik, Mesnevi",
+        "Bektaşilik, Dehname",
+        "Halvetilik, Makalat",
+        "Bektaşilik, Garipname"
+       ]
       },
       {
        "id": "ed-halk-29",
        "f": "Mevlâna'nın başlıca eserleri nelerdir ve hangi dilde yazılmıştır?",
-       "b": "Mesnevi, Divan-ı Kebir, Fihi Ma Fih; Farsça yazılmıştır. Mevlevilik tarikatı onun adıyla anılır."
+       "b": "Mesnevi, Divan-ı Kebir, Fihi Ma Fih; Farsça yazılmıştır. Mevlevilik tarikatı onun adıyla anılır.",
+       "l": "Mevlâna",
+       "k": "Konya'da yaşadı ama Farsça yazdı.",
+       "a": "Mesnevi ve Divan-ı Kebir, Farsça",
+       "o": [
+        "Mesnevi ve Divan-ı Kebir, Türkçe",
+        "Makalat ve Fihi Ma Fih, Arapça",
+        "Rebabname ve İbtidaname, Farsça"
+       ],
+       "w": [
+        "Mesnevi ve Divan-ı Hikmet, Türkçe",
+        "Fihi Ma Fih ve Makalat, Farsça",
+        "Mesnevi ve Divan-ı Kebir, Arapça",
+        "Garipname ve Mesnevi, Türkçe"
+       ]
       },
       {
        "id": "ed-halk-30",
        "f": "Kaygusuz Abdal hangi tarikata bağlıdır ve eserlerinden biri nedir?",
-       "b": "Bektaşi; Budalaname"
+       "b": "Bektaşi; Budalaname",
+       "l": "Kaygusuz Abdal",
+       "k": "Kaygısız derviş kendine budala der: Budalaname.",
+       "a": "Bektaşilik, Budalaname",
+       "o": [
+        "Mevlevilik, Budalaname",
+        "Bektaşilik, Makalat",
+        "Bektaşilik, Dehname"
+       ],
+       "w": [
+        "Halvetilik, Budalaname",
+        "Yesevilik, Divan-ı Hikmet",
+        "Mevlevilik, Rebabname",
+        "Bayramilik, Müzekki'n-Nüfus"
+       ]
       },
       {
        "id": "ed-halk-31",
        "f": "Süleyman Çelebi'nin eseri hangisidir?",
-       "b": "Mevlid (Vesiletü'n-Necat), 15. yy, Bursa"
+       "b": "Mevlid (Vesiletü'n-Necat), 15. yy, Bursa",
+       "l": "Süleyman Çelebi",
+       "k": "Kandilde okunan Mevlid, Bursa'dan Süleyman Çelebi'nin.",
+       "a": "Mevlid",
+       "o": [
+        "Makalat",
+        "Müzekki'n-Nüfus",
+        "Garipname"
+       ],
+       "p": "eser",
+       "x": [
+        "Mesnevi"
+       ]
       },
       {
        "id": "ed-halk-32",
        "f": "Karagöz oyununun bölümleri nelerdir?",
-       "b": "Mukaddime (giriş), muhavere (söyleşme), fasıl (asıl oyun) ve bitiş"
+       "b": "Mukaddime (giriş), muhavere (söyleşme), fasıl (asıl oyun) ve bitiş",
+       "l": "Karagöz'ün bölümleri",
+       "k": "Önce perde gazeli, sonra laf dalaşı, en son asıl oyun.",
+       "a": "Mukaddime, muhavere, fasıl, bitiş",
+       "o": [
+        "Muhavere, mukaddime, fasıl, bitiş",
+        "Mukaddime, fasıl, muhavere, bitiş",
+        "Fasıl, muhavere, mukaddime, bitiş"
+       ],
+       "w": [
+        "Mukaddime, muhavere, bitiş, fasıl",
+        "Muhavere, fasıl, mukaddime, bitiş",
+        "Fasıl, mukaddime, muhavere, bitiş",
+        "Bitiş, muhavere, fasıl, mukaddime"
+       ],
+       "q": "Karagöz oyununun bölümleri hangi sırayla gelir?"
       },
       {
        "id": "ed-halk-33",
        "f": "Ortaoyunu'nun başlıca kişileri kimlerdir?",
-       "b": "Kavuklu ve Pişekâr"
+       "b": "Kavuklu ve Pişekâr",
+       "l": "Ortaoyunu kişileri",
+       "k": "Meydanda kavuk takan Kavuklu, oyunu açan Pişekâr.",
+       "a": "Kavuklu ve Pişekâr",
+       "o": [
+        "Karagöz ve Hacivat",
+        "Kavuklu ve Hacivat",
+        "Karagöz ve Pişekâr"
+       ],
+       "w": [
+        "Hacivat ve Pişekâr",
+        "Beberuhi ve Tiryaki",
+        "Kavuklu ve Beberuhi",
+        "Karagöz ve Tiryaki"
+       ],
+       "q": "Ortaoyununun iki ana kişisi kimlerdir?"
       },
       {
        "id": "ed-halk-34",
        "f": "Meddah nedir?",
-       "b": "Tek başına bir hikâyeyi taklitlerle anlatan, geleneksel sahne sanatçısı."
+       "b": "Tek başına bir hikâyeyi taklitlerle anlatan, geleneksel sahne sanatçısı.",
+       "l": "Meddah",
+       "k": "Bir sandalye, bir mendil, bir sopa: bütün oyuncular tek kişi.",
+       "a": "Tek başına taklitlerle hikâye anlatan kişi",
+       "o": [
+        "Perde arkasından tasvir oynatan sanatçı",
+        "Saz eşliğinde doğaçlama şiir söyleyen şair",
+        "Meydanda Pişekâr'la söyleşen baş oyuncu"
+       ],
+       "w": [
+        "Kopuz eşliğinde destan söyleyen ozan",
+        "Tekkede ilahi okuyup zikir yöneten derviş",
+        "Ortaoyununda kadın rolüne çıkan oyuncu",
+        "Sarayda padişaha kaside sunan divan şairi"
+       ]
       },
       {
        "id": "ed-halk-35",
        "f": "Dede Korkut Hikâyeleri'nin iki nüshası hangileridir?",
-       "b": "Dresden nüshası (12 boy ve önsöz) ve Vatikan nüshası (6 boy)."
+       "b": "Dresden nüshası (12 boy ve önsöz) ve Vatikan nüshası (6 boy).",
+       "l": "İki nüsha",
+       "k": "Dresden'de 12, Vatikan'da 6: biri öbürünün yarısı.",
+       "a": "Dresden ve Vatikan",
+       "o": [
+        "Dresden ve Viyana",
+        "Vatikan ve Kahire",
+        "Viyana ve Fergana"
+       ],
+       "w": [
+        "Dresden ve Fergana",
+        "Berlin ve Vatikan",
+        "Paris ve Dresden",
+        "Londra ve Vatikan"
+       ]
       },
       {
        "id": "ed-halk-36",
        "f": "16. yüzyılın başlıca halk şairlerinden bazıları kimlerdir?",
-       "b": "Köroğlu, Pir Sultan Abdal, Kul Himmet, Kuloğlu."
+       "b": "Köroğlu, Pir Sultan Abdal, Kul Himmet, Kul Mehmet.",
+       "l": "16. yüzyıl",
+       "k": "İsyanın yüzyılı: Köroğlu dağda, Pir Sultan darağacında.",
+       "a": "Köroğlu, Pir Sultan Abdal, Kul Himmet",
+       "o": [
+        "Karacaoğlan, Âşık Ömer, Gevheri",
+        "Dertli, Seyrani, Dadaloğlu",
+        "Karacaoğlan, Pir Sultan Abdal, Gevheri"
+       ],
+       "w": [
+        "Köroğlu, Dadaloğlu, Ruhsati",
+        "Âşık Ömer, Kul Himmet, Dertli",
+        "Köroğlu, Pir Sultan Abdal, Âşık Ömer",
+        "Gevheri, Bayburtlu Zihni, Kul Himmet"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca 16. yüzyıl halk şairleri vardır?"
       },
       {
        "id": "ed-halk-37",
        "f": "17. yüzyılın başlıca halk şairleri kimlerdir?",
-       "b": "Karacaoğlan, Âşık Ömer, Gevheri."
+       "b": "Karacaoğlan, Âşık Ömer, Gevheri.",
+       "l": "17. yüzyıl",
+       "k": "Karacaoğlan aşkı, Âşık Ömer ile Gevheri şehri söyler.",
+       "a": "Karacaoğlan, Âşık Ömer, Gevheri",
+       "o": [
+        "Köroğlu, Pir Sultan Abdal, Kul Himmet",
+        "Dertli, Seyrani, Ruhsati",
+        "Karacaoğlan, Dadaloğlu, Dertli"
+       ],
+       "w": [
+        "Köroğlu, Âşık Ömer, Kul Himmet",
+        "Gevheri, Seyrani, Erzurumlu Emrah",
+        "Karacaoğlan, Köroğlu, Dadaloğlu",
+        "Pir Sultan Abdal, Gevheri, Ruhsati"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca 17. yüzyıl halk şairleri vardır?"
       },
       {
        "id": "ed-halk-38",
        "f": "Şah İsmail (Hatayi) hangi gelenekte şiir yazmıştır?",
-       "b": "Alevi-Bektaşi tekke geleneğinde, Hatayi mahlasıyla hece ölçülü şiirler yazmıştır. Eserlerinden biri Dehname'dir."
+       "b": "Alevi-Bektaşi tekke geleneğinde, Hatayi mahlasıyla hece ölçülü şiirler yazmıştır. Eserlerinden biri Dehname'dir.",
+       "l": "Hatayi",
+       "k": "Tahtta Şah İsmail, tekkede Hatayi.",
+       "a": "Alevi-Bektaşi tekke geleneği",
+       "o": [
+        "Mevlevi tekke geleneği",
+        "Âşık edebiyatı geleneği",
+        "Yesevi hikmet geleneği"
+       ],
+       "w": [
+        "Anonim halk şiiri geleneği",
+        "Halveti-Mısri tekke geleneği",
+        "Bayrami tekke geleneği"
+       ]
       },
       {
        "id": "ed-halk-39",
        "f": "Eşrefoğlu Rumi'nin ünlü eseri hangisidir?",
-       "b": "Müzekki'n-Nüfus (15. yy, öğretici tasavvufi eser); aynı zamanda divan sahibi bir tekke şairidir."
+       "b": "Müzekki'n-Nüfus (15. yy, öğretici tasavvufi eser); aynı zamanda divan sahibi bir tekke şairidir.",
+       "l": "Eşrefoğlu Rumi",
+       "k": "Nüfus = nefisler, müzekki = arındıran.",
+       "a": "Müzekki'n-Nüfus",
+       "o": [
+        "Risaletü'n-Nushiyye",
+        "Mevlid",
+        "Makalat"
+       ],
+       "p": "eser",
+       "x": [
+        "Mesnevi"
+       ]
       },
       {
        "id": "ed-halk-40",
        "f": "Niyazi Mısri hangi yüzyıl tekke şairidir?",
-       "b": "17. yüzyıl; tasavvufi şiirleriyle bilinir, divanı vardır."
+       "b": "17. yüzyıl; tasavvufi şiirleriyle bilinir, divanı vardır.",
+       "l": "Niyazi Mısri",
+       "k": "Karacaoğlan'la aynı yüzyıl: 17.",
+       "a": "17. yüzyıl",
+       "o": [
+        "13. yüzyıl",
+        "15. yüzyıl",
+        "16. yüzyıl"
+       ],
+       "w": [
+        "14. yüzyıl",
+        "18. yüzyıl",
+        "19. yüzyıl"
+       ]
       },
       {
        "id": "ed-halk-41",
        "f": "Karagöz oyununun iki ana kişisi kimlerdir?",
-       "b": "Karagöz (halkı temsil eder) ve Hacivat (okumuş, kibar kişiyi temsil eder)."
+       "b": "Karagöz (halkı temsil eder) ve Hacivat (okumuş, kibar kişiyi temsil eder).",
+       "l": "Karagöz'ün kişileri",
+       "k": "Karagöz halktan, Hacivat okumuş.",
+       "a": "Karagöz ve Hacivat",
+       "o": [
+        "Kavuklu ve Pişekâr",
+        "Karagöz ve Pişekâr",
+        "Kavuklu ve Hacivat"
+       ],
+       "w": [
+        "Hacivat ve Pişekâr",
+        "Beberuhi ve Tiryaki",
+        "Karagöz ve Beberuhi",
+        "Hacivat ve Tiryaki"
+       ],
+       "q": "Gölge oyununun iki ana kişisi kimlerdir?"
       },
       {
        "id": "ed-halk-42",
        "f": "Ortaoyununun bölümleri nelerdir?",
-       "b": "Giriş, muhavere (söyleşme), fasıl (asıl oyun) ve bitiş."
+       "b": "Giriş, muhavere (söyleşme), fasıl (asıl oyun) ve bitiş.",
+       "l": "Ortaoyununun bölümleri",
+       "k": "Karagöz'le aynı sıra, yalnız perde yok.",
+       "a": "Giriş, muhavere, fasıl, bitiş",
+       "o": [
+        "Muhavere, giriş, fasıl, bitiş",
+        "Giriş, fasıl, muhavere, bitiş",
+        "Fasıl, giriş, muhavere, bitiş"
+       ],
+       "w": [
+        "Giriş, muhavere, bitiş, fasıl",
+        "Muhavere, fasıl, giriş, bitiş",
+        "Fasıl, muhavere, giriş, bitiş",
+        "Bitiş, muhavere, fasıl, giriş"
+       ],
+       "q": "Ortaoyununun bölümleri hangi sırayla gelir?"
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Halk Şiirinin Temelleri",
+       "cards": [
+        "ed-halk-01",
+        "ed-halk-02",
+        "ed-halk-03",
+        "ed-halk-04",
+        "ed-halk-05"
+       ]
+      },
+      {
+       "title": "Koşma Ailesi ve Âşıklık Geleneği",
+       "cards": [
+        "ed-halk-06",
+        "ed-halk-07",
+        "ed-halk-08",
+        "ed-halk-09",
+        "ed-halk-10"
+       ]
+      },
+      {
+       "title": "Büyük Âşıklar",
+       "cards": [
+        "ed-halk-11",
+        "ed-halk-12",
+        "ed-halk-13",
+        "ed-halk-14"
+       ]
+      },
+      {
+       "title": "Yüzyıllara Göre Âşıklar",
+       "cards": [
+        "ed-halk-36",
+        "ed-halk-37",
+        "ed-halk-15",
+        "ed-halk-16"
+       ]
+      },
+      {
+       "title": "Dede Korkut ve Halk Anlatıları",
+       "cards": [
+        "ed-halk-17",
+        "ed-halk-35",
+        "ed-halk-18",
+        "ed-halk-19",
+        "ed-halk-20",
+        "ed-halk-21",
+        "ed-halk-22"
+       ]
+      },
+      {
+       "title": "Yunus Emre ve Tekke Şiiri",
+       "cards": [
+        "ed-halk-23",
+        "ed-halk-24",
+        "ed-halk-25",
+        "ed-halk-26",
+        "ed-halk-27",
+        "ed-halk-38",
+        "ed-halk-40"
+       ]
+      },
+      {
+       "title": "Tasavvuf Büyükleri ve Eserleri",
+       "cards": [
+        "ed-halk-28",
+        "ed-halk-29",
+        "ed-halk-30",
+        "ed-halk-31",
+        "ed-halk-39"
+       ]
+      },
+      {
+       "title": "Geleneksel Türk Tiyatrosu",
+       "cards": [
+        "ed-halk-32",
+        "ed-halk-41",
+        "ed-halk-42",
+        "ed-halk-33",
+        "ed-halk-34"
+       ]
       }
      ]
     },

@@ -481,11 +481,34 @@ body[data-accent="cosmic"]{--accent:#f39a5c;--pbtn:#dc6a1f}body.light[data-accen
 .cd-tally b{display:block;font-size:22px}.cd-tally span{font-size:11px;color:var(--muted)}
 .cd-hard{display:flex;justify-content:space-between;gap:12px;text-align:left;font-size:13px;padding:9px 2px;border-bottom:1px solid var(--line)}.cd-hard span:last-child{flex:none;color:var(--muted)}
 .cq-q{font-size:19px;font-weight:700;line-height:1.45;margin:18px 2px 14px}
-.cq-o{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:9px 0;padding:13px 14px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--text) 5%,transparent);color:var(--text);font:inherit;font-size:15px;font-weight:600;line-height:1.4;cursor:pointer;transition:background .2s,border-color .2s}
-.cq-o b{flex:none;width:26px;height:26px;display:grid;place-items:center;border-radius:9px;font-size:12px;background:color-mix(in srgb,var(--text) 9%,transparent)}
+.cq-o{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:9px 0;padding:13px 14px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--text) 5%,transparent);color:var(--text);font:inherit;font-size:15px;font-weight:600;line-height:1.4;cursor:pointer;position:relative;overflow:hidden;transition:background .2s,border-color .35s var(--d,0s),opacity .42s}
+.cq-o span{position:relative}.cq-o b{position:relative;flex:none;width:26px;height:26px;display:grid;place-items:center;border-radius:9px;font-size:12px;background:color-mix(in srgb,var(--text) 9%,transparent)}
 .cq-o:disabled{cursor:default}
-.cq-o.ok{border-color:var(--green);background:color-mix(in srgb,var(--green) 18%,transparent)}
-.cq-o.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 18%,transparent)}
+/* Işık yayılması: renk dokunulan yerden (--x) dolar, doğru şık --d kadar sonra yanar. Taban hâl bitmiş görüntüdür, hareket azaltılmışsa animasyonsuz görünür */
+.cq-o.ok{--c:var(--green);border-color:var(--c)}.cq-o.no{--c:var(--danger);border-color:var(--c)}
+.cq-w.done .cq-o:not(.ok):not(.no){opacity:.55}
+.cq-f,.cq-s{position:absolute;inset:0;pointer-events:none}
+.cq-o.ok .cq-f,.cq-o.no .cq-f{background:color-mix(in srgb,var(--c) 22%,transparent);animation:cqFill .62s cubic-bezier(.22,.7,.3,1) var(--d,0s) both}
+.cq-s{opacity:0}.cq-o.ok .cq-s{background:linear-gradient(100deg,transparent 35%,color-mix(in srgb,var(--c) 45%,transparent) 50%,transparent 65%);animation:cqSweep .76s linear var(--d,0s)}
+.cq-o.ok{animation:cqGlow 1.1s ease-in-out var(--d,0s)}
+.cq-o svg{position:absolute;inset:4px;width:18px;height:18px;opacity:0;fill:none;stroke:#10111a;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.cq-o.ok b,.cq-o.no b{background:var(--c);animation:cqMark .42s ease-out calc(var(--d,0s) + .09s) backwards}
+.cq-o.ok u,.cq-o.no u{opacity:0;animation:cqLetter .2s calc(var(--d,0s) + .09s) backwards}
+.cq-o.ok svg,.cq-o.no svg{opacity:1;animation:cqHide .01s calc(var(--d,0s) + .17s) backwards}
+.cq-o path{stroke-dasharray:1}.cq-o.ok path,.cq-o.no path{animation:cqDraw .34s ease-in-out calc(var(--d,0s) + .17s) backwards}
+.cq-o u{text-decoration:none}
+.cq-ex{display:grid;grid-template-rows:0fr;visibility:hidden}.cq-ex>div{overflow:hidden;min-height:0;margin:0 -6px;padding:0 6px}
+.cq-w.done .cq-ex{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .46s cubic-bezier(.5,0,.2,1) calc(var(--d,0s) + .22s)}
+.cq-w.done .cq-fb{animation:cqUp .42s ease-out calc(var(--d,0s) + .34s) backwards}
+.cq-w.done .fc-actions{padding-bottom:12px;animation:cqRise .6s cubic-bezier(.3,1.35,.5,1) calc(var(--d,0s) + .42s) backwards}
+.cq-w{animation:cqIn .24s ease-out}
+@keyframes cqFill{from{clip-path:circle(0 at var(--x,38px) 50%)}to{clip-path:circle(150% at var(--x,38px) 50%)}}
+@keyframes cqSweep{from{opacity:1;transform:translateX(-100%)}to{opacity:1;transform:translateX(100%)}}
+@keyframes cqGlow{50%{box-shadow:0 0 26px color-mix(in srgb,var(--green) 55%,transparent)}}
+@keyframes cqMark{from{background:color-mix(in srgb,var(--text) 9%,transparent)}50%{transform:scale(1.18)}}
+@keyframes cqLetter{from{opacity:1}}@keyframes cqHide{from{opacity:0}}@keyframes cqDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes cqUp{from{opacity:0;transform:translateY(10px)}}@keyframes cqRise{from{opacity:0;transform:translateY(22px) scale(.92)}}@keyframes cqIn{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){.cq-w,.cq-w *{animation:none!important}}
 .cq-fb{margin:14px 2px;font-size:14px;line-height:1.5}.cq-fb strong{display:block;margin-bottom:3px}
 .cd-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
 .cd-row .info{flex:1;min-width:0}.cd-row strong{display:block;font-size:14px}
@@ -1080,7 +1103,7 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
       </div>
     </div>
   </section>
-  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 30 Aralık 2026 · 23:35</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.16.0</div></footer>
+  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 30 Aralık 2026 · 23:58</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.17.0</div></footer>
 </main>
 </div>
 
@@ -2588,7 +2611,7 @@ function blockShow(){
   $("fc").hidden=quiz;$("fcHint").hidden=quiz;$("fcActions").hidden=true;$("cdQuiz").hidden=!quiz;
   if(!quiz){$("fc").classList.remove("flipped");cardFaces(c,S.ph===0);return}
   S.pick=null;S.opts=pickOpts(c);
-  $("cdQuiz").innerHTML='<div class="cq-q">'+cardText(c.q||c.f)+'</div>'+S.opts.map((o,k)=>'<button class="cq-o" data-opt="'+k+'"><b>'+"ABCD"[k]+'</b><span>'+safeText(o)+'</span></button>').join("")+'<div class="cq-fb" id="cqFb" aria-live="polite"></div><div class="fc-actions"><button class="btn primary" id="cqNext" hidden>Devam</button></div>';
+  $("cdQuiz").innerHTML='<div class="cq-w"><div class="cq-q">'+cardText(c.q||c.f)+'</div>'+S.opts.map((o,k)=>'<button class="cq-o" data-opt="'+k+'"><i class="cq-f"></i><i class="cq-s"></i><b><u>'+"ABCD"[k]+'</u><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="'+(o===c.a?"M5 13l4.5 4.5L19 7":"M7 7l10 10M17 7L7 17")+'"/></svg></b><span>'+safeText(o)+'</span></button>').join("")+'<div class="cq-ex"><div><div class="cq-fb" id="cqFb" aria-live="polite"></div><div class="fc-actions"><button class="btn primary" id="cqNext" hidden>Devam</button></div></div></div></div>';
 }
 function blockRequeue(gap){const S=cdSess,c=S.queue.shift();S.queue.splice(Math.min(gap,S.queue.length),0,c)}
 function blockAnswer(ok){ // Öğren ve Hatırla aşamaları
@@ -2603,13 +2626,19 @@ function blockAnswer(ok){ // Öğren ve Hatırla aşamaları
   }else{cardMiss(c);persist();if(S.ph===2)S.miss.add(c.id);blockRequeue(S.ph===2?3:2)}
   blockShow();
 }
-function blockPick(k){
+function blockPick(k,x){ // x: dokunulan yer, ışık oradan yayılır
   const S=cdSess;if(!S||!S.block||S.ph!==1||S.pick!==null||!S.opts[k])return;
   cardTime();const c=S.cur,ok=S.opts[k]===c.a;S.pick=k;
-  $("cdQuiz").querySelectorAll(".cq-o").forEach((b,j)=>{b.disabled=true;if(S.opts[j]===c.a)b.classList.add("ok");else if(j===k)b.classList.add("no")});
+  const w=$("cdQuiz").firstElementChild;w.classList.add("done");w.style.setProperty("--d",ok?"0s":".33s");
+  $("cdQuiz").querySelectorAll(".cq-o").forEach((b,j)=>{b.disabled=true;if(j===k){b.style.setProperty("--d","0s");if(x)b.style.setProperty("--x",x+"px")}if(S.opts[j]===c.a)b.classList.add("ok");else if(j===k)b.classList.add("no")});
   $("cqFb").innerHTML=ok?'<strong style="color:var(--green)">Doğru</strong>':'<strong style="color:var(--danger)">Yanlış, bu soru birazdan yine gelecek</strong>💡 '+cardText(c.k);
   if(ok){S.queue.shift();S.done++}else{cardMiss(c);persist();S.wrong.add(c.id);blockRequeue(2)}
   blkSave();$("cqNext").hidden=false;
+  setTimeout(()=>{ // uzun soruda Devam alttaki menünün arkasında kalmasın
+    const ex=w.lastElementChild;if(!w.isConnected)return;
+    const nav=[...document.querySelectorAll("nav")].map(e=>e.getBoundingClientRect()).find(r=>r.height&&r.width>r.height&&r.bottom>innerHeight-60),over=ex.getBoundingClientRect().top+ex.firstElementChild.scrollHeight+22-(nav?nav.top:innerHeight);
+    if(over>0)scrollBy({top:over,behavior:reducedMotion()?"auto":"smooth"});
+  },ok?700:1030);
 }
 function blockFinish(){
   const S=cdSess,n=S.cards.length,p=S.period,sec=Math.round(S.ms/1000);cardTimeEnd();const T=tallyHtml(S.cards),bad=Object.keys(S.fails).length;
@@ -2618,7 +2647,7 @@ function blockFinish(){
   $("cdDone").innerHTML='<p style="font-size:20px;font-weight:800;margin:14px 0 6px">'+T.title+'</p>'+T.html+'<p class="small">İlk denemede: kontrol '+(n-S.wrong.size)+'/'+n+' · hatırlama '+(n-S.miss.size)+'/'+n+' · süre '+(sec>=60?Math.floor(sec/60)+' dk ':'')+sec%60+' sn</p>'+(bad?'<p class="small">Takıldıkların yarın yine gelecek.</p>':'')+timeTxt()+'<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px">'+(more?'<button class="btn primary" id="cdNextBlk">Sonraki blok</button>':'')+'<button class="btn" id="cdToDeck">Bloklara dön</button></div>';
 }
 function leaveStudy(){cardTimeEnd();cdSess=null;cdBlkPeriod?openBlocks(cdBlkPeriod):openDeck(cdDeckId)}
-$("cdQuiz").addEventListener("click",e=>{const o=e.target.closest("[data-opt]");if(o)blockPick(+o.dataset.opt);else if(e.target.closest("#cqNext"))blockShow()});
+$("cdQuiz").addEventListener("click",e=>{const o=e.target.closest("[data-opt]");if(o)blockPick(+o.dataset.opt,e.detail?Math.round(e.clientX-o.getBoundingClientRect().left):0);else if(e.target.closest("#cqNext"))blockShow()});
 $("cdDecks").addEventListener("click",async e=>{const b=e.target.closest("[data-deck]");if(!b)return;await loadDecks();openDeck(b.dataset.deck)});
 $("cdPeriods").addEventListener("click",e=>{const b=e.target.closest("[data-period]");if(b&&!b.disabled){const d=DECKS.decks.find(x=>x.id===cdDeckId),p=d&&d.periods.find(x=>x.id===b.dataset.period);p&&p.blocks?openBlocks(p.id):startStudy(b.dataset.period);return}
   const k=e.target.closest("[data-block]");if(k)startBlock(+k.dataset.block);else if(e.target.closest("[data-review]"))startStudy(cdBlkPeriod)});
