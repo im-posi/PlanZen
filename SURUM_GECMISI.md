@@ -697,3 +697,15 @@ Tür: Yeni özellik · Commit: `0fbab2a`
 - İnternetsiz yapılan her değişiklik anında işaretleniyor, bağlantı gelince bulutla birleşiyor
 - Gönderim sırasında yapılan değişiklikler de kaybolmuyor
 - Hafıza kartları önceden indiriliyor, internetsiz de açılıyor
+
+## 3.19.0 · 31.12.2026 09:15
+
+**Tanzimat Dönemi kartları ve yeni bağlantı bulutu eklendi**
+
+Tür: Yeni özellik · Commit: `60d65cf`
+
+- Tanzimat Dönemi'nin 50 kartı 9 bloğa ayrıldı, kanca ve şıkları yazıldı
+- Ziya Paşa'nın şiir anlayışı kartındaki bilgi düzeltildi
+- Çevrimdışıyken bulut gri, üstü çizili ve sabit duruyor
+- Hata olunca kırmızı bulutun ışığı artıp kendi rengine dönüyor
+- Bağlantı geri gelince bekleyen değişiklikler hemen gönderiliyor
