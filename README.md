@@ -67,8 +67,6 @@
 | `wiki/` | Wiki kenar çubuğu ve alt yazısı |
 | `SURUM_GECMISI.md` | Tarihli sürüm geçmişi |
 
-> `planzen-onizleme.html` yalnızca bilgisayarda deneme içindir (giriş ekranı kapalı, sahte veri). Depoya yüklenmemelidir.
-
 ## 🧱 Teknoloji
 
 Framework yok: saf HTML / CSS / JS tek sayfa. Arka uç Supabase (Auth, Postgres, Edge Functions, pg_cron), yayın GitHub Pages.
