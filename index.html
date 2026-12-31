@@ -297,6 +297,11 @@ button.profile-mini{background:none;border:0;color:inherit;text-align:left;width
 .mobile-nav button.plus span{display:grid;place-items:center;width:46px;height:46px;margin-top:-22px;border-radius:50%;font-size:26px;color:#fff;background:linear-gradient(145deg,var(--accent),var(--pbtn));box-shadow:0 8px 20px color-mix(in srgb,var(--pbtn) 55%,transparent),inset 0 1px 0 rgba(255,255,255,.4)}
 @media(max-width:650px){.top-actions .btn-label{display:none}.pmenu{top:64px;right:12px}}
 .sync-dot.busy{color:#facc15}
+/* Çevrimdışı: gri, üstü çizili, sabit. Hata: ışığı artıp kendi kırmızısına döner */
+.sync-dot svg{overflow:visible}.sync-dot .sl{display:none}.sync-dot.off{color:var(--muted)}.sync-dot.off .sl{display:inline}.sync-dot.off .cl{mask:url(#pzOffMask)}
+.sync-dot.err{--hot:#ffc9c9;--halo:#ff5252}body.light .sync-dot.err{--hot:#ff2e2e;--halo:#ff5a5a}.sync-dot.err svg{animation:pzglow 2.1s ease-in-out infinite}
+@keyframes pzglow{0%,100%{color:#ff6b6b;filter:drop-shadow(0 0 0 transparent) drop-shadow(0 0 0 transparent)}50%{color:var(--hot);filter:drop-shadow(0 0 1.2px var(--halo)) drop-shadow(0 0 3.5px var(--halo))}}
+@media(prefers-reduced-motion:reduce){.sync-dot.err svg{animation:none}}
 .sync-pop{position:fixed;top:68px;right:60px;z-index:1001;max-width:min(300px,calc(100vw - 24px));padding:9px 12px;border-radius:12px;font-size:12px;line-height:1.5;background:color-mix(in srgb,var(--panel) 92%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid var(--glass-edge);box-shadow:0 10px 28px var(--glass-sh)}
 .wslot{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .wslot input,.wslot .wres input{-webkit-user-select:text;user-select:text}
@@ -643,7 +648,7 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
 <main>
   <header class="topbar">
     <div><div class="eyebrow" id="todayLabel">BUGÜNÜN PLANI</div><h1 id="pageTitle">Çalışma alanın. 🌱</h1><p style="margin:8px 0 0">Küçük adımlar, sağlam ilerleme.</p></div>
-    <div class="top-actions"><button class="bell-btn" id="sumBell" aria-label="Özetlerim"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="bell-dot" id="sumDot" hidden></span></button><button class="sync-dot" id="syncDot" hidden aria-label="Kaydetme durumu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a6 6 0 0 0-11.6-1.5A4.5 4.5 0 0 0 7 18h11a4 4 0 0 0 0-8z"/></svg></button><button class="avatar-btn" id="profileTop" aria-label="Profil menüsü" aria-haspopup="menu" aria-expanded="false"><div class="avatar" id="topAvatar">?</div><span class="unread-dot" id="unreadDot" hidden></span></button></div>
+    <div class="top-actions"><button class="bell-btn" id="sumBell" aria-label="Özetlerim"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="bell-dot" id="sumDot" hidden></span></button><button class="sync-dot" id="syncDot" hidden aria-label="Kaydetme durumu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><mask id="pzOffMask" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M4 3l17 18" stroke="#000" stroke-width="6"/></mask><g class="cl"><path d="M18 10a6 6 0 0 0-11.6-1.5A4.5 4.5 0 0 0 7 18h11a4 4 0 0 0 0-8z"/></g><path class="sl" d="M4 3l17 18"/></svg></button><button class="avatar-btn" id="profileTop" aria-label="Profil menüsü" aria-haspopup="menu" aria-expanded="false"><div class="avatar" id="topAvatar">?</div><span class="unread-dot" id="unreadDot" hidden></span></button></div>
   </header>
   <div class="sync-pop" id="syncPop" hidden></div>
   <div class="modal" id="sumListModal" hidden role="dialog" aria-modal="true" aria-labelledby="sumListTitle"><div class="modal-card">
@@ -1103,7 +1108,7 @@ else{var t=+sessionStorage.getItem("pz_splash")||0;if(sp&&(rm||(t&&Date.now()-t<
       </div>
     </div>
   </section>
-  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 31 Aralık 2026 · 00:22</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.18.0</div></footer>
+  <footer>PLANZEN · Kendi hızında, sağlam adımlarla. <span id="footerDate"></span><!-- her sürümde SURUM_GECMISI.md ile birlikte güncellenir --><div id="appUpdated" style="margin-top:4px;font-size:9px">Son güncelleme: 31 Aralık 2026 · 09:14</div><div id="appVersion" style="margin-top:3px;font-size:9px">v3.19.0</div></footer>
 </main>
 </div>
 
@@ -3352,7 +3357,7 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
     const el = document.getElementById("pz-sync"); if (el) el.textContent = t;
     const d = document.getElementById("syncDot"); if (!d) return;
     d.hidden = !t; d.title = t || "";
-    d.className = "sync-dot " + (/^(Kaydedildi|Güncellendi)/.test(t) ? "ok" : /hata|edilemedi/i.test(t) ? "err" : "busy");
+    d.className = "sync-dot " + (/^(Kaydedildi|Güncellendi)/.test(t) ? "ok" : /^Çevrimdışı/.test(t) ? "off" : /hata|edilemedi/i.test(t) ? "err" : "busy");
   };
   const msg = t => { $("friendMessage").textContent = t; $("usernameMsg").textContent = t; };
   const localSave = () => { try { localStorage.setItem(storeKey, JSON.stringify(state)); } catch (e) {} };
@@ -3422,8 +3427,10 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
   // Uygulamaya dönünce ya da arada bir: başka cihazda yapılan değişiklikleri çek
   const typing = () => { const a = document.activeElement; return !!(a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)); };
   let localRev = 0, deferred = false, rtCh = null, rtTimer = null;
+  let pullAgain = false, pullTimer = null, pullWait = 5000;
   async function pullRemote() {
-    if (!uid || !loaded || pulling) return;
+    if (!uid || !loaded) return;
+    if (pulling) { pullAgain = true; return; } // önceki deneme sürerken bağlantı geldiyse bitince hemen yeniden bakılır
     pulling = true;
     try {
       if (saveTimer || dirty) { clearTimeout(saveTimer); saveTimer = null; await saveNow(); if (dirty) return; }
@@ -3441,8 +3448,15 @@ html.pz-guest:not(.pz-skip) #pz-auth .pz-below-in{animation:pzClipK 4.6s backwar
             clearTimeout(saveTimer); saveTimer = setTimeout(saveNow, 300);
           } else { state = remote; setBase(takeBase(remote)); localSave(); lastRemoteAt = r.updated_at; refreshAll(); setSync("Güncellendi ✓"); }
         }
-      }
-    } catch (_) {} finally { pulling = false; }
+      } else if (h && !dirty && !saveTimer && /^(off|err)$/.test($("syncDot").className.slice(9))) setSync("Kaydedildi ✓"); // bağlantı geri geldi, bekleyen yok
+    } catch (_) {} finally {
+      pulling = false; clearTimeout(pullTimer);
+      const wait = pullAgain ? 300 : pullWait;
+      if (!dirty) pullWait = 5000;
+      if (pullAgain) pullTimer = setTimeout(pullRemote, wait);
+      else if (dirty && !saveTimer && navigator.onLine !== false) { pullTimer = setTimeout(pullRemote, wait); pullWait = Math.min(pullWait * 2, 45000); }
+      pullAgain = false;
+    }
   }
   document.addEventListener("focusout", () => { if (deferred) { deferred = false; setTimeout(pullRemote, 400); } });
   // Canlı kanal: başka cihaz yazınca haber gelir, sayfa yenilenmeden veri tazelenir

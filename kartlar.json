@@ -145,6 +145,19 @@
       "Şeyh Galip",
       "Sünbülzade Vehbi",
       "Enderunlu Fazıl"
+     ],
+     "tanzimat": [
+      "Şinasi",
+      "Namık Kemal",
+      "Ziya Paşa",
+      "Ahmet Mithat Efendi",
+      "Şemseddin Sami",
+      "Ahmet Vefik Paşa",
+      "Recaizade Mahmut Ekrem",
+      "Abdülhak Hamit Tarhan",
+      "Samipaşazade Sezai",
+      "Nabizade Nazım",
+      "Muallim Naci"
      ]
     },
     "halktur": {
@@ -184,6 +197,43 @@
       "Kıt'a",
       "Müfred",
       "Terkib-i bent"
+     ]
+    },
+    "gazete": {
+     "tanzimat": [
+      "Takvim-i Vekayi",
+      "Ceride-i Havadis",
+      "Tercüman-ı Ahval",
+      "Tasvir-i Efkâr",
+      "Hürriyet",
+      "Tercüman-ı Hakikat",
+      "İbret",
+      "Muhbir"
+     ]
+    },
+    "tanzroman": {
+     "tanzimat": [
+      "Taaşşuk-ı Talat ve Fitnat",
+      "İntibah",
+      "Cezmi",
+      "Felatun Bey ile Rakım Efendi",
+      "Sergüzeşt",
+      "Araba Sevdası",
+      "Zehra",
+      "Karabibik"
+     ]
+    },
+    "tanztiyatro": {
+     "tanzimat": [
+      "Şair Evlenmesi",
+      "Vatan yahut Silistre",
+      "Gülnihal",
+      "Akif Bey",
+      "Zavallı Çocuk",
+      "Besa yahut Ahde Vefa",
+      "Eşber",
+      "Nesteren",
+      "Finten"
      ]
     }
    },
@@ -3653,252 +3703,1015 @@
       {
        "id": "ed-tanzimat-01",
        "f": "Tanzimat Fermanı hangi yıl ve hangi padişah döneminde ilan edilmiştir?",
-       "b": "1839, Abdülmecid (Gülhane Hatt-ı Hümayunu; Mustafa Reşit Paşa hazırlamıştır)."
+       "b": "1839, Abdülmecid (Gülhane Hatt-ı Hümayunu; Mustafa Reşit Paşa hazırlamıştır).",
+       "l": "Tanzimat Fermanı",
+       "k": "39'da Gülhane'de Abdülmecid'in fermanı okunur.",
+       "a": "1839, Abdülmecid",
+       "o": [
+        "1839, II. Mahmut",
+        "1856, Abdülmecid",
+        "1876, II. Abdülhamit"
+       ],
+       "w": [
+        "1839, Abdülaziz",
+        "1856, Abdülaziz",
+        "1826, II. Mahmut"
+       ]
       },
       {
        "id": "ed-tanzimat-02",
        "f": "Islahat Fermanı hangi yıl ilan edilmiştir?",
-       "b": "1856"
+       "b": "1856",
+       "l": "Islahat Fermanı",
+       "k": "39'da Tanzimat, 17 yıl sonra Islahat.",
+       "a": "1856",
+       "o": [
+        "1839",
+        "1860",
+        "1876"
+       ],
+       "w": [
+        "1831",
+        "1896",
+        "1908"
+       ]
       },
       {
        "id": "ed-tanzimat-03",
        "f": "Tanzimat edebiyatı kaç döneme ayrılır ve dönemlerin sınırı nedir?",
-       "b": "İki: Birinci dönem 1860-1876, ikinci dönem 1876-1896."
+       "b": "İki: Birinci dönem 1860-1876, ikinci dönem 1876-1896.",
+       "l": "İki dönem",
+       "k": "Gazeteyle başlar (1860), Servet-i Fünun'la biter (1896), ortası 1876.",
+       "a": "1860-1876 ve 1876-1896",
+       "o": [
+        "1839-1860 ve 1860-1896",
+        "1860-1876 ve 1876-1908",
+        "1839-1876 ve 1876-1896"
+       ],
+       "w": [
+        "1856-1876 ve 1876-1901",
+        "1860-1886 ve 1886-1896",
+        "1831-1860 ve 1860-1876"
+       ],
+       "q": "Tanzimat edebiyatının birinci ve ikinci dönemi hangi yılları kapsar?"
       },
       {
        "id": "ed-tanzimat-04",
        "f": "Tanzimat edebiyatının birinci döneminin sanat anlayışı nedir?",
-       "b": "\"Sanat toplum içindir\"; edebiyat, halkı eğitmek ve düşünceleri yaymak için araçtır."
+       "b": "\"Sanat toplum içindir\"; edebiyat, halkı eğitmek ve düşünceleri yaymak için araçtır.",
+       "l": "Birinci dönem anlayışı",
+       "k": "Birinci dönem öğretmendir: edebiyat halkı eğitir.",
+       "a": "Toplum için sanat",
+       "o": [
+        "Sanat için sanat",
+        "Saray için sanat",
+        "Şahsi ve muhterem sanat"
+       ],
+       "w": [
+        "Tasavvuf için sanat",
+        "Biçim için sanat",
+        "Birey için sanat"
+       ]
       },
       {
        "id": "ed-tanzimat-05",
        "f": "Tanzimat birinci dönemin ikinci dönemden farkı nedir?",
-       "b": "Birinci dönem: toplum için sanat, vatan-hürriyet temaları. İkinci dönem: sanat anlayışı çeşitlenir, sanat için sanat eğilimi görülür."
+       "b": "Birinci dönem: toplum için sanat, vatan-hürriyet temaları. İkinci dönem: sanat anlayışı çeşitlenir, sanat için sanat eğilimi görülür.",
+       "l": "Dönem farkı",
+       "k": "Birincisi meydanda vatan der, ikincisi odasında aşk ve ölüm.",
+       "a": "Bireysel konulara yönelmesi",
+       "o": [
+        "Vatan ve hürriyeti işlemesi",
+        "Halkı eğitmeyi amaçlaması",
+        "Sade dili savunması"
+       ],
+       "w": [
+        "Toplumsal konulara ağırlık vermesi",
+        "Gazeteyi halkın okulu görmesi",
+        "Tiyatroyu halk için yazması"
+       ],
+       "q": "Tanzimat edebiyatının ikinci dönemini birincisinden ayıran özellik hangisidir?"
       },
       {
        "id": "ed-tanzimat-06",
        "f": "Tanzimat birinci dönem sanatçıları kimlerdir?",
-       "b": "Şinasi, Namık Kemal, Ziya Paşa, Ahmet Mithat Efendi, Şemseddin Sami, Ali Suavi"
+       "b": "Şinasi, Namık Kemal, Ziya Paşa, Ahmet Mithat Efendi, Şemseddin Sami, Ali Suavi",
+       "l": "Birinci dönem sanatçıları",
+       "k": "Şinasi açar, Kemal coşar, Ziya söyler, Mithat anlatır, Sami romanlaştırır.",
+       "a": "Şinasi, Şemseddin Sami, Ahmet Mithat",
+       "o": [
+        "Şinasi, Namık Kemal, Muallim Naci",
+        "Ziya Paşa, Şemseddin Sami, Nabizade Nazım",
+        "Ahmet Mithat, Recaizade Ekrem, Şinasi"
+       ],
+       "w": [
+        "Namık Kemal, Ziya Paşa, Abdülhak Hamit",
+        "Şemseddin Sami, Ahmet Mithat, Samipaşazade Sezai",
+        "Recaizade Ekrem, Abdülhak Hamit, Muallim Naci"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca Tanzimat'ın birinci dönem sanatçıları verilmiştir?"
       },
       {
        "id": "ed-tanzimat-07",
        "f": "Tanzimat ikinci dönem sanatçıları kimlerdir?",
-       "b": "Recaizade Mahmut Ekrem, Abdülhak Hamit Tarhan, Samipaşazade Sezai, Nabizade Nazım, Muallim Naci"
+       "b": "Recaizade Mahmut Ekrem, Abdülhak Hamit Tarhan, Samipaşazade Sezai, Nabizade Nazım, Muallim Naci",
+       "l": "İkinci dönem sanatçıları",
+       "k": "Ekrem, Hamit, Sezai yenilikçi; Naci eskiyle köprü; Nazım köyde.",
+       "a": "Abdülhak Hamit, Muallim Naci, Nabizade Nazım",
+       "o": [
+        "Abdülhak Hamit, Muallim Naci, Ahmet Mithat",
+        "Recaizade Ekrem, Samipaşazade Sezai, Şinasi",
+        "Nabizade Nazım, Ziya Paşa, Recaizade Ekrem"
+       ],
+       "w": [
+        "Namık Kemal, Abdülhak Hamit, Muallim Naci",
+        "Şinasi, Şemseddin Sami, Namık Kemal",
+        "Samipaşazade Sezai, Şemseddin Sami, Muallim Naci"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca Tanzimat'ın ikinci dönem sanatçıları verilmiştir?"
       },
       {
        "id": "ed-tanzimat-08",
        "f": "Türk edebiyatında ilk özel gazete nedir ve kim çıkarmıştır?",
-       "b": "Tercüman-ı Ahval (1860); Agâh Efendi ve Şinasi"
+       "b": "Tercüman-ı Ahval (1860); Agâh Efendi ve Şinasi",
+       "l": "İlk özel gazete",
+       "k": "1860'ta Agâh ile Şinasi hâlleri tercüme eder: Ahval.",
+       "a": "Tercüman-ı Ahval, Agâh Efendi ve Şinasi",
+       "o": [
+        "Tasvir-i Efkâr, Agâh Efendi ve Şinasi",
+        "Tercüman-ı Hakikat, Ahmet Mithat Efendi",
+        "Hürriyet, Namık Kemal ve Ziya Paşa"
+       ],
+       "w": [
+        "Tercüman-ı Ahval, Namık Kemal ve Ziya Paşa",
+        "Ceride-i Havadis, Agâh Efendi ve Şinasi",
+        "Tercüman-ı Ahval, Ahmet Mithat Efendi"
+       ]
       },
       {
        "id": "ed-tanzimat-09",
        "f": "Şinasi'nin çıkardığı gazete hangisidir?",
-       "b": "Tasvir-i Efkâr (1862)"
+       "b": "Tasvir-i Efkâr (1862)",
+       "l": "Şinasi'nin gazetesi",
+       "k": "Ortaklıktan ayrılır, fikirlerini tasvir eder: Efkâr.",
+       "a": "Tasvir-i Efkâr",
+       "o": [
+        "Tercüman-ı Hakikat",
+        "Ceride-i Havadis",
+        "Hürriyet"
+       ],
+       "p": "gazete",
+       "x": [
+        "Tercüman-ı Ahval"
+       ],
+       "q": "Şinasi'nin 1862'de tek başına çıkardığı gazete hangisidir?"
       },
       {
        "id": "ed-tanzimat-10",
        "f": "Türk edebiyatında ilk resmî gazete hangisidir?",
-       "b": "Takvim-i Vekayi (1831)"
+       "b": "Takvim-i Vekayi (1831)",
+       "l": "İlk resmî gazete",
+       "k": "Devlet, vakaları takvime yazar: 1831.",
+       "a": "Takvim-i Vekayi",
+       "o": [
+        "Ceride-i Havadis",
+        "Tercüman-ı Ahval",
+        "Tasvir-i Efkâr"
+       ],
+       "p": "gazete"
       },
       {
        "id": "ed-tanzimat-11",
        "f": "Hürriyet gazetesi nerede ve hangi akımın yayın organıdır?",
-       "b": "Londra'da (1868) Yeni Osmanlılar'ın yayın organı; Namık Kemal ve Ziya Paşa başlıca yazarlarıdır."
+       "b": "Londra'da (1868) Yeni Osmanlılar'ın yayın organı; Namık Kemal ve Ziya Paşa başlıca yazarlarıdır.",
+       "l": "Hürriyet gazetesi",
+       "k": "Hürriyeti Londra'da bulan Yeni Osmanlılar.",
+       "a": "Londra, Yeni Osmanlılar",
+       "o": [
+        "Paris, Yeni Osmanlılar",
+        "Londra, Servet-i Fünuncular",
+        "İstanbul, Yeni Osmanlılar"
+       ],
+       "w": [
+        "Paris, Encümen-i Şuara",
+        "Cenevre, Encümen-i Daniş",
+        "Selanik, Genç Kalemler"
+       ],
+       "q": "Hürriyet gazetesi nerede çıkmıştır ve kimlerin yayın organıdır?"
       },
       {
        "id": "ed-tanzimat-12",
        "f": "Türk edebiyatının ilk tiyatro eseri hangisidir ve yazarı kimdir?",
-       "b": "Şair Evlenmesi, Şinasi (tek perdelik komedi, 1859-1860)"
+       "b": "Şair Evlenmesi, Şinasi (tek perdelik komedi, 1859-1860)",
+       "l": "İlk tiyatro",
+       "k": "Görücü usulüyle dalga geçen tek perde: Şinasi.",
+       "a": "Şair Evlenmesi, Şinasi",
+       "o": [
+        "Vatan yahut Silistre, Namık Kemal",
+        "Besa yahut Ahde Vefa, Şemseddin Sami",
+        "Zoraki Tabib, Ahmet Vefik Paşa"
+       ],
+       "w": [
+        "Şair Evlenmesi, Namık Kemal",
+        "Eşber, Abdülhak Hamit",
+        "Gülnihal, Şinasi",
+        "Şair Evlenmesi, Ahmet Vefik Paşa"
+       ],
+       "q": "Batılı anlamda yazılan ilk Türk tiyatro eseri hangisidir ve yazarı kimdir?"
       },
       {
        "id": "ed-tanzimat-13",
        "f": "Şinasi'nin diğer önemli eserleri nelerdir?",
-       "b": "Tercüme-i Manzume (Fransızcadan çeviri şiirler), Durub-ı Emsal-i Osmaniye (atasözleri derlemesi)"
+       "b": "Tercüme-i Manzume (Fransızcadan çeviri şiirler), Durub-ı Emsal-i Osmaniye (atasözleri derlemesi)",
+       "l": "Şinasi'nin diğer eserleri",
+       "k": "Şiir çevirir, atasözü derler.",
+       "a": "Tercüme-i Manzume, Durub-ı Emsal-i Osmaniye",
+       "o": [
+        "Tercüme-i Manzume, Lehçe-i Osmani",
+        "Harabat, Durub-ı Emsal-i Osmaniye",
+        "Letaif-i Rivayat, Kamus-ı Türki"
+       ],
+       "w": [
+        "Talim-i Edebiyat, Tercüme-i Manzume",
+        "Zafername, Terkib-i Bent",
+        "Lügat-i Naci, Durub-ı Emsal-i Osmaniye"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca Şinasi'nin eserleri verilmiştir?"
       },
       {
        "id": "ed-tanzimat-14",
        "f": "Şinasi'nin Türk edebiyatına katkıları nelerdir?",
-       "b": "Batılı anlamda ilk tiyatro eserini yazdı, noktalama işaretlerini kullandı, gazete çıkardı, Fransız şiirini tanıttı; sade dili savundu."
+       "b": "Batılı anlamda ilk tiyatro eserini yazdı, noktalama işaretlerini kullandı, gazete çıkardı, Fransız şiirini tanıttı; sade dili savundu.",
+       "l": "Şinasi'nin katkıları",
+       "k": "İlklerin adamı: ilk tiyatro, ilk noktalama.",
+       "a": "Noktalama işaretlerini kullanması",
+       "o": [
+        "Aruzla ilk manzum tiyatroyu yazması",
+        "İlk köy konulu eseri kaleme alması",
+        "Molière'in oyunlarını uyarlaması"
+       ],
+       "w": [
+        "İlk yerli romanı kaleme alması",
+        "İlk tarihi romanı kaleme alması",
+        "İlk Türkçe ansiklopediyi hazırlaması"
+       ],
+       "q": "Aşağıdakilerden hangisi Şinasi'nin Türk edebiyatına katkılarından biridir?"
       },
       {
        "id": "ed-tanzimat-15",
        "f": "Namık Kemal'in hangi eseri Türk edebiyatının ilk edebi romanıdır?",
-       "b": "İntibah (Sergüzeşt-i Ali Bey), 1876"
+       "b": "İntibah (Sergüzeşt-i Ali Bey), 1876",
+       "l": "İlk edebi roman",
+       "k": "Ali Bey geç uyanır: İntibah = uyanış.",
+       "a": "İntibah",
+       "o": [
+        "Cezmi",
+        "Taaşşuk-ı Talat ve Fitnat",
+        "Araba Sevdası"
+       ],
+       "p": "tanzroman",
+       "q": "Türk edebiyatının ilk edebi romanı sayılan eser hangisidir?"
       },
       {
        "id": "ed-tanzimat-16",
        "f": "Namık Kemal'in ilk tarihi romanı hangisidir?",
-       "b": "Cezmi (1880)"
+       "b": "Cezmi (1880)",
+       "l": "İlk tarihi roman",
+       "k": "Kılıcıyla tarihe giren sipahi: Cezmi.",
+       "a": "Cezmi",
+       "o": [
+        "İntibah",
+        "Sergüzeşt",
+        "Taaşşuk-ı Talat ve Fitnat"
+       ],
+       "p": "tanzroman"
       },
       {
        "id": "ed-tanzimat-17",
        "f": "Namık Kemal'in en ünlü tiyatro eseri hangisidir ve sonuçları ne olmuştur?",
-       "b": "Vatan yahut Silistre (1873); oyunun yarattığı coşku yüzünden Namık Kemal Kıbrıs'a sürülmüştür."
+       "b": "Vatan yahut Silistre (1873); oyunun yarattığı coşku yüzünden Namık Kemal Kıbrıs'a sürülmüştür.",
+       "l": "Vatan yahut Silistre",
+       "k": "Perde kapanır, halk coşar, Kemal Kıbrıs'a.",
+       "a": "Vatan yahut Silistre, Kıbrıs",
+       "o": [
+        "Vatan yahut Silistre, Rodos",
+        "Gülnihal, Kıbrıs",
+        "Zavallı Çocuk, Londra"
+       ],
+       "w": [
+        "Akif Bey, Rodos",
+        "Vatan yahut Silistre, Londra",
+        "Gülnihal, Midilli"
+       ],
+       "q": "Namık Kemal hangi oyununun yarattığı coşku yüzünden nereye sürülmüştür?"
       },
       {
        "id": "ed-tanzimat-18",
        "f": "Namık Kemal'in diğer tiyatro eserleri nelerdir?",
-       "b": "Gülnihal, Akif Bey, Zavallı Çocuk, Kara Bela"
+       "b": "Gülnihal, Akif Bey, Zavallı Çocuk, Kara Bela",
+       "l": "Namık Kemal'in tiyatroları",
+       "k": "Gülnihal, Akif'le evlenir; zavallı çocuk kara belaya düşer.",
+       "a": "Gülnihal, Akif Bey, Zavallı Çocuk",
+       "o": [
+        "Gülnihal, Eşber, Zavallı Çocuk",
+        "Akif Bey, Finten, Kara Bela",
+        "Nesteren, Tarık, Eşber"
+       ],
+       "w": [
+        "Şair Evlenmesi, Akif Bey, Gülnihal",
+        "Zavallı Çocuk, Kara Bela, Nesteren",
+        "Besa, Gülnihal, Akif Bey"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca Namık Kemal'in tiyatroları verilmiştir?"
       },
       {
        "id": "ed-tanzimat-19",
        "f": "Namık Kemal'in edebiyat eleştirisi alanındaki önemli eseri hangisidir?",
-       "b": "Mukaddime-i Celal; Tahrib-i Harabat ve Takip de eleştiri yazılarıdır."
+       "b": "Mukaddime-i Celal; Tahrib-i Harabat ve Takip de eleştiri yazılarıdır.",
+       "l": "Namık Kemal'in eleştirileri",
+       "k": "Harabat'ı önce tahrip eder, sonra takip.",
+       "a": "Tahrib-i Harabat, Takip",
+       "o": [
+        "Zemzeme, Takdir-i Elhan",
+        "Demdeme, Tahrib-i Harabat",
+        "Harabat, Zafername"
+       ],
+       "w": [
+        "Talim-i Edebiyat, Takip",
+        "Takdir-i Elhan, Demdeme",
+        "Zafername, Tahrib-i Harabat"
+       ],
+       "q": "Namık Kemal'in, Ziya Paşa'nın antolojisini eleştirdiği eserleri hangileridir?"
       },
       {
        "id": "ed-tanzimat-20",
        "f": "Ziya Paşa'nın en ünlü eserleri nelerdir?",
-       "b": "Zafername (hiciv), Harabat (antoloji), Terkib-i Bent ve Rüya"
+       "b": "Zafername (hiciv), Harabat (antoloji), Terkib-i Bent ve Rüya",
+       "l": "Ziya Paşa'nın eserleri",
+       "k": "Zaferle alay eder, harabeleri toplar.",
+       "a": "Zafername, Harabat",
+       "o": [
+        "Zafername, Demdeme",
+        "Harabat, Zemzeme",
+        "Tahrib-i Harabat, Takip"
+       ],
+       "w": [
+        "Harabat, Makber",
+        "Zafername, Talim-i Edebiyat",
+        "Sahra, Harabat"
+       ],
+       "q": "Ziya Paşa'nın hicvi ve divan şiiri antolojisi sırasıyla hangileridir?"
       },
       {
        "id": "ed-tanzimat-21",
        "f": "Ziya Paşa'nın şiir ve edebiyat anlayışındaki görüşü nedir?",
-       "b": "Divan şiirini savunur; \"Şiir ve İnşa\" makalesinde halk edebiyatını küçümser."
+       "b": "Önce \"Şiir ve İnşa\" makalesinde halk şiirini gerçek şiirimiz sayıp över; sonra Harabat'ın ön sözünde divan şiirini savunur. Namık Kemal bu çelişkiyi eleştirir.",
+       "l": "Ziya Paşa'nın çelişkisi",
+       "k": "Şiir ve İnşa'da halkı över, Harabat'ta divana döner.",
+       "a": "Şiir ve İnşa'da halk şiirini, Harabat'ta divan şiirini",
+       "o": [
+        "Şiir ve İnşa'da divan şiirini, Harabat'ta halk şiirini",
+        "Şiir ve İnşa'da Batı şiirini, Harabat'ta divan şiirini",
+        "Şiir ve İnşa'da halk şiirini, Harabat'ta Batı şiirini"
+       ],
+       "w": [
+        "Şiir ve İnşa'da divan şiirini, Harabat'ta Batı şiirini",
+        "Şiir ve İnşa'da Batı şiirini, Harabat'ta halk şiirini"
+       ],
+       "q": "Ziya Paşa hangi eserinde hangi şiiri över?"
       },
       {
        "id": "ed-tanzimat-22",
        "f": "Ahmet Mithat Efendi'nin eserlerinin ortak özelliği nedir?",
-       "b": "Okuru eğitmeyi hedefleyen \"kıssadan hisse\" anlayışı, sade dil ve her konuda yazma isteği."
+       "b": "Okuru eğitmeyi hedefleyen \"kıssadan hisse\" anlayışı, sade dil ve her konuda yazma isteği.",
+       "l": "Ahmet Mithat'ın amacı",
+       "k": "Hikâye biter, ders kalır: kıssadan hisse.",
+       "a": "Okuru bilgilendirip öğüt vermek",
+       "o": [
+        "Kişilerin ruhunu çözümlemek",
+        "Süslü nesirle sanat göstermek",
+        "Doğayı bilimsel gözle anlatmak"
+       ],
+       "w": [
+        "Saray çevresini övgüyle anlatmak",
+        "Yazarın kimliğini gizli tutmak",
+        "Divan nesrini yeniden canlandırmak"
+       ],
+       "q": "Ahmet Mithat Efendi'nin eserlerindeki temel amaç nedir?"
       },
       {
        "id": "ed-tanzimat-23",
        "f": "Ahmet Mithat Efendi'nin Felatun Bey ile Rakım Efendi romanı neyi anlatır?",
-       "b": "Batılılaşma konusunu işler: Felatun Bey alafranga züppe, Rakım Efendi ise sağduyulu kişidir."
+       "b": "Batılılaşma konusunu işler: Felatun Bey alafranga züppe, Rakım Efendi ise sağduyulu kişidir.",
+       "l": "Felatun ile Rakım",
+       "k": "Felatun batar, Rakım rakamını bilir.",
+       "a": "Yanlış Batılılaşma",
+       "o": [
+        "Esaret ve cariyelik",
+        "Vatan sevgisi",
+        "Kıskançlık ve intikam"
+       ],
+       "w": [
+        "Görücü usulü evlilik",
+        "Köy yaşamı",
+        "Osmanlı-İran savaşları"
+       ],
+       "q": "Felatun Bey ile Rakım Efendi romanının temel konusu nedir?"
       },
       {
        "id": "ed-tanzimat-24",
        "f": "Ahmet Mithat Efendi'nin ilk hikâye kitabı hangisidir?",
-       "b": "Letaif-i Rivayat (1870)"
+       "b": "Letaif-i Rivayat (1870)",
+       "l": "Letaif-i Rivayat",
+       "k": "Rivayetler anlatır, letafetle: ilk hikâyeler.",
+       "a": "Letaif-i Rivayat",
+       "o": [
+        "Küçük Şeyler",
+        "Karabibik",
+        "Muhayyelat"
+       ],
+       "w": [
+        "Şair Evlenmesi",
+        "Tercüme-i Manzume",
+        "Müsameretname",
+        "Harabat"
+       ]
       },
       {
        "id": "ed-tanzimat-25",
        "f": "Ahmet Mithat Efendi'nin gazetesi hangisidir?",
-       "b": "Tercüman-ı Hakikat (1878)"
+       "b": "Tercüman-ı Hakikat (1878)",
+       "l": "Ahmet Mithat'ın gazetesi",
+       "k": "Mithat hakikati tercüme eder.",
+       "a": "Tercüman-ı Hakikat",
+       "o": [
+        "Tercüman-ı Ahval",
+        "Tasvir-i Efkâr",
+        "Ceride-i Havadis"
+       ],
+       "p": "gazete"
       },
       {
        "id": "ed-tanzimat-26",
        "f": "Türk edebiyatının ilk romanı hangisidir ve yazarı kimdir?",
-       "b": "Taaşşuk-ı Talat ve Fitnat (1872), Şemseddin Sami"
+       "b": "Taaşşuk-ı Talat ve Fitnat (1872), Şemseddin Sami",
+       "l": "İlk yerli roman",
+       "k": "Talat ile Fitnat âşık olur, Sami yazar.",
+       "a": "Taaşşuk-ı Talat ve Fitnat, Şemseddin Sami",
+       "o": [
+        "İntibah, Namık Kemal",
+        "Felatun Bey ile Rakım Efendi, Ahmet Mithat",
+        "Taaşşuk-ı Talat ve Fitnat, Namık Kemal"
+       ],
+       "w": [
+        "Telemak, Yusuf Kâmil Paşa",
+        "Sergüzeşt, Samipaşazade Sezai",
+        "Taaşşuk-ı Talat ve Fitnat, Ahmet Mithat"
+       ]
       },
       {
        "id": "ed-tanzimat-27",
        "f": "Şemseddin Sami'nin sözlük çalışmaları nelerdir?",
-       "b": "Kamus-ı Fransevi, Kamus-ı Türki (1901), Kamus-ül Alam (ansiklopedi)"
+       "b": "Kamus-ı Fransevi, Kamus-ı Türki (1901), Kamus-ül Alam (ansiklopedi)",
+       "l": "Şemseddin Sami'nin sözlükleri",
+       "k": "Kamus deyince Sami.",
+       "a": "Kamus-ı Türki, Kamus-ı Fransevi",
+       "o": [
+        "Lehçe-i Osmani, Kamus-ı Türki",
+        "Lügat-i Naci, Kamus-ı Fransevi",
+        "Lehçe-i Osmani, Lügat-i Naci"
+       ],
+       "w": [
+        "Kamus-ı Türki, Lügat-i Naci",
+        "Tuhfe-i Vehbi, Kamus-ı Türki",
+        "Kamus-ı Fransevi, Lehçe-i Osmani"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca Şemseddin Sami'nin sözlükleri verilmiştir?"
       },
       {
        "id": "ed-tanzimat-28",
        "f": "Şemseddin Sami'nin tiyatro eseri hangisidir?",
-       "b": "Besa yahut Ahde Vefa (1875)"
+       "b": "Besa yahut Ahde Vefa (1875)",
+       "l": "Besa",
+       "k": "Besa Arnavutça söz: verilen söze vefa.",
+       "a": "Besa yahut Ahde Vefa",
+       "o": [
+        "Vatan yahut Silistre",
+        "Gülnihal",
+        "Akif Bey"
+       ],
+       "p": "tanztiyatro"
       },
       {
        "id": "ed-tanzimat-29",
        "f": "Türkçeye çevrilen ilk roman hangisidir?",
-       "b": "Telemak (Fénelon), Yusuf Kâmil Paşa"
+       "b": "Telemak (Fénelon), Yusuf Kâmil Paşa",
+       "l": "İlk çeviri roman",
+       "k": "Yusuf Kâmil Paşa, Fénelon'dan Telemak'ı getirir.",
+       "a": "Telemak, Yusuf Kâmil Paşa",
+       "o": [
+        "Sefiller, Yusuf Kâmil Paşa",
+        "Robinson, Ahmet Lütfi",
+        "Telemak, Ahmet Vefik Paşa"
+       ],
+       "w": [
+        "Zoraki Tabib, Ahmet Vefik Paşa",
+        "Sefiller, Şemseddin Sami",
+        "Telemak, Şinasi"
+       ],
+       "q": "Türkçeye çevrilen ilk roman hangisidir ve kim çevirmiştir?"
       },
       {
        "id": "ed-tanzimat-30",
        "f": "Ahmet Vefik Paşa'nın edebiyat alanındaki katkısı nedir?",
-       "b": "Molière'in oyunlarını Türkçeleştirdi (Zoraki Tabib vb.) ve Lehçe-i Osmani sözlüğünü hazırladı."
+       "b": "Molière'in oyunlarını Türkçeleştirdi (Zoraki Tabib vb.) ve Lehçe-i Osmani sözlüğünü hazırladı.",
+       "l": "Ahmet Vefik Paşa",
+       "k": "Molière'e fes giydiren paşa.",
+       "a": "Molière'den uyarlamalar yapması",
+       "o": [
+        "Shakespeare'den çeviriler yapması",
+        "İlk yerli romanı kaleme alması",
+        "İlk özel gazeteyi çıkarması"
+       ],
+       "w": [
+        "Aruzla manzum tiyatro yazması",
+        "İlk köy konulu eseri yazması",
+        "Hece ile manzum tiyatro yazması"
+       ],
+       "q": "Ahmet Vefik Paşa tiyatro alanında en çok neyiyle tanınır?"
       },
       {
        "id": "ed-tanzimat-31",
        "f": "Abdülhak Hamit Tarhan'ın ünlü eseri hangisidir ve neden yazılmıştır?",
-       "b": "Makber (1885); eşi Fatma Hanım'ın ölümü üzerine yazılan şiirlerdir."
+       "b": "Makber (1885); eşi Fatma Hanım'ın ölümü üzerine yazılan şiirlerdir.",
+       "l": "Makber",
+       "k": "Fatma Hanım ölür, Hamit mezarını yazar.",
+       "a": "Makber, eşinin ölümü",
+       "o": [
+        "Makber, oğlunun ölümü",
+        "Ölü, babasının ölümü",
+        "Hacle, eşinin ölümü"
+       ],
+       "w": [
+        "Sahra, köy özlemi",
+        "Zemzeme, oğlunun ölümü",
+        "Makber, kızının ölümü"
+       ],
+       "q": "Abdülhak Hamit'in en ünlü şiir kitabı hangisidir ve neden yazılmıştır?"
       },
       {
        "id": "ed-tanzimat-32",
        "f": "Abdülhak Hamit Tarhan'a verilen lakap nedir?",
-       "b": "Şair-i Azam"
+       "b": "Şair-i Azam",
+       "l": "Hamit'in lakabı",
+       "k": "Azam = en büyük.",
+       "a": "Şair-i Azam",
+       "o": [
+        "Vatan Şairi",
+        "Sultanü'ş-şuara",
+        "Üstat"
+       ],
+       "w": [
+        "Hace-i Evvel",
+        "İstiklal Şairi",
+        "Millî Şair"
+       ]
       },
       {
        "id": "ed-tanzimat-33",
        "f": "Abdülhak Hamit Tarhan'ın tiyatro eserlerinden bazıları nelerdir?",
-       "b": "Eşber, Finten, Tarık, Nesteren, Duhter-i Hindu"
+       "b": "Eşber, Finten, Tarık, Nesteren, Duhter-i Hindu",
+       "l": "Hamit'in tiyatroları",
+       "k": "Eşber ile Finten, Tarık'la Nesteren'e gider.",
+       "a": "Eşber, Finten, Tarık",
+       "o": [
+        "Eşber, Gülnihal, Tarık",
+        "Finten, Akif Bey, Nesteren",
+        "Gülnihal, Akif Bey, Kara Bela"
+       ],
+       "w": [
+        "Besa, Eşber, Finten",
+        "Zavallı Çocuk, Tarık, Nesteren",
+        "Şair Evlenmesi, Finten, Eşber"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca Abdülhak Hamit Tarhan'ın tiyatroları verilmiştir?"
       },
       {
        "id": "ed-tanzimat-34",
        "f": "Recaizade Mahmut Ekrem'in edebiyat kuramı eseri hangisidir?",
-       "b": "Talim-i Edebiyat"
+       "b": "Talim-i Edebiyat",
+       "l": "Talim-i Edebiyat",
+       "k": "Ekrem hocadır, edebiyatı talim ettirir.",
+       "a": "Talim-i Edebiyat",
+       "o": [
+        "Takdir-i Elhan",
+        "Mukaddime-i Celal",
+        "Şiir ve İnşa"
+       ],
+       "w": [
+        "Zemzeme",
+        "Demdeme",
+        "Tahrib-i Harabat",
+        "Belagat-i Osmaniye"
+       ],
+       "q": "Recaizade Mahmut Ekrem'in edebiyat bilgilerini anlattığı ders kitabı hangisidir?"
       },
       {
        "id": "ed-tanzimat-35",
        "f": "Recaizade Mahmut Ekrem'in romanı hangisidir ve baş kişisi kimdir?",
-       "b": "Araba Sevdası; Bihruz Bey (alafranga züppe)"
+       "b": "Araba Sevdası; Bihruz Bey (alafranga züppe)",
+       "l": "Araba Sevdası",
+       "k": "Bihruz arabaya da sevdaya da kiralık biner.",
+       "a": "Araba Sevdası, Bihruz Bey",
+       "o": [
+        "Araba Sevdası, Felatun Bey",
+        "İntibah, Ali Bey",
+        "Sergüzeşt, Celal Bey"
+       ],
+       "w": [
+        "Araba Sevdası, Ali Bey",
+        "Zehra, Suphi Bey",
+        "İntibah, Bihruz Bey"
+       ],
+       "q": "Recaizade Mahmut Ekrem'in romanı ve başkişisi hangisidir?"
       },
       {
        "id": "ed-tanzimat-36",
        "f": "Muallim Naci'nin Ekrem'e karşı yazdığı eser hangisidir?",
-       "b": "Demdeme"
+       "b": "Demdeme",
+       "l": "Demdeme",
+       "k": "Ekrem zemzem sunar, Naci demler: Demdeme.",
+       "a": "Demdeme",
+       "o": [
+        "Takdir-i Elhan",
+        "Takip",
+        "Zemzeme"
+       ],
+       "w": [
+        "Tahrib-i Harabat",
+        "Ateşpare",
+        "Şerare",
+        "Talim-i Edebiyat"
+       ],
+       "q": "Muallim Naci, Recaizade Mahmut Ekrem'e hangi eseriyle karşılık vermiştir?"
       },
       {
        "id": "ed-tanzimat-37",
        "f": "Samipaşazade Sezai'nin hangi eserleri tanınmıştır?",
-       "b": "Sergüzeşt (roman) ve Küçük Şeyler (hikâye)"
+       "b": "Sergüzeşt (roman) ve Küçük Şeyler (hikâye)",
+       "l": "Sezai'nin eserleri",
+       "k": "Sergüzeşt'te Dilber'in serüveni, yanında küçük şeyler.",
+       "a": "Sergüzeşt, Küçük Şeyler",
+       "o": [
+        "Sergüzeşt, Karabibik",
+        "Zehra, Küçük Şeyler",
+        "Zehra, Karabibik"
+       ],
+       "w": [
+        "İntibah, Küçük Şeyler",
+        "Sergüzeşt, Letaif-i Rivayat",
+        "Araba Sevdası, Küçük Şeyler"
+       ],
+       "q": "Samipaşazade Sezai'nin romanı ve hikâye kitabı sırasıyla hangileridir?"
       },
       {
        "id": "ed-tanzimat-38",
        "f": "Nabizade Nazım'ın Zehra romanı hangi akımın örneğidir?",
-       "b": "Natüralizm"
+       "b": "Natüralizm",
+       "l": "Zehra",
+       "k": "Zehra'nın kıskançlığı deney gibi incelenir.",
+       "a": "Natüralizm",
+       "o": [
+        "Romantizm",
+        "Klasisizm",
+        "Sembolizm"
+       ],
+       "w": [
+        "Parnasizm",
+        "Sürrealizm",
+        "Empresyonizm"
+       ]
       },
       {
        "id": "ed-tanzimat-39",
        "f": "Tanzimat dönemi tiyatro topluluğunun ilk kurucusu kimdir?",
-       "b": "Güllü Agop (Osmanlı Tiyatrosu / Gedikpaşa)"
+       "b": "Güllü Agop (Osmanlı Tiyatrosu / Gedikpaşa)",
+       "l": "Güllü Agop",
+       "k": "Gedikpaşa'da perdeyi Agop açar.",
+       "a": "Güllü Agop",
+       "o": [
+        "Ahmet Vefik Paşa",
+        "Direktör Âli Bey",
+        "Agâh Efendi"
+       ],
+       "w": [
+        "Muhsin Ertuğrul",
+        "Teodor Kasap",
+        "Mınakyan Efendi"
+       ],
+       "q": "Gedikpaşa'daki Osmanlı Tiyatrosu'nun kurucusu kimdir?"
       },
       {
        "id": "ed-tanzimat-40",
        "f": "Türk edebiyatında köy ve köylüyü konu alan ilk eser hangisidir?",
-       "b": "Karabibik, Nabizade Nazım (1891)."
+       "b": "Karabibik, Nabizade Nazım (1891).",
+       "l": "İlk köy eseri",
+       "k": "Kara yağız köylü Karabibik, Nazım'ın kaleminden.",
+       "a": "Karabibik, Nabizade Nazım",
+       "o": [
+        "Zehra, Nabizade Nazım",
+        "Küçük Şeyler, Samipaşazade Sezai",
+        "Karabibik, Samipaşazade Sezai"
+       ],
+       "w": [
+        "Küçük Paşa, Ebubekir Hazım",
+        "Sahra, Abdülhak Hamit",
+        "Karabibik, Ahmet Mithat"
+       ]
       },
       {
        "id": "ed-tanzimat-41",
        "f": "Namık Kemal'e verilen lakap nedir?",
-       "b": "Vatan Şairi"
+       "b": "Vatan Şairi",
+       "l": "Kemal'in lakabı",
+       "k": "Vatan yahut Silistre'yi yazan: Vatan Şairi.",
+       "a": "Vatan Şairi",
+       "o": [
+        "Şair-i Azam",
+        "İstiklal Şairi",
+        "Hace-i Evvel"
+       ],
+       "w": [
+        "Sultanü'ş-şuara",
+        "Üstat",
+        "Millî Şair"
+       ]
       },
       {
        "id": "ed-tanzimat-42",
        "f": "Abdülhak Hamit'in şiir kitaplarından bazıları nelerdir?",
-       "b": "Sahra, Ölü, Hacle ve Makber."
+       "b": "Sahra, Ölü, Hacle ve Makber.",
+       "l": "Hamit'in şiir kitapları",
+       "k": "Sahradan mezara: Sahra, Ölü, Hacle, Makber.",
+       "a": "Sahra, Hacle, Makber",
+       "o": [
+        "Sahra, Zemzeme, Hacle",
+        "Ateşpare, Şerare, Fürûzan",
+        "Ölü, Demdeme, Makber"
+       ],
+       "w": [
+        "Sahra, Ateşpare, Ölü",
+        "Zemzeme, Hacle, Makber",
+        "Hacle, Şerare, Sahra"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca Abdülhak Hamit'in şiir kitapları verilmiştir?"
       },
       {
        "id": "ed-tanzimat-43",
        "f": "Hece ölçüsüyle yazılan ilk manzum tiyatro eseri ve yazarı kimdir?",
-       "b": "Nesteren, Abdülhak Hamit (1878). Aruzla yazdığı manzum tiyatro Eşber'dir."
+       "b": "Nesteren, Abdülhak Hamit (1878). Aruzla yazdığı manzum tiyatro Eşber'dir.",
+       "l": "Hece ve aruzla tiyatro",
+       "k": "Nesteren heceyi sayar, Eşber aruzu tartar.",
+       "a": "Nesteren",
+       "o": [
+        "Eşber",
+        "Finten",
+        "Tarık"
+       ],
+       "p": "tanztiyatro",
+       "q": "Hece ölçüsüyle yazılan ilk manzum tiyatro eserimiz hangisidir?"
       },
       {
        "id": "ed-tanzimat-44",
        "f": "Ahmet Mithat Efendi'nin romanlarından bazıları nelerdir?",
-       "b": "Felatun Bey'le Rakım Efendi, Karnaval, Jön Türk; ilk tarihi romanı Yeniçeriler'dir (1871)."
+       "b": "Felatun Bey'le Rakım Efendi, Karnaval, Jön Türk; ilk tarihi romanı Yeniçeriler'dir (1871).",
+       "l": "Ahmet Mithat'ın romanları",
+       "k": "Felatun karnavala gider, Jön Türk olur.",
+       "a": "Karnaval, Jön Türk",
+       "o": [
+        "Karnaval, Cezmi",
+        "Jön Türk, İntibah",
+        "Sergüzeşt, Zehra"
+       ],
+       "w": [
+        "Araba Sevdası, Karnaval",
+        "Cezmi, İntibah",
+        "Zehra, Jön Türk"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca Ahmet Mithat Efendi'nin romanları verilmiştir?"
       },
       {
        "id": "ed-tanzimat-45",
        "f": "Recaizade Mahmut Ekrem'in şiir ve eleştiri kitapları nelerdir?",
-       "b": "Şiir: Zemzeme. Eleştiri: Takdir-i Elhan."
+       "b": "Şiir: Zemzeme. Eleştiri: Takdir-i Elhan.",
+       "l": "Ekrem'in şiiri ve eleştirisi",
+       "k": "Zemzeme'yi söyler, elhanı takdir eder.",
+       "a": "Zemzeme, Takdir-i Elhan",
+       "o": [
+        "Demdeme, Takdir-i Elhan",
+        "Zemzeme, Tahrib-i Harabat",
+        "Ateşpare, Demdeme"
+       ],
+       "w": [
+        "Makber, Takdir-i Elhan",
+        "Zemzeme, Demdeme",
+        "Şerare, Takip"
+       ],
+       "q": "Recaizade Mahmut Ekrem'in şiir ve eleştiri kitapları sırasıyla hangileridir?"
       },
       {
        "id": "ed-tanzimat-46",
        "f": "Muallim Naci'nin şiir kitapları ve sözlüğü nedir?",
-       "b": "Ateşpare, Şerare, Fürûzan, Sümbüle (şiir); Lügat-i Naci (sözlük)."
+       "b": "Ateşpare, Şerare, Fürûzan, Sümbüle (şiir); Lügat-i Naci (sözlük).",
+       "l": "Naci'nin eserleri",
+       "k": "Naci ateşle yazar: Ateşpare, Şerare.",
+       "a": "Ateşpare, Şerare",
+       "o": [
+        "Ateşpare, Zemzeme",
+        "Sahra, Şerare",
+        "Zemzeme, Makber"
+       ],
+       "w": [
+        "Ölü, Hacle",
+        "Şerare, Harabat",
+        "Makber, Ateşpare"
+       ],
+       "q": "Aşağıdakilerin hangisinde yalnızca Muallim Naci'nin şiir kitapları verilmiştir?"
       },
       {
        "id": "ed-tanzimat-47",
        "f": "Ceride-i Havadis hangi yıl çıkmıştır ve niteliği nedir?",
-       "b": "1840; yarı resmî gazetedir."
+       "b": "1840; yarı resmî gazetedir.",
+       "l": "Ceride-i Havadis",
+       "k": "Ne tam devletin ne tam özel: 1840, yarı resmî.",
+       "a": "1840, yarı resmî",
+       "o": [
+        "1840, özel",
+        "1831, resmî",
+        "1860, yarı resmî"
+       ],
+       "w": [
+        "1831, yarı resmî",
+        "1860, özel",
+        "1862, özel"
+       ],
+       "q": "Ceride-i Havadis hangi yıl çıkmıştır ve nasıl bir gazetedir?"
       },
       {
        "id": "ed-tanzimat-48",
        "f": "Türk edebiyatının ilk realist romanı hangisidir?",
-       "b": "Araba Sevdası, Recaizade Mahmut Ekrem."
+       "b": "Araba Sevdası, Recaizade Mahmut Ekrem.",
+       "l": "İlk realist roman",
+       "k": "Ekrem Bihruz'a ayna tutar: ilk realist roman.",
+       "a": "Araba Sevdası",
+       "o": [
+        "İntibah",
+        "Cezmi",
+        "Taaşşuk-ı Talat ve Fitnat"
+       ],
+       "p": "tanzroman",
+       "x": [
+        "Karabibik",
+        "Sergüzeşt",
+        "Zehra"
+       ],
+       "w": [
+        "Telemak",
+        "Karnaval"
+       ]
       },
       {
        "id": "ed-tanzimat-49",
        "f": "Batılı anlamda ilk başarılı hikâye kitabı hangisidir?",
-       "b": "Küçük Şeyler, Samipaşazade Sezai."
+       "b": "Küçük Şeyler, Samipaşazade Sezai.",
+       "l": "Batılı ilk hikâye",
+       "k": "Küçük Şeyler, büyük adım.",
+       "a": "Küçük Şeyler",
+       "o": [
+        "Letaif-i Rivayat",
+        "Müsameretname",
+        "Muhayyelat"
+       ],
+       "w": [
+        "Tercüme-i Manzume",
+        "Şair Evlenmesi",
+        "Mukaddime-i Celal",
+        "Harabat"
+       ]
       },
       {
        "id": "ed-tanzimat-50",
        "f": "Sahnelenen ilk Türk tiyatro eseri hangisidir?",
-       "b": "Vatan yahut Silistre, Namık Kemal."
+       "b": "Vatan yahut Silistre, Namık Kemal.",
+       "l": "Sahnelenen ilk oyun",
+       "k": "Şair Evlenmesi yazılan ilk, Vatan sahnelenen ilk.",
+       "a": "Vatan yahut Silistre",
+       "o": [
+        "Şair Evlenmesi",
+        "Gülnihal",
+        "Akif Bey"
+       ],
+       "p": "tanztiyatro",
+       "x": [
+        "Besa yahut Ahde Vefa"
+       ]
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Tanzimat'a Giriş",
+       "cards": [
+        "ed-tanzimat-01",
+        "ed-tanzimat-02",
+        "ed-tanzimat-03",
+        "ed-tanzimat-04",
+        "ed-tanzimat-05",
+        "ed-tanzimat-06",
+        "ed-tanzimat-07"
+       ]
+      },
+      {
+       "title": "Gazeteler",
+       "cards": [
+        "ed-tanzimat-10",
+        "ed-tanzimat-47",
+        "ed-tanzimat-08",
+        "ed-tanzimat-09",
+        "ed-tanzimat-11",
+        "ed-tanzimat-25"
+       ]
+      },
+      {
+       "title": "Şinasi ve Ziya Paşa",
+       "cards": [
+        "ed-tanzimat-12",
+        "ed-tanzimat-13",
+        "ed-tanzimat-14",
+        "ed-tanzimat-20",
+        "ed-tanzimat-21"
+       ]
+      },
+      {
+       "title": "Namık Kemal",
+       "cards": [
+        "ed-tanzimat-41",
+        "ed-tanzimat-15",
+        "ed-tanzimat-16",
+        "ed-tanzimat-17",
+        "ed-tanzimat-18",
+        "ed-tanzimat-19",
+        "ed-tanzimat-50"
+       ]
+      },
+      {
+       "title": "Ahmet Mithat Efendi",
+       "cards": [
+        "ed-tanzimat-22",
+        "ed-tanzimat-23",
+        "ed-tanzimat-24",
+        "ed-tanzimat-44"
+       ]
+      },
+      {
+       "title": "Şemseddin Sami, Çeviri ve Tiyatro",
+       "cards": [
+        "ed-tanzimat-26",
+        "ed-tanzimat-27",
+        "ed-tanzimat-28",
+        "ed-tanzimat-29",
+        "ed-tanzimat-30",
+        "ed-tanzimat-39"
+       ]
+      },
+      {
+       "title": "Abdülhak Hamit Tarhan",
+       "cards": [
+        "ed-tanzimat-32",
+        "ed-tanzimat-31",
+        "ed-tanzimat-42",
+        "ed-tanzimat-33",
+        "ed-tanzimat-43"
+       ]
+      },
+      {
+       "title": "Ekrem ile Naci",
+       "cards": [
+        "ed-tanzimat-34",
+        "ed-tanzimat-35",
+        "ed-tanzimat-48",
+        "ed-tanzimat-45",
+        "ed-tanzimat-36",
+        "ed-tanzimat-46"
+       ]
+      },
+      {
+       "title": "Sezai ve Nabizade Nazım",
+       "cards": [
+        "ed-tanzimat-37",
+        "ed-tanzimat-49",
+        "ed-tanzimat-38",
+        "ed-tanzimat-40"
+       ]
       }
      ]
     },
